@@ -14,7 +14,7 @@ keyFacts:
 primaryKeyword: "negação plausível criptografia"
 keywords: ["o que é negação plausível", "criptografia negável", "volume oculto explicado", "negação plausível cofre de fotos", "cofre negável iphone"]
 datePublished: 2026-10-21
-dateModified: 2026-10-22
+dateModified: 2026-11-23
 summary: "O conceito por trás de volumes ocultos e cofres falsos, como o design de padrões desconhecidos do Velcrypt o usa e o que ele não consegue fazer."
 category: security
 order: 42
@@ -110,4 +110,4 @@ A tecnologia dá a possibilidade; o seu comportamento dá a plausibilidade.
 
 ## Onde o Velcrypt se encaixa
 
-O Velcrypt combina uma estrutura negável com criptografia forte: AES-256-GCM via Apple CryptoKit, chaves derivadas do seu padrão com PBKDF2-HMAC-SHA512 (pelo menos 600.000 iterações) e chaves por arquivo derivadas com HKDF. Tudo fica no aparelho, sem conta e sem servidor que possa revelar quantos cofres você tem. A [página de criptografia](id:encryption) traz os detalhes, e a [visão geral de segurança](id:security) lista as ameaças que ele não foi feito para impedir.
+O Velcrypt combina uma estrutura negável com criptografia forte: AES-256-GCM via Apple CryptoKit, chaves derivadas do seu padrão com PBKDF2-HMAC-SHA512 (pelo menos 600.000 iterações) e chaves por arquivo derivadas com HKDF. Tudo fica no aparelho, sem conta e sem cópia na nuvem que possa revelar quantos cofres você tem. A [página de criptografia](id:encryption) traz os detalhes, e a [visão geral de segurança](id:security) lista as ameaças que ele não foi feito para impedir.

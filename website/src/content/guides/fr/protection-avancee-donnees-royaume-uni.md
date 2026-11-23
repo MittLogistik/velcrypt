@@ -20,7 +20,7 @@ keywords:
   - "apple porte dérobée royaume-uni"
   - "protection avancée des données indisponible"
 datePublished: 2026-10-31
-dateModified: 2026-10-31
+dateModified: 2026-11-23
 summary: "Pourquoi l’ADP a disparu au Royaume-Uni, ce qui reste chiffré de bout en bout, où en est le litige et comment garder vos photos hors d’iCloud."
 category: apple
 order: 63
@@ -119,7 +119,7 @@ Vous ne pouvez pas obtenir l’ADP, mais vous décidez de ce qui part dans iClou
 
 Sans ADP, le moyen le plus fiable de tenir une photo à l’écart des serveurs d’Apple, c’est de ne pas l’y envoyer. Un coffre-fort sur l’appareil chiffre les fichiers sur l’iPhone, avec des clés qui ne le quittent jamais.
 
-C’est le fonctionnement de Velcrypt. Les photos, vidéos et documents importés sont chiffrés en AES-256-GCM, avec des clés dérivées d’un schéma 5×5 que vous tracez ([comment fonctionne le chiffrement](id:encryption)). Il n’y a ni compte ni serveur, et le contenu du coffre est exclu des sauvegardes iCloud et sur ordinateur ([sur l’appareil, sans compte](id:offline-no-account)). Chaque schéma ouvre son propre coffre : vous pouvez donc garder un coffre leurre si quelqu’un insiste pour que vous ouvriez l’app.
+C’est le fonctionnement de Velcrypt. Les photos, vidéos et documents importés sont chiffrés en AES-256-GCM, avec des clés dérivées d’un schéma 5×5 que vous tracez ([comment fonctionne le chiffrement](id:encryption)). Il n’y a ni compte ni cloud, et le contenu du coffre est exclu des sauvegardes iCloud et sur ordinateur ([sur l’appareil, sans compte](id:offline-no-account)). Chaque schéma ouvre son propre coffre : vous pouvez donc garder un coffre leurre si quelqu’un insiste pour que vous ouvriez l’app.
 
 Après l’import, supprimez les originaux de la photothèque et de Suppressions récentes, sinon ils continueront de se synchroniser ; voir [supprimer les originaux après l’import](id:delete-original-photos-after-import). Pour un filet de sécurité, Velcrypt peut créer un fichier de sauvegarde chiffré, protégé par un mot de passe de sauvegarde que vous choisissez. Ce fichier est chiffré avant de quitter l’app : même enregistré dans iCloud Drive en protection standard, Apple ne stocke que du texte chiffré.
 

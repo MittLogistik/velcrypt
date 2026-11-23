@@ -14,7 +14,7 @@ keyFacts:
 primaryKeyword: "velcrypt vanliga frågor"
 keywords: ["velcrypt frågor", "hur fungerar velcrypt", "fotovalv app frågor", "velcrypt mönster hjälp", "velcrypt säkerhetskopia"]
 datePublished: 2026-10-21
-dateModified: 2026-10-22
+dateModified: 2026-11-23
 schemaType: FAQPage
 order: 3
 related: [security, pricing, support, pattern-lock, forgot-vault-pattern, hidden-vaults]
@@ -85,7 +85,7 @@ faqGroups:
       - q: "Laddar Velcrypt upp mina bilder?"
         a: "Nej. Velcrypt har inga servrar för ditt innehåll, och valvfilerna lämnar aldrig din iPhone."
       - q: "Samlar Velcrypt in analysdata?"
-        a: "Velcrypt samlar inte in någon analysdata om valvinnehållet. Om du har valt att dela analysdata med apputvecklare i iOS-inställningarna kan Apple dela krasch- och diagnostikdata med oss."
+        a: "Velcrypt samlar inte in någon analysdata om valvinnehållet. Köp i appen hanteras av Apples App Store och vår köpleverantör RevenueCat, som också ger oss försäljningsstatistik baserad på din köphistorik och ett anonymt ID, som inte kopplas till din identitet. Om du har valt att dela analysdata med apputvecklare i iOS-inställningarna kan Apple dela krasch- och diagnostikdata med oss."
       - q: "Kan andra se att jag använder Velcrypt?"
         a: "Appikonen syns på hemskärmen, och forensiska verktyg kan eventuellt se att Velcrypt innehåller krypterade data och ungefär hur mycket. Velcrypt döljer antalet valv och deras innehåll, inte att appen finns."
       - q: "Visar Velcrypt annonser eller säljer data?"

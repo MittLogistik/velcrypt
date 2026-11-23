@@ -14,7 +14,7 @@ keyFacts:
 primaryKeyword: "aes-256 encryption explained"
 keywords: ["what is aes 256", "aes-256-gcm", "pbkdf2 explained", "is aes 256 quantum safe", "aes 256 vs aes 128", "authenticated encryption"]
 datePublished: 2026-10-21
-dateModified: 2026-10-21
+dateModified: 2026-11-23
 summary: "AES, key sizes, GCM authenticated encryption, why PBKDF2 matters more than the cipher, and the quantum question, in plain English."
 category: security
 order: 43
@@ -98,6 +98,6 @@ Velcrypt’s design follows the principle above: strong cipher, careful key hand
 - **Key derivation:** your pattern is processed with PBKDF2-HMAC-SHA512 using at least 600,000 iterations and a per-device random salt stored in the iOS Keychain.
 - **Key hierarchy:** each vault has its own random 256-bit master key, and per-file keys are derived from it with HKDF. Separate per-file keys also keep GCM’s nonce rule easy to honour.
 - **Extra layer:** iOS Data Protection (complete protection class) is applied to the files on top of Velcrypt’s own encryption.
-- **On-device only:** no account and no servers, so there is no copy of your keys anywhere else.
+- **On-device only:** no account and no cloud, so there is no copy of your keys anywhere else.
 
 The [encryption feature page](id:encryption) summarises this, and the [security overview](id:security) is explicit about what encryption can’t protect against, such as someone watching you draw your pattern or a phone handed over with the vault open.

@@ -15,14 +15,14 @@ keyFacts:
 primaryKeyword: "password cassaforte foto dimenticata"
 keywords: ["sequenza cassaforte dimenticata", "recuperare cassaforte foto", "app cassaforte foto pin dimenticato", "reimpostare sequenza cassaforte", "bloccato fuori dalla cassaforte foto"]
 datePublished: 2026-10-21
-dateModified: 2026-10-22
+dateModified: 2026-11-23
 summary: "Cosa provare prima, perché Velcrypt non può reimpostare una sequenza dimenticata, come gestiscono il recupero le altre app e le abitudini che evitano i blocchi."
 category: security
 order: 44
 related: [pattern-lock, pattern-strength-checker, pattern-lock-vs-pin-vs-face-id, photo-vault-without-account, offline-no-account, support]
 faq:
   - q: "L’assistenza di Velcrypt può reimpostare la mia sequenza?"
-    a: "No. Velcrypt non ha account né server, e le tue chiavi derivano dalla sequenza sul tuo iPhone. Il team non ha nulla da reimpostare o da consultare, ed è anche per questo che nessun altro può entrare."
+    a: "No. Velcrypt non ha account né cloud, e le tue chiavi derivano dalla sequenza sul tuo iPhone. Il team non ha nulla da reimpostare o da consultare, ed è anche per questo che nessun altro può entrare."
   - q: "La mia cassaforte all’improvviso sembra vuota. I miei dati sono spariti?"
     a: "Probabilmente no. In Velcrypt una sequenza che l’app non ha mai visto apre una nuova cassaforte vuota, quindi una cassaforte vuota di solito significa che hai disegnato una sequenza leggermente diversa. Chiudi l’app e riprova con attenzione, ed evita di aggiungere qualcosa alla cassaforte vuota."
   - q: "Reinstallare Velcrypt mi permette di ricominciare e tenere le foto?"
@@ -55,7 +55,7 @@ Se niente di tutto questo funziona, ecco la risposta onesta: la sequenza non si 
 
 Non è una regola che si possa aggirare. È il modo in cui funziona la crittografia:
 
-- Velcrypt non ha account, email né server. Vedi [offline, senza account](id:offline-no-account).
+- Velcrypt non ha account, email né cloud. Vedi [offline, senza account](id:offline-no-account).
 - Le chiavi delle tue casseforti vengono sbloccate da una chiave derivata dalla tua sequenza sul dispositivo, usando PBKDF2 e un salt conservato nel Portachiavi di iOS. Senza la sequenza, quella chiave non si può ottenere.
 - I dati della cassaforte sono cifrati con AES-256-GCM, che non si può violare per forza bruta. La [guida ad AES-256](id:aes-256-encryption-explained) spiega perché.
 - I dati della cassaforte sono esclusi dai backup di iCloud e di Finder/iTunes, quindi da lì non c’è una copia precedente da ripristinare. Esiste solo il backup cifrato che hai eventualmente creato tu.
@@ -111,4 +111,4 @@ La [guida alle casseforti per foto senza account](id:photo-vault-without-account
 
 ## Dove si inserisce Velcrypt
 
-Velcrypt è per scelta una cassaforte solo sul dispositivo: niente account, niente server, nessuna frase di recupero, nessuna copia delle tue chiavi altrove. Offre invece un backup cifrato gratuito, che crei tu e che si apre solo con la password del backup scelta da te. Se hai dubbi, l’[assistenza](id:support) può spiegarti come si comporta l’app, ma nessuno lì può aprire una cassaforte al posto tuo.
+Velcrypt è per scelta una cassaforte solo sul dispositivo: niente account, niente cloud, nessuna frase di recupero, nessuna copia delle tue chiavi altrove. Offre invece un backup cifrato gratuito, che crei tu e che si apre solo con la password del backup scelta da te. Se hai dubbi, l’[assistenza](id:support) può spiegarti come si comporta l’app, ma nessuno lì può aprire una cassaforte al posto tuo.

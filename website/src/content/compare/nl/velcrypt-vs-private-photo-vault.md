@@ -14,7 +14,7 @@ keyFacts:
 primaryKeyword: "velcrypt vs private photo vault"
 keywords: ["private photo vault alternatief", "private photo vault vergelijking", "private photo vault vs", "fotokluis lokwachtwoord", "fotokluis met patroon"]
 datePublished: 2026-10-21
-dateModified: 2026-10-22
+dateModified: 2026-11-23
 summary: "Een kluis met pincode, lok- en inbraakfuncties tegenover een versleutelde patroonkluis zonder account. Neutraal naast elkaar gezet."
 competitor: "Private Photo Vault"
 lastChecked: "oktober 2026"
@@ -91,7 +91,7 @@ Voor Private Photo Vault konden we op het moment van schrijven geen vergelijkbar
 ## Wanneer Velcrypt misschien beter bij je past
 
 - **Je wilt kluizen die elkaar niet verraden.** Geen kluizenlijst, geen foutmelding bij onbekende patronen.
-- **Je wilt geen account en geen servers.** Zie [offline, zonder account](id:offline-no-account).
+- **Je wilt geen account en geen cloud.** Zie [offline, zonder account](id:offline-no-account).
 - **Je wilt gedocumenteerde versleuteling.** De algoritmen en de omgang met sleutels zijn openbaar.
 - **Je wilt ook documenten bewaren.** Velcrypt importeert bestanden uit de app Bestanden, naast foto’s en video’s.
 

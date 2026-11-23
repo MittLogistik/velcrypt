@@ -14,7 +14,7 @@ keyFacts:
 primaryKeyword: "velcrypt pressekit"
 keywords: ["velcrypt logo", "velcrypt presse", "velcrypt faktenblatt", "velcrypt markenfarben"]
 datePublished: 2026-10-21
-dateModified: 2026-10-22
+dateModified: 2026-11-23
 schemaType: WebPage
 order: 8
 related: [about, security, features, pricing]
@@ -37,7 +37,7 @@ Velcrypt ist eine iPhone-App für private Fotos, Videos und Dokumente. Die Datei
 
 ### 100 Wörter
 
-Velcrypt ist eine native iPhone-App, die private Fotos, Videos und Dokumente in verschlüsselten Tresoren auf dem Gerät aufbewahrt. Statt mit Face ID oder einer PIN öffnest du einen Tresor, indem du ein Muster auf ein 5×5-Punkteraster zeichnest – ein Geheimnis, das nur in deinem Kopf existiert. Jedes Muster ist ein eigener Tresor, und ein Muster, das die App noch nie gesehen hat, öffnet einen leeren – nichts verrät also, wie viele Tresore existieren. Die Dateien werden mit AES-256-GCM über Apple CryptoKit verschlüsselt. Es gibt kein Konto, keinen Server und kein Tracking von Tresorinhalten. Velcrypt hat eine kostenlose Version und ein optionales Premium-Upgrade.
+Velcrypt ist eine native iPhone-App, die private Fotos, Videos und Dokumente in verschlüsselten Tresoren auf dem Gerät aufbewahrt. Statt mit Face ID oder einer PIN öffnest du einen Tresor, indem du ein Muster auf ein 5×5-Punkteraster zeichnest – ein Geheimnis, das nur in deinem Kopf existiert. Jedes Muster ist ein eigener Tresor, und ein Muster, das die App noch nie gesehen hat, öffnet einen leeren – nichts verrät also, wie viele Tresore existieren. Die Dateien werden mit AES-256-GCM über Apple CryptoKit verschlüsselt. Es gibt kein Konto, keine Cloud und kein Tracking von Tresorinhalten. Velcrypt hat eine kostenlose Version und ein optionales Premium-Upgrade.
 
 ## Faktenblatt
 
@@ -51,7 +51,7 @@ Velcrypt ist eine native iPhone-App, die private Fotos, Videos und Dokumente in 
 | Entsperren | Muster auf einem 5×5-Punkteraster; bewusst kein Face ID oder Touch ID |
 | Tresore | Jedes Muster ist ein eigener Tresor; keine Tresorliste |
 | Verschlüsselung | AES-256-GCM (Apple CryptoKit); Schlüsselableitung mit PBKDF2-HMAC-SHA512 |
-| Daten | 100 % auf dem Gerät; kein Konto, keine Cloud-Synchronisierung, keine Werbung |
+| Daten | Tresorinhalte 100 % auf dem Gerät; kein Konto, keine Cloud-Synchronisierung, keine Werbung; Netzwerk nur für In-App-Käufe (App Store, RevenueCat) |
 | Backup | Kostenloses, manuelles verschlüsseltes Backup als passwortgeschützte .velcrypt-Datei |
 | Notfallmuster | Ja (Premium): öffnet einen Köder-Tresor und löscht die anderen Tresore endgültig |
 | Herausgeber | Swedish Treats AB, Schweden |

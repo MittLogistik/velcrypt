@@ -20,7 +20,7 @@ keywords:
   - "coffre-fort photo local iphone"
   - "coffre-fort photo sans internet"
 datePublished: 2026-10-21
-dateModified: 2026-10-22
+dateModified: 2026-11-23
 summary: "Ce que vous gagnez avec un coffre-fort photo sans compte ni cloud, ce que vous perdez, et des tests simples pour vérifier qu’une app reste hors ligne."
 category: choosing
 order: 23
@@ -32,7 +32,7 @@ related:
   - travelling-with-private-photos
 faq:
   - q: "Existe-t-il une app coffre-fort photo qui ne demande pas de compte ?"
-    a: "Oui. Certains coffres stockent tout sur l’iPhone et ne demandent jamais d’e-mail ni de connexion. Velcrypt en fait partie : pas de compte, pas de serveurs, aucun envoi."
+    a: "Oui. Certains coffres stockent tout sur l’iPhone et ne demandent jamais d’e-mail ni de connexion. Velcrypt en fait partie : pas de compte, pas de cloud, aucun envoi."
   - q: "Peut-on récupérer les photos d’un coffre hors ligne si l’on perd son téléphone ?"
     a: "Seulement si vous en avez gardé une copie ailleurs. Les coffres hors ligne qui excluent leur contenu des sauvegardes ne peuvent pas restaurer les fichiers d’un téléphone perdu, cassé ou effacé."
   - q: "Comment vérifier qu’une app coffre-fort fonctionne hors ligne ?"
@@ -40,7 +40,7 @@ faq:
   - q: "Un coffre hors ligne est-il plus sûr qu’un coffre dans le cloud ?"
     a: "Il supprime plusieurs risques, comme le piratage de compte, les fuites de serveurs et l’accès par le fournisseur. Il ne protège pas contre quelqu’un qui a votre téléphone et votre secret, et il ajoute le risque d’une perte définitive."
   - q: "Un coffre hors ligne a-t-il quand même besoin d’internet pour les achats ?"
-    a: "Les achats intégrés passent par l’App Store d’Apple, qui nécessite une connexion au moment de l’achat. C’est indépendant de l’endroit où vos fichiers sont stockés."
+    a: "Les achats intégrés passent par l’App Store d’Apple, qui nécessite une connexion au moment de l’achat. C’est indépendant de l’endroit où vos fichiers sont stockés. Dans Velcrypt, les achats sont la seule chose qui passe par Internet : l’app communique avec l’App Store d’Apple et avec son prestataire d’achats, RevenueCat."
 ---
 
 Aujourd’hui, la plupart des apps veulent d’abord que vous créiez un compte. Pour un coffre-fort photo, cette habitude mérite qu’on s’y arrête. Chaque compte est un lien entre vous et l’app sur le serveur de quelqu’un d’autre, et chaque copie dans le cloud est un endroit de plus où vos photos existent. Un coffre sans compte fait un autre choix : rien à quoi se connecter, rien d’envoyé, tout sur le téléphone. Voici ce que cela vous apporte et ce que cela vous coûte.
@@ -110,7 +110,7 @@ Sur la page App Store de l’app, faites défiler jusqu’à **Confidentialité 
 
 ### 3. Utiliser le Rapport de confidentialité des apps
 
-iOS peut enregistrer les domaines contactés par chaque app. Activez-le dans Réglages › Confidentialité et sécurité › **Rapport de confidentialité des apps**, utilisez le coffre normalement pendant quelques jours, puis consultez le rapport. Un coffre qui se dit hors ligne ne devrait pas afficher une liste de domaines d’analyse ou de publicité. Les contacts avec les services d’Apple, par exemple pour les achats, sont normaux.
+iOS peut enregistrer les domaines contactés par chaque app. Activez-le dans Réglages › Confidentialité et sécurité › **Rapport de confidentialité des apps**, utilisez le coffre normalement pendant quelques jours, puis consultez le rapport. Un coffre qui se dit hors ligne ne devrait pas afficher une liste de domaines d’analyse ou de publicité. Les contacts liés aux achats sont normaux, par exemple avec les services d’Apple ou avec un prestataire d’achats comme RevenueCat.
 
 <!-- TODO verify iOS label -->
 
@@ -125,7 +125,7 @@ Rien de tout cela ne rend une app mauvaise. Cela signifie simplement qu’elle n
 
 ## La place de Velcrypt
 
-Velcrypt est conçu comme un coffre sur l’appareil, sans compte. Pas d’inscription, pas d’e-mail, pas de serveurs, aucun envoi, et aucune analyse de ce que vous stockez ([hors ligne, sans compte](id:offline-no-account)). Photos, vidéos et documents sont chiffrés sur l’iPhone en AES-256-GCM avec des clés dérivées du schéma que vous tracez ([chiffrement](id:encryption)).
+Velcrypt est conçu comme un coffre sur l’appareil, sans compte. Pas d’inscription, pas d’e-mail, pas de cloud, aucun envoi, et aucune analyse de ce que vous stockez ([hors ligne, sans compte](id:offline-no-account)). Le seul trafic réseau concerne les achats intégrés facultatifs, via l’App Store d’Apple et RevenueCat : ce sont donc les seuls contacts que vous devriez voir dans le Rapport de confidentialité des apps. Photos, vidéos et documents sont chiffrés sur l’iPhone en AES-256-GCM avec des clés dérivées du schéma que vous tracez ([chiffrement](id:encryption)).
 
 Il porte donc aussi les contreparties décrites plus haut. Le contenu du coffre est exclu des sauvegardes iCloud et sur ordinateur : si vous oubliez votre schéma, le contenu est irrécupérable, par vous comme par nous. Nous expliquons quoi faire et à quoi ne pas s’attendre dans [schéma de coffre oublié ?](id:forgot-vault-pattern). Contre la perte du téléphone, Velcrypt propose une sauvegarde chiffrée gratuite : un fichier protégé par un mot de passe de sauvegarde, que vous créez dans Réglages → Sauvegarde et enregistrez où vous voulez. Velcrypt ne le reçoit jamais.
 

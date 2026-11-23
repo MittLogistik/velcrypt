@@ -1,13 +1,14 @@
 ---
 pageId: offline-no-account
-title: "Offline fotokluis zonder account, cloud of servers"
-description: "Velcrypt werkt volledig op je iPhone: geen account, geen e-mail, geen servers, geen uploads en geen analytics op kluisinhoud. Dit betekent het voor jou."
-h1: "Volledig offline, zonder account"
+title: "Offline fotokluis zonder account en zonder cloud"
+description: "Velcrypt houdt je kluis op je iPhone: geen account, geen e-mail, geen cloud, geen uploads en geen analytics op kluisinhoud. Dit betekent het voor jou."
+h1: "Offline kluis, zonder account"
 navTitle: "Offline, zonder account"
-answer: "Velcrypt draait volledig op je iPhone. Er is geen account, geen registratie, geen e-mail, geen server, geen upload en geen analytics op wat je opslaat. Kluisgegevens zitten ook niet in iCloud- of computerback-ups. Tegen een verloren telefoon maak je zelf een versleuteld back-upbestand; een vergeten patroon is niet te herstellen."
+answer: "De kluis van Velcrypt draait volledig op je iPhone en werkt offline. Er is geen account, geen registratie, geen e-mail, geen cloud, geen upload en geen analytics op wat je opslaat. Alleen optionele in-app-aankopen gaan online. Kluisgegevens zitten ook niet in iCloud- of computerback-ups. Tegen een verloren telefoon maak je zelf een versleuteld back-upbestand; een vergeten patroon is niet te herstellen."
 keyFacts:
   - "Geen account, registratie of e-mailadres."
-  - "Geen servers en geen uploads; kluisbestanden verlaten de telefoon alleen als jij ze exporteert of een back-up bewaart."
+  - "Geen cloud en geen uploads; kluisbestanden verlaten de telefoon alleen als jij ze exporteert of een back-up bewaart."
+  - "Het enige netwerkverkeer is voor in-app-aankopen, via de App Store van Apple en RevenueCat."
   - "Geen analytics op kluisinhoud."
   - "Kluisgegevens zitten niet in iCloud- en Finder/iTunes-back-ups."
   - "Gratis versleutelde back-up: een .velcrypt-bestand dat jij bewaart, met een eigen back-upwachtwoord."
@@ -15,8 +16,8 @@ keyFacts:
 primaryKeyword: "fotokluis zonder account"
 keywords: ["offline fotokluis iphone", "privé foto app zonder cloud", "fotokluis zonder registratie", "lokale fotokluis", "foto's verbergen zonder account"]
 datePublished: 2026-10-21
-dateModified: 2026-10-22
-summary: "Geen account, geen servers, geen uploads, geen analytics op inhoud. Alles blijft op je iPhone, met een eerlijke keerzijde bij herstel."
+dateModified: 2026-11-23
+summary: "Geen account, geen cloud, geen uploads, geen analytics op inhoud. Je kluis blijft op je iPhone, met een eerlijke keerzijde bij herstel."
 status: available
 schemaType: WebPage
 order: 5
@@ -26,13 +27,15 @@ faq:
     a: "Nee. Er is geen registratie, geen login en geen e-mail. Je opent de app en tekent een patroon; meer is het niet."
   - q: "Worden mijn kluisbestanden in iCloud bewaard?"
     a: "Nee. Kluisgegevens zitten niet in iCloud-back-ups en niet in computerback-ups via Finder of iTunes. Je bestanden staan alleen op je iPhone, tenzij je zelf een versleuteld back-upbestand in iCloud Drive bewaart."
+  - q: "Heeft Velcrypt een internetverbinding nodig?"
+    a: "Nee, niet voor de kluis. Ontgrendelen, importeren, bekijken en back-ups maken werken allemaal offline. De app maakt alleen verbinding met internet voor optionele in-app-aankopen, via de App Store van Apple en RevenueCat, en dat verkeer bevat nooit kluisinhoud."
   - q: "Wat gebeurt er met mijn kluis als ik mijn telefoon kwijtraak?"
     a: "Heb je eerder via Instellingen → Back-up een versleuteld back-upbestand gemaakt, dan zet je de kluis daarmee terug op een nieuwe iPhone. Zonder back-up ben je de kluis kwijt: er staat niets op een server, dus Velcrypt kan hem niet terugzetten."
   - q: "Heeft Velcrypt back-ups?"
     a: "Ja, als apart bestand en gratis. Via Instellingen → Back-up maak je een versleuteld .velcrypt-bestand van de geopende kluis, beveiligd met een back-upwachtwoord dat je zelf kiest. Velcrypt ontvangt dat bestand nooit; jij bepaalt waar het staat."
 ---
 
-Veel kluis-apps beginnen met een vraag naar je e-mailadres. Velcrypt vraagt nergens om. Er is niets om je voor aan te melden, niets om op in te loggen en niets op een server dat kan uitlekken, want er is geen server. Op deze pagina lees je wat dat in de praktijk betekent, inclusief de keerzijde.
+Veel kluis-apps beginnen met een vraag naar je e-mailadres. Velcrypt vraagt nergens om. Er is niets om je voor aan te melden, niets om op in te loggen en geen enkel bestand van jou op een server dat kan uitlekken, want je kluis verlaat de telefoon nooit. Op deze pagina lees je wat dat in de praktijk betekent, inclusief de keerzijde.
 
 ## Wat „offline” betekent in Velcrypt
 
@@ -40,9 +43,11 @@ Een offline kluis is een kluis die alles op het toestel zelf opslaat en versleut
 
 - **Geen account.** Geen gebruikersnaam, wachtwoordherstel of profiel.
 - **Geen e-mail of telefoonnummer.** Velcrypt vraagt nooit wie je bent.
-- **Geen servers.** Er is geen Velcrypt-cloud waar je bestanden of sleutels staan.
+- **Geen cloud.** Er is geen Velcrypt-cloud of -server waar je bestanden of sleutels staan.
 - **Geen uploads.** Foto's, video's en documenten die je importeert, blijven op je iPhone.
 - **Geen analytics op kluisinhoud.** Er wordt niets verzameld over wat je opslaat, hoeveel items je hebt of wat erop staat.
+
+De enige uitzondering op „offline” is het kopen van Premium. Om het Premium-aanbod te tonen en een aankoop af te ronden, te controleren of te herstellen, maakt de app verbinding met de App Store van Apple en met RevenueCat, onze aankoopprovider. Zij ontvangen je aankoopgeschiedenis bij Velcrypt en een anonieme ID, nooit je kluisinhoud, patronen of sleutels. Het [privacybeleid](id:privacy) vermeldt precies wat er wordt verwerkt.
 
 Je bestanden worden op de telefoon versleuteld met sleutels die van je [patroon](id:pattern-lock) zijn afgeleid, zoals beschreven op de pagina over [versleuteling](id:encryption). Die sleutels bestaan nergens anders.
 

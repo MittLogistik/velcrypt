@@ -10,18 +10,18 @@ keyFacts:
   - "Jeder Tresor hat einen eigenen zufälligen 256-Bit-Hauptschlüssel; Schlüssel pro Datei werden mit HKDF abgeleitet."
   - "Dateien werden mit AES-256-GCM über Apple CryptoKit verschlüsselt, zusätzlich mit iOS-Datenschutz (Schutzklasse „Complete“)."
   - "Ein unbekanntes Muster öffnet einen leeren Tresor – keine Tresorliste, keine Meldung „falsches Muster“."
-  - "Kein Netzwerk, kein Konto, keine Analyse von Tresorinhalten; Tresordaten sind von iCloud- und Computer-Backups ausgeschlossen, ein manuelles verschlüsseltes Backup ist möglich."
+  - "Tresorinhalte verlassen nie das iPhone; kein Konto, keine Analyse von Tresorinhalten; Tresordaten sind von iCloud- und Computer-Backups ausgeschlossen, ein manuelles verschlüsseltes Backup ist möglich."
   - "Velcrypt wurde bisher keinem unabhängigen Sicherheitsaudit unterzogen."
 primaryKeyword: "velcrypt sicherheit"
 keywords: ["foto tresor verschlüsselung iphone", "wie funktioniert velcrypt verschlüsselung", "aes-256-gcm foto tresor", "pbkdf2 mustersperre", "foto tresor bedrohungsmodell", "tresor app glaubhafte abstreitbarkeit"]
 datePublished: 2026-10-21
-dateModified: 2026-10-22
+dateModified: 2026-11-23
 schemaType: WebPage
 order: 1
 related: [encryption, pattern-lock, hidden-vaults, aes-256-encryption-explained, plausible-deniability-explained, forgot-vault-pattern]
 faq:
   - q: "Kann Velcrypt meine Fotos sehen oder wiederherstellen?"
-    a: "Nein. Velcrypt hat keine Server, kein Kontosystem und keine Kopie deiner Schlüssel. Dein Muster wird nie gespeichert, daher kann bei Velcrypt niemand einen Tresor öffnen, zurücksetzen oder wiederherstellen."
+    a: "Nein. Tresorinhalte werden nie hochgeladen, es gibt kein Kontosystem, und außerhalb deines iPhones existiert keine Kopie deiner Schlüssel. Dein Muster wird nie gespeichert, daher kann bei Velcrypt niemand einen Tresor öffnen, zurücksetzen oder wiederherstellen."
   - q: "Was passiert, wenn jemand in Velcrypt das falsche Muster zeichnet?"
     a: "Ein Muster, das Velcrypt noch nie gesehen hat, öffnet einfach einen neuen, leeren Tresor. Es gibt keine Fehlermeldung und nichts, was der Person verrät, ob weitere Tresore existieren."
   - q: "Ist die Verschlüsselung von Velcrypt dieselbe wie die eingebaute iPhone-Verschlüsselung?"
@@ -38,7 +38,7 @@ Diese Seite erklärt verständlich, was mit deinen Fotos, Videos und Dokumenten 
 
 Velcrypt ist eine iPhone-App, die private Dateien in verschlüsselten Tresoren auf deinem Gerät aufbewahrt. Einen Tresor öffnest du, indem du ein Muster auf ein 5×5-Punkteraster zeichnest. Dieses Muster wird nirgends gespeichert. Stattdessen durchläuft es eine bewusst langsame Schlüsselableitungsfunktion, die daraus einen Schlüssel erzeugt – und dieser Schlüssel schützt den Inhalt des Tresors.
 
-Alles passiert auf dem iPhone selbst. Velcrypt hat kein Konto, keine Server und keinen Upload, es gibt also nirgendwo sonst eine Kopie deines Tresors oder deiner Schlüssel. Das ist seine Stärke und zugleich seine wichtigste Einschränkung: Vergisst du das Muster oder verlierst du das iPhone, lässt sich der Tresor nicht wiederherstellen.
+Alles passiert auf dem iPhone selbst. Velcrypt hat kein Konto, keinen Cloud-Speicher und keinen Upload, es gibt also nirgendwo sonst eine Kopie deines Tresors oder deiner Schlüssel. Das ist seine Stärke und zugleich seine wichtigste Einschränkung: Vergisst du das Muster oder verlierst du das iPhone, lässt sich der Tresor nicht wiederherstellen.
 
 ## Vom Muster zum Schlüssel
 
@@ -88,9 +88,9 @@ Velcrypt sperrt sich automatisch, sobald die App in den Hintergrund wechselt –
 
 Ein Entsperren per Face ID oder Touch ID gibt es bewusst nicht. Ein Gesicht oder ein Finger lässt sich ohne deine Zustimmung benutzen – während du schläfst oder unter Druck. Ein Muster existiert nur in deinem Kopf.
 
-## Kein Netzwerk, kein Konto, keine automatischen Backups
+## Tresor offline, kein Konto, keine automatischen Backups
 
-Velcrypt funktioniert komplett offline. Es gibt keine Registrierung, keine E-Mail-Adresse, keinen Server und keinen Upload von Tresorinhalten, und es werden keine Analysedaten darüber erhoben, was du speicherst. Was das praktisch bedeutet, steht auf der Seite [offline, ohne Konto](id:offline-no-account).
+Der Tresor funktioniert komplett offline. Es gibt keine Registrierung, keine E-Mail-Adresse, keinen Cloud-Speicher und keinen Upload von Tresorinhalten, und es werden keine Analysedaten darüber erhoben, was du speicherst. Online geht die App nur für optionale In-App-Käufe, die sie über Apples App Store und RevenueCat abwickelt; dieser Datenverkehr enthält nie Tresorinhalte, Muster oder Schlüssel. Was das praktisch bedeutet, steht auf der Seite [offline, ohne Konto](id:offline-no-account), und welche Kaufdaten verarbeitet werden, steht genau in der [Datenschutzerklärung](id:privacy).
 
 Tresordaten sind außerdem **von iCloud- und Computer-Backups (Finder) ausgeschlossen**. So landen deine verschlüsselten Dateien weder auf Apples Servern noch auf einem Computer, mit dem du synchronisierst. Das hat aber eine echte Konsequenz: Geht dein iPhone verloren, kaputt oder wird es zurückgesetzt, sind die Tresore mit ihm weg.
 

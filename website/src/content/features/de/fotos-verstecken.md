@@ -14,7 +14,7 @@ keyFacts:
 primaryKeyword: "fotos verstecken iphone app"
 keywords: ["foto tresor app iphone", "verschlüsselter foto tresor iphone", "privates fotoalbum app", "bilder verstecken iphone", "fotos sperren iphone"]
 datePublished: 2026-10-21
-dateModified: 2026-10-22
+dateModified: 2026-11-23
 summary: "Fotos als verschlüsselte Kopien importieren, Originale und „Zuletzt gelöscht“ leeren, dann in Alben mit Zoom und Wischen ansehen."
 status: available
 schemaType: WebPage
@@ -28,7 +28,7 @@ faq:
   - q: "Ist ein Foto in Velcrypt etwas anderes als ein Foto im Album „Ausgeblendet“?"
     a: "Ja. „Ausgeblendet“ ist weiterhin Teil deiner Fotomediathek und kann über iCloud-Fotos synchronisiert werden. Ein Foto in Velcrypt ist mit Schlüsseln aus deinem Muster verschlüsselt und nicht in iCloud- oder Computer-Backups enthalten."
   - q: "Lädt Velcrypt meine Fotos irgendwo hoch?"
-    a: "Nein. Velcrypt hat keine Server und kein Konto. Importierte Fotos werden verschlüsselt und nur auf deinem iPhone gespeichert."
+    a: "Nein. Velcrypt hat keine Cloud und kein Konto. Importierte Fotos werden verschlüsselt und nur auf deinem iPhone gespeichert."
 ---
 
 Deine Fotomediathek ist der meistbesuchte Ort auf deinem Handy. Wer sie sich leiht, um ein Bild anzusehen, kann daran vorbei zu allem anderen wischen. Wenn du private Fotos in Velcrypt verschiebst, verschwinden sie aus diesem Scrollen und liegen hinter einem Muster und echter Verschlüsselung.

@@ -14,7 +14,7 @@ keyFacts:
 primaryKeyword: "handy reparatur fotos schützen"
 keywords: ["fotos verstecken vor handy reparatur", "sieht die werkstatt meine fotos", "iphone reparatur code", "daten schützen iphone reparatur", "handy reparatur datenschutz tipps"]
 datePublished: 2026-10-21
-dateModified: 2026-10-22
+dateModified: 2026-11-23
 summary: "Worauf ein Techniker bei der Reparatur auf deinem iPhone zugreifen könnte, wie du dich vorbereitest und warum ein Backup-Plan für den Tresor zählt."
 group: everyday
 schemaType: Article
@@ -67,7 +67,7 @@ Importierte Fotos sind Kopien. Denk also daran, vor der Reparatur die [Originale
 
 ## Die ehrliche Abwägung: Backups
 
-Das musst du sorgfältig abwägen. Velcrypt-Tresordaten sind **von iCloud- und Computer-Backups ausgeschlossen**. Das ist Absicht – nichts verlässt dein Gerät –, bedeutet aber:
+Das musst du sorgfältig abwägen. Velcrypt-Tresordaten sind **von iCloud- und Computer-Backups ausgeschlossen**. Das ist Absicht – deine Tresorinhalte verlassen dein Gerät nicht –, bedeutet aber:
 
 - Endet die Reparatur mit einem gelöschten oder ausgetauschten iPhone, lässt sich dein Tresor nicht wiederherstellen, weder von dir noch von Velcrypt.
 - Die Lösung ist ein verschlüsseltes Backup: Unter Einstellungen → Backup erstellst du für jeden Tresor eine passwortgeschützte .velcrypt-Datei. Speichere sie vor der Reparatur in iCloud Drive oder auf einem Computer, dann kannst du sie danach im geöffneten Tresor wiederherstellen. Vergiss das Backup-Passwort nicht – es lässt sich nicht wiederherstellen.

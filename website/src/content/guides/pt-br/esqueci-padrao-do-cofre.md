@@ -14,14 +14,14 @@ keyFacts:
 primaryKeyword: "esqueci a senha do cofre de fotos"
 keywords: ["esqueci o padrão do cofre", "recuperar cofre de fotos", "esqueci o pin do app de cofre", "redefinir padrão do cofre", "bloqueado no cofre de fotos"]
 datePublished: 2026-10-21
-dateModified: 2026-10-22
+dateModified: 2026-11-23
 summary: "O que tentar primeiro, por que o Velcrypt não redefine um padrão esquecido, como outros apps lidam com recuperação e hábitos que evitam ficar trancado de fora."
 category: security
 order: 44
 related: [pattern-lock, pattern-strength-checker, pattern-lock-vs-pin-vs-face-id, photo-vault-without-account, offline-no-account, support]
 faq:
   - q: "O suporte do Velcrypt consegue redefinir meu padrão?"
-    a: "Não. O Velcrypt não tem conta nem servidor, e suas chaves são derivadas do padrão no seu iPhone. Não há nada que a equipe possa redefinir ou consultar, e é também por isso que ninguém mais consegue entrar."
+    a: "Não. O Velcrypt não tem conta nem nuvem, e suas chaves são derivadas do padrão no seu iPhone. Não há nada que a equipe possa redefinir ou consultar, e é também por isso que ninguém mais consegue entrar."
   - q: "Meu cofre de repente parece vazio. Perdi meus dados?"
     a: "Provavelmente não. No Velcrypt, um padrão que o app nunca viu abre um cofre novo e vazio, então um cofre vazio normalmente significa que você desenhou um padrão um pouco diferente. Feche o app, tente de novo com cuidado e evite adicionar qualquer coisa ao cofre vazio."
   - q: "Reinstalar o Velcrypt me deixa recomeçar e manter as fotos?"
@@ -54,7 +54,7 @@ Se nada disso funcionar e você não tiver um backup, a resposta honesta é: o c
 
 Isso não é uma política que alguém possa contornar. É como a criptografia funciona:
 
-- O Velcrypt não tem conta, e-mail nem servidor. Veja [offline, sem conta](id:offline-no-account).
+- O Velcrypt não tem conta, e-mail nem nuvem. Veja [offline, sem conta](id:offline-no-account).
 - As chaves do seu cofre são desbloqueadas por uma chave derivada do seu padrão no aparelho, usando PBKDF2 e um salt guardado no Keychain do iOS. Sem o padrão, essa chave não pode ser gerada.
 - Os dados do cofre são criptografados com AES-256-GCM, que não pode ser quebrado por força bruta. O [explicador sobre AES-256](id:aes-256-encryption-explained) mostra por quê.
 - Os dados do cofre ficam fora dos backups do iCloud e do Finder/iTunes, então não existe uma cópia automática para restaurar. A única cópia possível é um backup criptografado que você mesmo tenha criado.
@@ -118,4 +118,4 @@ O [guia sobre cofres de fotos sem conta](id:photo-vault-without-account) explica
 
 ## Onde o Velcrypt se encaixa
 
-O Velcrypt é, de propósito, um cofre só no aparelho: sem conta, sem servidor, sem frase de recuperação, sem cópia das suas chaves em nenhum outro lugar. O único caminho de volta é um backup criptografado que você mesmo cria e guarda, e esse recurso é grátis. Se tiver dúvidas, o [suporte](id:support) pode explicar como o app se comporta, mas ninguém lá consegue abrir um cofre para você.
+O Velcrypt é, de propósito, um cofre só no aparelho: sem conta, sem nuvem, sem frase de recuperação, sem cópia das suas chaves em nenhum outro lugar. O único caminho de volta é um backup criptografado que você mesmo cria e guarda, e esse recurso é grátis. Se tiver dúvidas, o [suporte](id:support) pode explicar como o app se comporta, mas ninguém lá consegue abrir um cofre para você.

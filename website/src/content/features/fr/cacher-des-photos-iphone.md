@@ -14,7 +14,7 @@ keyFacts:
 primaryKeyword: "cacher des photos iphone"
 keywords: ["app pour cacher des photos iphone", "coffre-fort photo chiffré iphone", "album photo privé app", "masquer des photos iphone", "verrouiller des photos app", "coffre-fort photo secret"]
 datePublished: 2026-10-21
-dateModified: 2026-10-22
+dateModified: 2026-11-23
 summary: "Importez vos photos en copies chiffrées, effacez les originaux et les « Suppressions récentes », puis parcourez-les en albums."
 status: available
 schemaType: WebPage
@@ -28,7 +28,7 @@ faq:
   - q: "Cacher une photo dans Velcrypt, est-ce différent de l’album « Masqués » ?"
     a: "Oui. L’album « Masqués » fait toujours partie de votre photothèque et peut se synchroniser via Photos iCloud. Une photo dans Velcrypt est chiffrée avec des clés dérivées de votre schéma et n’est incluse ni dans les sauvegardes iCloud ni dans celles sur ordinateur."
   - q: "Velcrypt envoie-t-il mes photos quelque part ?"
-    a: "Non. Velcrypt n’a ni serveurs ni compte. Les photos importées sont chiffrées et stockées uniquement sur votre iPhone."
+    a: "Non. Velcrypt n’a ni cloud ni compte. Les photos importées sont chiffrées et stockées uniquement sur votre iPhone."
 ---
 
 La pellicule est l’endroit le plus consulté de votre téléphone. Quiconque l’emprunte pour regarder une photo peut faire défiler tout le reste. Placer vos photos privées dans Velcrypt les sort de ce défilement et les met derrière un schéma et un chiffrement.

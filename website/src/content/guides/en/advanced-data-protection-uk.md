@@ -20,7 +20,7 @@ keywords:
   - "icloud end to end encryption uk"
   - "technical capability notice apple"
 datePublished: 2026-10-31
-dateModified: 2026-10-31
+dateModified: 2026-11-23
 summary: "Why ADP disappeared in the UK, what stays end-to-end encrypted, where the legal case stands and how UK users can keep photos out of iCloud."
 category: apple
 order: 63
@@ -119,7 +119,7 @@ You can’t get ADP, but you can decide what goes to iCloud in the first place. 
 
 Without ADP, the most reliable way to keep a photo away from Apple’s servers is not to put it there. An on-device vault encrypts files on the iPhone, with keys that never leave it.
 
-Velcrypt works this way. Photos, videos and documents you import are encrypted with AES-256-GCM, using keys derived from a 5×5 pattern you draw ([how the encryption works](id:encryption)). There is no account and no server, and vault content is excluded from iCloud and computer backups ([on-device, no account](id:offline-no-account)). Each pattern opens its own vault, so you can keep a decoy vault for when someone insists you unlock the app.
+Velcrypt works this way. Photos, videos and documents you import are encrypted with AES-256-GCM, using keys derived from a 5×5 pattern you draw ([how the encryption works](id:encryption)). There is no account and no cloud, and vault content is excluded from iCloud and computer backups ([on-device, no account](id:offline-no-account)). Each pattern opens its own vault, so you can keep a decoy vault for when someone insists you unlock the app.
 
 After importing, delete the originals from the Photos library and Recently Deleted, or they’ll keep syncing; see [deleting originals after import](id:delete-original-photos-after-import). If you want a safety net, Velcrypt can create an encrypted backup file protected by a backup password you choose. That file is encrypted before it leaves the app, so even if you save it to iCloud Drive under standard protection, Apple only stores ciphertext.
 

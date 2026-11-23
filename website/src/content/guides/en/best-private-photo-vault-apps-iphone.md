@@ -20,7 +20,7 @@ keywords:
   - "keepsafe alternatives"
   - "hidden photo app iphone"
 datePublished: 2026-10-21
-dateModified: 2026-10-22
+dateModified: 2026-11-23
 summary: "Seven criteria for choosing a photo vault and an honest look at Apple’s tools, Keepsafe, Private Photo Vault, calculator vaults and Velcrypt."
 category: choosing
 order: 20
@@ -115,7 +115,7 @@ We’re not aware of a widely used, actively maintained open-source photo vault 
 
 ## Velcrypt
 
-Velcrypt is a native iPhone app that stores photos, videos and documents in encrypted vaults on the device. You unlock a vault by drawing a pattern on a 5×5 grid ([pattern lock](id:pattern-lock)). Every pattern opens its own vault, and an unfamiliar pattern simply opens an empty one, so the app never reveals how many vaults exist ([hidden vaults](id:hidden-vaults)). Files are encrypted with AES-256-GCM using keys derived from the pattern ([encryption](id:encryption)). There is no account, no server and no upload ([offline, no account](id:offline-no-account)). It comes as a free version with one vault and up to 50 items, plus an optional Premium upgrade with unlimited items, more vaults and alternate app icons.
+Velcrypt is a native iPhone app that stores photos, videos and documents in encrypted vaults on the device. You unlock a vault by drawing a pattern on a 5×5 grid ([pattern lock](id:pattern-lock)). Every pattern opens its own vault, and an unfamiliar pattern simply opens an empty one, so the app never reveals how many vaults exist ([hidden vaults](id:hidden-vaults)). Files are encrypted with AES-256-GCM using keys derived from the pattern ([encryption](id:encryption)). There is no account, no cloud and no upload ([offline, no account](id:offline-no-account)). It comes as a free version with one vault and up to 50 items, plus an optional Premium upgrade with unlimited items, more vaults and alternate app icons.
 
 Its limits are deliberate but real:
 

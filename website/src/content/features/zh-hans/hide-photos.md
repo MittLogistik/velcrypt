@@ -14,7 +14,7 @@ keyFacts:
 primaryKeyword: "iPhone 隐藏照片"
 keywords: ["照片加密 App", "iPhone 私密相册", "iPhone 照片保险箱", "照片上锁 App", "加密相册 iPhone"]
 datePublished: 2026-10-21
-dateModified: 2026-10-22
+dateModified: 2026-11-23
 summary: "把照片导入为加密副本，清理原件和「最近删除」，再在相册中缩放、滑动浏览。"
 status: available
 schemaType: WebPage
@@ -28,7 +28,7 @@ faq:
   - q: "Velcrypt 里的照片和「已隐藏」相簿里的照片有什么不同？"
     a: "有区别。「已隐藏」相簿仍然属于你的「照片」图库，并且可以通过 iCloud 照片同步。Velcrypt 中的照片使用由你的图案派生的密钥加密，不包含在 iCloud 或电脑备份中。"
   - q: "Velcrypt 会把我的照片上传到任何地方吗？"
-    a: "不会。Velcrypt 没有服务器，也没有账户。导入的照片经过加密，只保存在你的 iPhone 上。"
+    a: "不会。Velcrypt 不上云，也没有账户。导入的照片经过加密，只保存在你的 iPhone 上。"
 ---
 
 相机胶卷是你手机上被翻看最多的地方。任何人借你的手机看一张照片，都可能顺手往下滑，看到其他所有内容。把私密照片移进 Velcrypt，就能让它们离开那条滚动的时间线，藏到图案和加密之后。

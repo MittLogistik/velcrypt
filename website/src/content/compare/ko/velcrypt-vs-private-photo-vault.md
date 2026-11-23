@@ -14,7 +14,7 @@ keyFacts:
 primaryKeyword: "private photo vault 비교"
 keywords: ["velcrypt vs private photo vault", "private photo vault 대안", "private photo vault 안전", "사진 금고 위장 비밀번호", "패턴 잠금 사진 금고"]
 datePublished: 2026-10-21
-dateModified: 2026-10-22
+dateModified: 2026-11-23
 summary: "위장·침입 기능을 갖춘 PIN 기반 금고와, 계정 없는 패턴 기반 암호화 금고를 중립적으로 나란히 비교합니다."
 competitor: "Private Photo Vault"
 lastChecked: "2026년 10월"
@@ -91,7 +91,7 @@ Private Photo Vault의 경우 작성 시점에 이에 상응하는 공개 기술
 ## Velcrypt가 더 잘 맞을 수 있는 경우
 
 - **서로를 드러내지 않는 금고를 원할 때.** 금고 목록도, 모르는 패턴에 대한 오류도 없습니다.
-- **계정과 서버가 없기를 원할 때.** [오프라인, 계정 없음](id:offline-no-account)을 참고하세요.
+- **계정과 클라우드가 없기를 원할 때.** [오프라인, 계정 없음](id:offline-no-account)을 참고하세요.
 - **문서화된 암호화를 원할 때.** 알고리즘과 키 처리 방식이 공개되어 있습니다.
 - **문서도 보관하고 싶을 때.** Velcrypt는 사진, 동영상과 함께 파일 앱의 문서도 가져옵니다.
 

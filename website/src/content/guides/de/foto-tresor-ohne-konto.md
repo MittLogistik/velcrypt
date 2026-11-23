@@ -20,7 +20,7 @@ keywords:
   - "foto tresor nur auf dem iphone"
   - "foto tresor ohne internet"
 datePublished: 2026-10-21
-dateModified: 2026-10-22
+dateModified: 2026-11-23
 summary: "Was du mit einem Foto-Tresor ohne Konto und Cloud gewinnst, was du verlierst – und einfache Tests, ob eine App wirklich offline bleibt."
 category: choosing
 order: 23
@@ -32,7 +32,7 @@ related:
   - travelling-with-private-photos
 faq:
   - q: "Gibt es eine Foto-Tresor-App, die kein Konto braucht?"
-    a: "Ja. Manche Tresore speichern alles auf dem iPhone und fragen nie nach E-Mail oder Anmeldung. Velcrypt ist einer davon: kein Konto, keine Server, keine Uploads."
+    a: "Ja. Manche Tresore speichern alles auf dem iPhone und fragen nie nach E-Mail oder Anmeldung. Velcrypt ist einer davon: kein Konto, keine Cloud, keine Uploads."
   - q: "Kann ich Fotos aus einem Offline-Tresor wiederherstellen, wenn ich mein Handy verliere?"
     a: "Nur wenn du anderswo eine Kopie hast. Offline-Tresore, die ihre Inhalte von Backups ausnehmen, können Dateien von einem verlorenen, kaputten oder gelöschten Handy nicht wiederherstellen."
   - q: "Wie prüfe ich, ob eine Tresor-App offline funktioniert?"
@@ -40,7 +40,7 @@ faq:
   - q: "Ist ein Offline-Tresor sicherer als ein Cloud-Tresor?"
     a: "Er beseitigt mehrere Risiken, etwa Kontoübernahme, Server-Leaks und Zugriff durch den Anbieter. Gegen jemanden, der dein Handy und dein Geheimnis hat, schützt er nicht, und er bringt das Risiko eines endgültigen Verlusts mit."
   - q: "Braucht ein Offline-Tresor für Käufe trotzdem Internet?"
-    a: "In-App-Käufe laufen über Apples App Store und brauchen während des Kaufs eine Verbindung. Das ist unabhängig davon, wo deine Dateien gespeichert sind."
+    a: "In-App-Käufe laufen über Apples App Store und brauchen während des Kaufs eine Verbindung. Das ist unabhängig davon, wo deine Dateien gespeichert sind. Bei Velcrypt sind Käufe das Einzige, was online geht: Die App kommuniziert mit Apples App Store und mit ihrem Kaufdienstleister RevenueCat."
 ---
 
 Die meisten Apps wollen heute, dass du dich zuerst registrierst. Bei einem Foto-Tresor lohnt es sich, diese Gewohnheit zu hinterfragen. Jedes Konto ist eine Verbindung zwischen dir und der App auf einem fremden Server, und jede Cloud-Kopie ist ein weiterer Ort, an dem deine Fotos existieren. Ein Tresor ohne Konto geht anders vor: nichts zum Anmelden, nichts hochgeladen, alles auf dem Handy. Hier erfährst du, was dir das bringt und was es kostet.
@@ -110,7 +110,7 @@ Scrolle auf der App-Store-Seite der App zu **App-Datenschutz**. Eine App ohne Ko
 
 ### 3. Den App-Datenschutzbericht nutzen
 
-iOS kann aufzeichnen, welche Domains jede App kontaktiert. Schalte das unter Einstellungen › Datenschutz & Sicherheit › **App-Datenschutzbericht** ein, nutze den Tresor ein paar Tage normal und sieh dir dann den Bericht an. Ein Tresor, der angeblich offline ist, sollte keine Liste von Analyse- oder Werbedomains zeigen. Verbindungen zu Apples eigenen Diensten, etwa für Käufe, sind normal.
+iOS kann aufzeichnen, welche Domains jede App kontaktiert. Schalte das unter Einstellungen › Datenschutz & Sicherheit › **App-Datenschutzbericht** ein, nutze den Tresor ein paar Tage normal und sieh dir dann den Bericht an. Ein Tresor, der angeblich offline ist, sollte keine Liste von Analyse- oder Werbedomains zeigen. Verbindungen für Käufe sind normal, etwa zu Apples eigenen Diensten oder zu einem Kaufdienstleister wie RevenueCat.
 
 ## Anzeichen, dass eine App insgeheim auf die Cloud setzt
 
@@ -123,7 +123,7 @@ Nichts davon macht eine App schlecht. Es bedeutet nur, dass sie nicht die Art Tr
 
 ## Wo Velcrypt ins Spiel kommt
 
-Velcrypt ist als Tresor ohne Konto direkt auf dem Gerät gebaut. Keine Registrierung, keine E-Mail, keine Server, keine Uploads und keine Analyse dessen, was du speicherst ([offline, ohne Konto](id:offline-no-account)). Fotos, Videos und Dokumente werden auf dem iPhone mit AES-256-GCM verschlüsselt, mit Schlüsseln, die aus dem gezeichneten Muster abgeleitet werden ([Verschlüsselung](id:encryption)).
+Velcrypt ist als Tresor ohne Konto direkt auf dem Gerät gebaut. Keine Registrierung, keine E-Mail, keine Cloud, keine Uploads und keine Analyse dessen, was du speicherst ([offline, ohne Konto](id:offline-no-account)). Der einzige Netzwerkverkehr ist für optionale In-App-Käufe, über Apples App Store und RevenueCat – das sind also die einzigen Verbindungen, die du im App-Datenschutzbericht sehen solltest. Fotos, Videos und Dokumente werden auf dem iPhone mit AES-256-GCM verschlüsselt, mit Schlüsseln, die aus dem gezeichneten Muster abgeleitet werden ([Verschlüsselung](id:encryption)).
 
 Damit bringt die App auch die oben beschriebenen Kompromisse mit. Tresorinhalte sind von iCloud- und Computer-Backups ausgeschlossen. Verlierst du das Handy, hilft nur ein verschlüsseltes Backup, das du vorher selbst erstellt hast; ein vergessenes Muster lässt sich nicht wiederherstellen – weder von dir noch von uns. Was du dann tun kannst und was du nicht erwarten solltest, erklärt [Tresor-Muster vergessen?](id:forgot-vault-pattern). Das verschlüsselte Backup ist kostenlos: eine passwortgeschützte Datei, die du selbst speicherst und die Velcrypt nie erhält.
 

@@ -14,7 +14,7 @@ keyFacts:
 primaryKeyword: "alternativ till keepsafe"
 keywords: ["keepsafe alternativ iphone", "appar som keepsafe", "byta från keepsafe", "ersättare för keepsafe", "fotovalv utan konto"]
 datePublished: 2026-10-21
-dateModified: 2026-10-22
+dateModified: 2026-11-23
 summary: "Varför folk letar efter ett alternativ till Keepsafe, vad du ska kontrollera i ett fotovalv och hur du flyttar bilderna utan att lämna kopior kvar."
 competitor: "Keepsafe"
 lastChecked: "oktober 2026"
@@ -68,7 +68,7 @@ Ett fotovalv är en app som förvarar utvalda bilder och videor separat från di
 
 <!-- TODO verify -->
 
-**Velcrypt** håller allt på iPhonen, utan konto och utan servrar. Du låser upp genom att rita ett mönster på ett 5×5-rutnät, och varje mönster öppnar ett eget valv; ett okänt mönster öppnar ett tomt valv, vilket ger dig [trovärdigt förnekande](id:plausible-deniability-explained). Filerna krypteras med AES-256-GCM. Den ärliga avvägningen: valvdata ingår inte i iCloud- eller datorsäkerhetskopior, så ett glömt mönster går inte att ångra, och en förlorad telefon tar valven med sig om du inte själv har skapat en krypterad säkerhetskopia. Den [direkta jämförelsen med Keepsafe](id:velcrypt-vs-keepsafe) ställer de två sida vid sida.
+**Velcrypt** håller allt på iPhonen, utan konto och utan moln. Du låser upp genom att rita ett mönster på ett 5×5-rutnät, och varje mönster öppnar ett eget valv; ett okänt mönster öppnar ett tomt valv, vilket ger dig [trovärdigt förnekande](id:plausible-deniability-explained). Filerna krypteras med AES-256-GCM. Den ärliga avvägningen: valvdata ingår inte i iCloud- eller datorsäkerhetskopior, så ett glömt mönster går inte att ångra, och en förlorad telefon tar valven med sig om du inte själv har skapat en krypterad säkerhetskopia. Den [direkta jämförelsen med Keepsafe](id:velcrypt-vs-keepsafe) ställer de två sida vid sida.
 
 **Apples inbyggda alternativ** kostar ingenting. Albumet [Gömda](id:velcrypt-vs-iphone-hidden-album) är enkelt och synkas, men öppnas med enhetens lösenkod. [Låsta anteckningar](id:velcrypt-vs-apple-notes-locked-notes) passar för några få känsliga bilder eller skanningar.
 

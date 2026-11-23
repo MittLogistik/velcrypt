@@ -14,7 +14,7 @@ keyFacts:
 primaryKeyword: "velcrypt preguntas frecuentes"
 keywords: ["dudas velcrypt", "cómo funciona velcrypt", "preguntas app bóveda de fotos", "ayuda patrón velcrypt", "copia de seguridad velcrypt"]
 datePublished: 2026-10-21
-dateModified: 2026-10-22
+dateModified: 2026-11-23
 schemaType: FAQPage
 order: 3
 related: [security, pricing, support, pattern-lock, forgot-vault-pattern, hidden-vaults]
@@ -87,7 +87,7 @@ faqGroups:
       - q: "¿Velcrypt sube mis fotos?"
         a: "No. Velcrypt no tiene servidores para tu contenido y los archivos de las bóvedas nunca salen de tu iPhone, salvo que tú los exportes o guardes una copia de seguridad cifrada donde elijas."
       - q: "¿Velcrypt recopila analítica?"
-        a: "Velcrypt no recopila analítica sobre el contenido de las bóvedas. Si en los ajustes de iOS has elegido compartir análisis con los desarrolladores de apps, Apple puede compartir con nosotros datos de fallos y diagnóstico."
+        a: "Velcrypt no recopila analítica sobre el contenido de las bóvedas. Las compras dentro de la app las gestionan el App Store de Apple y nuestro proveedor de compras RevenueCat, que también nos da estadísticas de ventas basadas en tu historial de compras y un identificador anónimo, no vinculados a tu identidad. Si en los ajustes de iOS has elegido compartir análisis con los desarrolladores de apps, Apple puede compartir con nosotros datos de fallos y diagnóstico."
       - q: "¿Otras personas pueden saber que uso Velcrypt?"
         a: "El icono de la app se ve en tu pantalla de inicio y las herramientas forenses podrían saber que Velcrypt guarda datos cifrados y, aproximadamente, cuántos. Velcrypt oculta el número de bóvedas y su contenido, no su propia existencia."
       - q: "¿Velcrypt muestra anuncios o vende datos?"

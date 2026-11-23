@@ -20,7 +20,7 @@ keywords:
   - "苹果 后门 英国政府"
   - "高级数据保护 无法开启"
 datePublished: 2026-10-31
-dateModified: 2026-10-31
+dateModified: 2026-11-23
 summary: "ADP 为何在英国消失、哪些数据仍是端对端加密、诉讼进展，以及英国用户如何让照片不进入 iCloud。"
 category: apple
 order: 63
@@ -119,7 +119,7 @@ iMessage 信息和 FaceTime 通话在全球范围内同样仍是端对端加密�
 
 没有 ADP 时，让照片远离 Apple 服务器最可靠的方法，就是一开始就不把它放上去。设备上的保险库在 iPhone 内部加密文件，密钥从不离开设备。
 
-Velcrypt 就是这样工作的。你导入的照片、视频和文档用 AES-256-GCM 加密，密钥从你画出的 5×5 图案派生（[加密如何运作](id:encryption)）。没有账户，也没有服务器，保险库内容不包含在 iCloud 和电脑备份中（[本地运行，无需账户](id:offline-no-account)）。每个图案打开各自的保险库，所以当有人坚持要你打开 App 时，你可以准备一个诱饵保险库。
+Velcrypt 就是这样工作的。你导入的照片、视频和文档用 AES-256-GCM 加密，密钥从你画出的 5×5 图案派生（[加密如何运作](id:encryption)）。没有账户，也不上云，保险库内容不包含在 iCloud 和电脑备份中（[本地运行，无需账户](id:offline-no-account)）。每个图案打开各自的保险库，所以当有人坚持要你打开 App 时，你可以准备一个诱饵保险库。
 
 导入后，请从照片图库和“最近删除”中删除原件，否则它们会继续同步；参见[导入后删除原始照片](id:delete-original-photos-after-import)。如果想要一层保险，Velcrypt 可以创建一个由你自设备份密码保护的加密备份文件。这个文件在离开 App 之前就已加密，因此即使你把它存到标准数据保护下的 iCloud 云盘，Apple 存储的也只是密文。
 

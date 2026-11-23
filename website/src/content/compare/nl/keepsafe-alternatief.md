@@ -14,7 +14,7 @@ keyFacts:
 primaryKeyword: "keepsafe alternatief"
 keywords: ["keepsafe alternatief iphone", "apps zoals keepsafe", "overstappen van keepsafe", "vervanger voor keepsafe", "fotokluis zonder account"]
 datePublished: 2026-10-21
-dateModified: 2026-10-22
+dateModified: 2026-11-23
 summary: "Waarom mensen een alternatief voor Keepsafe zoeken, wat je bij elke fotokluis checkt en hoe je je foto’s verhuist zonder kopieën achter te laten."
 competitor: "Keepsafe"
 lastChecked: "oktober 2026"
@@ -68,7 +68,7 @@ Een fotokluis is een app die gekozen foto’s en video’s los van je hoofdbibli
 
 <!-- TODO verify -->
 
-**Velcrypt** houdt alles op de iPhone, zonder account en zonder servers. Je ontgrendelt door een patroon te tekenen op een raster van 5×5, en elk patroon opent een eigen kluis; een onbekend patroon opent een lege, wat je [plausibele ontkenning](id:plausible-deniability-explained) geeft. Bestanden worden versleuteld met AES-256-GCM. De eerlijke afweging: kluisgegevens zitten niet in iCloud- of computerback-ups, dus een verloren telefoon is alleen op te vangen met een versleuteld back-upbestand dat je zelf hebt gemaakt, en een vergeten patroon is niet terug te draaien. De [rechtstreekse vergelijking met Keepsafe](id:velcrypt-vs-keepsafe) zet de twee naast elkaar.
+**Velcrypt** houdt alles op de iPhone, zonder account en zonder cloud. Je ontgrendelt door een patroon te tekenen op een raster van 5×5, en elk patroon opent een eigen kluis; een onbekend patroon opent een lege, wat je [plausibele ontkenning](id:plausible-deniability-explained) geeft. Bestanden worden versleuteld met AES-256-GCM. De eerlijke afweging: kluisgegevens zitten niet in iCloud- of computerback-ups, dus een verloren telefoon is alleen op te vangen met een versleuteld back-upbestand dat je zelf hebt gemaakt, en een vergeten patroon is niet terug te draaien. De [rechtstreekse vergelijking met Keepsafe](id:velcrypt-vs-keepsafe) zet de twee naast elkaar.
 
 **De ingebouwde opties van Apple** kosten niets. Het [album Verborgen](id:velcrypt-vs-iphone-hidden-album) is makkelijk en synchroniseert, maar opent met de toegangscode van je toestel. [Vergrendelde notities](id:velcrypt-vs-apple-notes-locked-notes) zijn geschikt voor een paar gevoelige afbeeldingen of scans.
 

@@ -1,29 +1,32 @@
 ---
 pageId: privacy
 title: "Velcrypt Privacy Policy"
-description: "Velcrypt’s privacy policy: the app collects no personal data, vault content never leaves your iPhone, and the website uses no cookies or tracking."
+description: "Velcrypt’s privacy policy: vault content never leaves your iPhone, no account, purchases go through Apple and RevenueCat, and the site sets no cookies."
 h1: "Privacy Policy"
 navTitle: "Privacy Policy"
-answer: "The Velcrypt app collects no personal data: there is no account, vault content never leaves your iPhone, and there are no ads or analytics on what you store. The website sets no cookies and runs no tracking scripts."
+answer: "Vault content never leaves your iPhone, there is no account, and there are no ads or analytics on what you store. The app only goes online for optional in-app purchases: Apple and our purchase provider RevenueCat receive your Velcrypt purchase history and an anonymous ID, never your name, email or vault content. The website sets no cookies and runs no tracking."
 keyFacts:
-  - "The app collects no personal data and requires no account."
-  - "Vault content is encrypted on your iPhone and never sent to us."
-  - "Purchases are handled by Apple; we receive no payment details."
+  - "Vault content is encrypted on your iPhone and never sent to us or anyone else."
+  - "No account is needed, and the vault works fully offline."
+  - "Purchases go through Apple and RevenueCat; they see purchase history and an anonymous ID, not your name, email or vault."
+  - "No advertising identifier, no ads and no tracking across apps."
   - "The website uses no cookies and no analytics or tracking scripts."
   - "Backup files are stored only where you choose; we never receive them."
-  - "Effective date: 22 October 2026 (draft pending legal review)."
+  - "Effective date: 23 November 2026 (draft pending legal review)."
 primaryKeyword: "velcrypt privacy policy"
 keywords: ["velcrypt privacy", "velcrypt data collection", "does velcrypt collect data", "photo vault privacy policy"]
 datePublished: 2026-10-21
-dateModified: 2026-10-22
+dateModified: 2026-11-23
 schemaType: WebPage
 order: 6
 related: [terms, security, offline-no-account, support, about]
 faq:
   - q: "Does Velcrypt collect any data about me?"
-    a: "The app collects no personal data and has no account. If you have chosen to share analytics with app developers in iOS settings, Apple may share crash and diagnostic data with us; this never includes your vault content."
+    a: "Very little, and never your vault content. There is no account. For in-app purchases, our purchase provider RevenueCat receives your Velcrypt App Store purchase history, an anonymous app user ID and basic technical data such as app and iOS version; this is not linked to your identity. If you have chosen to share analytics with app developers in iOS settings, Apple may also share crash and diagnostic data with us."
   - q: "Can Velcrypt hand my photos to anyone?"
-    a: "No. Your vault content is encrypted on your iPhone and never sent to us, so we have nothing to disclose."
+    a: "No. Your vault content is encrypted on your iPhone and never sent to us or to anyone else, so we have nothing to disclose."
+  - q: "Why does the Velcrypt app connect to the internet?"
+    a: "Only for optional in-app purchases. The app talks to Apple’s App Store and to RevenueCat to show the Premium offer, complete or restore a purchase and unlock Premium. The vault itself works fully offline, and vault content is never sent anywhere."
   - q: "Does the Velcrypt website use cookies?"
     a: "No. The website sets no cookies and runs no analytics or tracking scripts. Our hosting provider processes standard request data, such as IP addresses, to deliver and secure the site."
 ---
@@ -32,19 +35,19 @@ faq:
 
 **Draft — pending legal review.** This policy describes our current practices accurately, but its wording has not yet been reviewed by a lawyer and may change before launch.
 
-**Effective date:** 22 October 2026
+**Effective date:** 23 November 2026
 
-This Privacy Policy explains what information Velcrypt (“we”, “us”), operated by Swedish Treats AB, Sweden, handles when you use the Velcrypt iPhone app and the velcrypt.app website. The short version: the app is designed so that we never receive your content, and we collect as little as possible everywhere else.
+This Privacy Policy explains what information Velcrypt (“we”, “us”), operated by Swedish Treats AB, Sweden, handles when you use the Velcrypt iPhone app and the velcrypt.app website. The short version: the app is designed so that your vault content never leaves your iPhone, and we collect as little as possible everywhere else. The only data the app sends is what optional in-app purchases need.
 
 ## The Velcrypt app
 
-### No personal data collected
+### No account, very little data
 
-The Velcrypt app does not collect personal data. There is no account, no sign-up, no email address and no login. We do not know who uses the app.
+There is no account, no sign-up, no email address and no login. We do not know who uses the app. The vault itself works fully offline. The app connects to the internet only for in-app purchases: it talks to Apple’s App Store and to RevenueCat, our purchase provider, as described under Purchases below. Apart from that purchase data, and the diagnostic data Apple may share if you opted in, the app collects no data about you.
 
 ### Vault content stays on your device
 
-Photos, videos and documents you add to Velcrypt are encrypted on your iPhone and stored there. They are never uploaded to us or to any server we operate, and we have no way to view, decrypt or recover them. Vault data is also excluded from iCloud and computer backups. How the encryption works is described on the [security model](id:security) page.
+Photos, videos and documents you add to Velcrypt are encrypted on your iPhone and stored there. They are never uploaded to us, to RevenueCat or to any other server, and we have no way to view, decrypt or recover them. The same applies to your patterns and keys. Vault data is also excluded from iCloud and computer backups. How the encryption works is described on the [security model](id:security) page.
 
 ### Encrypted backup files
 
@@ -52,11 +55,36 @@ If you use Settings → Backup, the app creates an encrypted `.velcrypt` file on
 
 ### No analytics on content, no ads
 
-The app contains no advertising and collects no analytics on your vault content. We do not sell, rent or share personal data, because we don’t collect it.
+The app contains no advertising and collects no analytics on your vault content. It does not collect the advertising identifier (IDFA) and does not track you across other companies’ apps or websites. We do not sell or rent personal data, and we share it only with the service providers described in this policy.
 
 ### Purchases
 
-Any purchase, such as the optional Premium upgrade, is processed by Apple through the App Store. Apple handles your payment; Velcrypt receives no payment details, and we do not receive your name, card number or billing address. The App Store confirms the purchase to the app on your device so it can unlock the relevant features. Apple’s own handling of your data is described at [apple.com/privacy](https://www.apple.com/privacy/).
+Any purchase, such as the optional Premium upgrade, is processed by Apple through the App Store. Apple handles your payment; Velcrypt receives no payment details, and we do not receive your name, card number or billing address. Apple’s own handling of your data is described at [apple.com/privacy](https://www.apple.com/privacy/).
+
+### RevenueCat, our purchase provider
+
+To manage the optional in-app purchases and show the Premium offer, the app uses the RevenueCat service of RevenueCat, Inc., USA. Apart from Apple’s App Store, RevenueCat is the only service the app connects to.
+
+**What RevenueCat receives:**
+
+- your App Store purchase history for Velcrypt purchases (transactions and receipts);
+- a random, anonymous app user ID generated on your iPhone; we do not link it to your name, email or identity;
+- basic technical data needed for the requests: app version, iOS version, device model, language and App Store country (storefront), currency, and the IP address that any network request carries.
+
+RevenueCat does not receive your name, email address, payment card or any vault content. The app does not collect the advertising identifier (IDFA), RevenueCat’s automatic collection of device identifiers is turned off, and there are no ads and no tracking across apps.
+
+**What it is used for:**
+
+- validating purchases and unlocking Premium;
+- restoring purchases;
+- sales and subscription statistics;
+- testing different designs and prices for the Premium offer (A/B tests). The design and texts of the offer screen may be downloaded from RevenueCat.
+
+On the App Store, Velcrypt’s privacy label shows this as “Data Not Linked to You: Purchases”: purchase history, used for app functionality and analytics, not linked to your identity and not used for tracking.
+
+**Transfer to the USA.** <!-- TODO: legal review --> RevenueCat is based in the United States, so this data is processed there. The transfer takes place under the safeguards in RevenueCat’s data processing terms, such as the EU Standard Contractual Clauses.
+
+How RevenueCat handles data is described in its own [privacy policy](https://www.revenuecat.com/privacy).
 
 ### Information Apple may share with us
 
@@ -82,13 +110,13 @@ If you email us — for example at support@velcrypt.app — we receive your emai
 
 ## Children
 
-Velcrypt is not directed at children, and we do not knowingly collect personal data from anyone, including children. Because the app collects no personal data, there is no child data to handle. If you believe a child has sent us personal information by email, contact us and we will delete it.
+Velcrypt is not directed at children, and we do not knowingly collect personal data from children. The app has no account and never asks who you are; the only purchase data it handles is the anonymous data described above. If you believe a child has sent us personal information by email, contact us and we will delete it.
 
 ## Your rights
 
 Depending on where you live, laws such as the EU and UK General Data Protection Regulation (GDPR) or the California Consumer Privacy Act (CCPA) may give you rights to access, correct, delete or restrict the use of your personal data, to object to processing, and to receive a copy of your data. You also have the right to complain to your local data protection authority.
 
-In practice, the only personal data we may hold about you is the content of emails you have sent us, and any diagnostic data Apple shares if you opted in. To exercise any of your rights, write to privacy@velcrypt.app. We do not sell personal data and do not use it for targeted advertising.
+In practice, the only personal data we may hold about you is the content of emails you have sent us, any diagnostic data Apple shares if you opted in, and the anonymous purchase data RevenueCat processes for us. To exercise any of your rights, write to privacy@velcrypt.app. We do not sell personal data and do not use it for targeted advertising.
 
 ## Security
 
@@ -96,7 +124,7 @@ We protect the limited information we hold with reasonable technical and organis
 
 ## Changes to this policy
 
-If our practices change, we will update this page and change the effective date at the top. Significant changes, such as adding analytics to the website, will be made here before they take effect.
+If our practices change, we will update this page and change the effective date at the top. Significant changes, such as adding analytics to the website or a new service provider to the app, will be made here before they take effect.
 
 ## Contact
 

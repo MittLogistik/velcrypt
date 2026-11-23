@@ -14,7 +14,7 @@ keyFacts:
 primaryKeyword: "alternativa ao keepsafe"
 keywords: ["alternativa ao keepsafe iphone", "apps parecidos com keepsafe", "sair do keepsafe", "substituto do keepsafe", "cofre de fotos sem conta"]
 datePublished: 2026-10-21
-dateModified: 2026-10-22
+dateModified: 2026-11-23
 summary: "Por que as pessoas procuram uma alternativa ao Keepsafe, o que verificar em qualquer cofre de fotos e como migrar sem deixar cópias para trás."
 competitor: "Keepsafe"
 lastChecked: "outubro de 2026"
@@ -68,7 +68,7 @@ Um cofre de fotos é um app que guarda fotos e vídeos escolhidos separados da s
 
 <!-- TODO verify -->
 
-O **Velcrypt** mantém tudo no iPhone, sem conta e sem servidores. Você desbloqueia desenhando um padrão em uma grade 5×5, e cada padrão abre seu próprio cofre; um padrão desconhecido abre um cofre vazio, o que dá a você [negação plausível](id:plausible-deniability-explained). Os arquivos são criptografados com AES-256-GCM. A contrapartida honesta: os dados do cofre não entram nos backups do iCloud nem do computador, então um padrão esquecido não tem volta, e um celular perdido só tem volta se você tiver criado um backup criptografado. A [comparação direta com o Keepsafe](id:velcrypt-vs-keepsafe) coloca os dois lado a lado.
+O **Velcrypt** mantém tudo no iPhone, sem conta e sem nuvem. Você desbloqueia desenhando um padrão em uma grade 5×5, e cada padrão abre seu próprio cofre; um padrão desconhecido abre um cofre vazio, o que dá a você [negação plausível](id:plausible-deniability-explained). Os arquivos são criptografados com AES-256-GCM. A contrapartida honesta: os dados do cofre não entram nos backups do iCloud nem do computador, então um padrão esquecido não tem volta, e um celular perdido só tem volta se você tiver criado um backup criptografado. A [comparação direta com o Keepsafe](id:velcrypt-vs-keepsafe) coloca os dois lado a lado.
 
 As **opções nativas da Apple** não custam nada. O [álbum Ocultos](id:velcrypt-vs-iphone-hidden-album) é fácil e sincroniza, mas abre com o código do aparelho. As [notas bloqueadas](id:velcrypt-vs-apple-notes-locked-notes) servem para algumas imagens ou digitalizações sensíveis.
 

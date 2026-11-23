@@ -14,7 +14,7 @@ keyFacts:
 primaryKeyword: "keepsafe alternative"
 keywords: ["keepsafe alternative iphone", "apps wie keepsafe", "von keepsafe wechseln", "keepsafe ersatz", "foto tresor ohne konto"]
 datePublished: 2026-10-21
-dateModified: 2026-10-22
+dateModified: 2026-11-23
 summary: "Warum Leute eine Keepsafe-Alternative suchen, worauf du bei jedem Foto-Tresor achten solltest und wie du ohne zurückbleibende Kopien umziehst."
 competitor: "Keepsafe"
 lastChecked: "Oktober 2026"
@@ -68,7 +68,7 @@ Ein Foto-Tresor ist eine App, die ausgewählte Fotos und Videos getrennt von dei
 
 <!-- TODO verify -->
 
-**Velcrypt** hält alles ohne Konto und ohne Server auf dem iPhone. Du entsperrst, indem du ein Muster auf ein 5×5-Raster zeichnest, und jedes Muster öffnet einen eigenen Tresor; ein unbekanntes Muster öffnet einen leeren, was dir [glaubhafte Abstreitbarkeit](id:plausible-deniability-explained) gibt. Dateien werden mit AES-256-GCM verschlüsselt. Der ehrliche Kompromiss: Tresordaten sind nicht in iCloud- oder Computer-Backups enthalten. Gegen ein verlorenes iPhone hilft nur ein verschlüsseltes Backup, das du selbst erstellst, und ein vergessenes Muster lässt sich nicht rückgängig machen. Der [direkte Vergleich mit Keepsafe](id:velcrypt-vs-keepsafe) stellt beide nebeneinander.
+**Velcrypt** hält alles ohne Konto und ohne Cloud auf dem iPhone. Du entsperrst, indem du ein Muster auf ein 5×5-Raster zeichnest, und jedes Muster öffnet einen eigenen Tresor; ein unbekanntes Muster öffnet einen leeren, was dir [glaubhafte Abstreitbarkeit](id:plausible-deniability-explained) gibt. Dateien werden mit AES-256-GCM verschlüsselt. Der ehrliche Kompromiss: Tresordaten sind nicht in iCloud- oder Computer-Backups enthalten. Gegen ein verlorenes iPhone hilft nur ein verschlüsseltes Backup, das du selbst erstellst, und ein vergessenes Muster lässt sich nicht rückgängig machen. Der [direkte Vergleich mit Keepsafe](id:velcrypt-vs-keepsafe) stellt beide nebeneinander.
 
 **Apples Bordmittel** kosten nichts. Das [Album „Ausgeblendet“](id:velcrypt-vs-iphone-hidden-album) ist einfach und synchronisiert, öffnet sich aber mit deinem Gerätecode. [Gesperrte Notizen](id:velcrypt-vs-apple-notes-locked-notes) eignen sich für ein paar sensible Bilder oder Scans.
 

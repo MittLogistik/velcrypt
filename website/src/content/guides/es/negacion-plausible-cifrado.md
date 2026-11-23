@@ -14,7 +14,7 @@ keyFacts:
 primaryKeyword: "negación plausible cifrado"
 keywords: ["qué es la negación plausible", "cifrado negable", "volumen oculto explicado", "negación plausible bóveda de fotos", "bóveda negable iphone"]
 datePublished: 2026-10-21
-dateModified: 2026-10-22
+dateModified: 2026-11-23
 summary: "El concepto detrás de los volúmenes ocultos y las bóvedas señuelo, cómo lo usa Velcrypt con los patrones desconocidos y lo que honestamente no puede hacer."
 category: security
 order: 42
@@ -110,4 +110,4 @@ La tecnología aporta la posibilidad; tu comportamiento aporta la verosimilitud.
 
 ## Dónde encaja Velcrypt
 
-Velcrypt combina una estructura negable con un cifrado sólido: AES-256-GCM mediante Apple CryptoKit, claves derivadas de tu patrón con PBKDF2-HMAC-SHA512 (al menos 600.000 iteraciones) y claves por archivo derivadas con HKDF. Todo se queda en el dispositivo, sin cuenta y sin ningún servidor que pueda revelar cuántas bóvedas tienes. La [página de cifrado](id:encryption) tiene los detalles, y el [resumen de seguridad](id:security) enumera las amenazas que no está diseñada para detener.
+Velcrypt combina una estructura negable con un cifrado sólido: AES-256-GCM mediante Apple CryptoKit, claves derivadas de tu patrón con PBKDF2-HMAC-SHA512 (al menos 600.000 iteraciones) y claves por archivo derivadas con HKDF. Todo se queda en el dispositivo, sin cuenta y sin ninguna copia en la nube que pueda revelar cuántas bóvedas tienes. La [página de cifrado](id:encryption) tiene los detalles, y el [resumen de seguridad](id:security) enumera las amenazas que no está diseñada para detener.

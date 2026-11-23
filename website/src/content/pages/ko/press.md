@@ -14,7 +14,7 @@ keyFacts:
 primaryKeyword: "velcrypt 보도 자료"
 keywords: ["velcrypt 로고", "velcrypt 미디어 키트", "velcrypt 팩트 시트", "velcrypt 브랜드 색상"]
 datePublished: 2026-10-21
-dateModified: 2026-10-22
+dateModified: 2026-11-23
 schemaType: WebPage
 order: 8
 related: [about, security, features, pricing]
@@ -37,7 +37,7 @@ Velcrypt는 비공개 사진, 동영상, 문서를 위한 iPhone 앱입니다. �
 
 ### 긴 버전
 
-Velcrypt는 비공개 사진, 동영상, 문서를 기기 안의 암호화된 금고에 보관하는 네이티브 iPhone 앱입니다. Face ID나 PIN 대신 5×5 점 격자에 패턴을 그려 금고를 엽니다. 오직 기억 속에만 있는 비밀입니다. 패턴마다 각각의 금고가 되며, 앱이 처음 보는 패턴은 빈 금고를 열기 때문에 금고가 몇 개인지 드러나지 않습니다. 파일은 Apple CryptoKit을 통해 AES-256-GCM으로 암호화됩니다. 계정, 서버, 금고 콘텐츠 추적이 없습니다. Velcrypt는 무료 버전과 선택형 Premium 업그레이드를 제공합니다.
+Velcrypt는 비공개 사진, 동영상, 문서를 기기 안의 암호화된 금고에 보관하는 네이티브 iPhone 앱입니다. Face ID나 PIN 대신 5×5 점 격자에 패턴을 그려 금고를 엽니다. 오직 기억 속에만 있는 비밀입니다. 패턴마다 각각의 금고가 되며, 앱이 처음 보는 패턴은 빈 금고를 열기 때문에 금고가 몇 개인지 드러나지 않습니다. 파일은 Apple CryptoKit을 통해 AES-256-GCM으로 암호화됩니다. 계정, 클라우드, 금고 콘텐츠 추적이 없습니다. Velcrypt는 무료 버전과 선택형 Premium 업그레이드를 제공합니다.
 
 ## 팩트 시트
 
@@ -52,7 +52,7 @@ Velcrypt는 비공개 사진, 동영상, 문서를 기기 안의 암호화된 �
 | 잠금 해제 | 5×5 점 격자 패턴, 설계상 Face ID·Touch ID 없음 |
 | 금고 | 패턴마다 각각의 금고, 금고 목록 없음 |
 | 암호화 | AES-256-GCM(Apple CryptoKit), PBKDF2-HMAC-SHA512 키 파생 |
-| 데이터 | 100% 기기 내 처리, 계정·클라우드 동기화·광고 없음 |
+| 데이터 | 금고 콘텐츠 100% 기기 내 처리, 계정·클라우드 동기화·광고 없음, 네트워크는 인앱 구매에만 사용(App Store, RevenueCat) |
 | 백업 | 무료 수동 암호화 백업 파일(.velcrypt), 사용자가 정한 암호로 보호 |
 | 비상 패턴 | 예(Premium): 위장 금고를 열고 다른 금고를 영구 삭제 |
 | 언론 문의 | press@velcrypt.app |
@@ -85,7 +85,7 @@ Velcrypt는 비공개 사진, 동영상, 문서를 기기 안의 암호화된 �
 
 - Velcrypt는 독립적인 감사를 **받지 않았습니다**. 감사를 받은 것으로 표현하지 말아 주세요.
 - 암호화 백업은 제공되며 무료입니다. 비상 패턴은 Premium에서 제공됩니다. 경찰이나 국경 검사를 피하는 수단이 아니라 개인 안전을 위한 기능으로 소개해 주세요.
-- Velcrypt는 잊어버린 패턴을 복구할 수 없습니다. 계정이나 서버가 없다는 설계의 의도된 결과입니다.
+- Velcrypt는 잊어버린 패턴을 복구할 수 없습니다. 계정이나 클라우드가 없다는 설계의 의도된 결과입니다.
 - 아직 인용할 언론 보도가 없으며, 사용자 수나 평점은 공개하지 않습니다.
 
 앱의 원칙은 [Velcrypt 소개](id:about)에서, Premium에 포함된 항목과 가격은 [가격](id:pricing)에서 확인하세요.

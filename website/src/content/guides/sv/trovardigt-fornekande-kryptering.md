@@ -14,7 +14,7 @@ keyFacts:
 primaryKeyword: "trovärdigt förnekande kryptering"
 keywords: ["vad är plausible deniability", "förnekbar kryptering", "dold volym förklarad", "plausible deniability fotovalv", "förnekbart valv iphone"]
 datePublished: 2026-10-21
-dateModified: 2026-10-22
+dateModified: 2026-11-23
 summary: "Idén bakom dolda volymer och lockbetesvalv, hur Velcrypts design med okända mönster använder den och vad den ärligt talat inte kan göra."
 category: security
 order: 42
@@ -110,4 +110,4 @@ Tekniken ger möjligheten; ditt beteende ger trovärdigheten.
 
 ## Var Velcrypt passar in
 
-Velcrypt kombinerar en förnekbar struktur med stark kryptering: AES-256-GCM via Apple CryptoKit, nycklar härledda från ditt mönster med PBKDF2-HMAC-SHA512 (minst 600 000 iterationer) och nycklar per fil härledda med HKDF. Allt stannar på enheten, utan konto och utan server som skulle kunna avslöja hur många valv du har. Sidan om [krypteringen](id:encryption) har detaljerna, och [säkerhetsöversikten](id:security) räknar upp de hot den inte är byggd för att stoppa.
+Velcrypt kombinerar en förnekbar struktur med stark kryptering: AES-256-GCM via Apple CryptoKit, nycklar härledda från ditt mönster med PBKDF2-HMAC-SHA512 (minst 600 000 iterationer) och nycklar per fil härledda med HKDF. Allt stannar på enheten, utan konto och utan molnkopia som skulle kunna avslöja hur många valv du har. Sidan om [krypteringen](id:encryption) har detaljerna, och [säkerhetsöversikten](id:security) räknar upp de hot den inte är byggd för att stoppa.

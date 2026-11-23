@@ -14,7 +14,7 @@ keyFacts:
 primaryKeyword: "velcrypt vs keepsafe"
 keywords: ["keepsafe vs velcrypt", "keepsafe vergelijking", "keepsafe fotokluis alternatief", "fotokluis zonder account", "keepsafe cloudback-up"]
 datePublished: 2026-10-21
-dateModified: 2026-10-22
+dateModified: 2026-11-23
 summary: "Een lokale kluis zonder account tegenover een kluis met account en cloudback-up. Waar elk van beide past, naast elkaar gezet."
 competitor: "Keepsafe"
 lastChecked: "oktober 2026"
@@ -65,7 +65,7 @@ Geen van beide benaderingen is altijd beter. De ene ruilt gemak in voor zo min m
 
 Een account is een gemaksfunctie. Daarmee kan een app je kluis op een nieuwe telefoon terugzetten en tussen apparaten synchroniseren. Het betekent ook dat een bedrijf een identificatie van jou bewaart en dat er, als je cloudback-up gebruikt, een kopie van je bestanden op servers staat waar jij geen controle over hebt, beschermd door de versleuteling en het toegangsbeleid van die dienst.
 
-Velcrypt kiest de tegenovergestelde positie. Er is geen registratie, geen e-mail en geen server, zoals uitgelegd op [offline, zonder account](id:offline-no-account). In versie 1 zijn kluisgegevens uitgesloten van iCloud- en Finder-back-ups. Het eerlijke gevolg is dat niemand ze voor je kan terugzetten: Apple niet, Velcrypt niet en jij ook niet. Maakt dat je ongerust, lees dan eerst [kluispatroon vergeten](id:forgot-vault-pattern) voordat je beslist.
+Velcrypt kiest de tegenovergestelde positie. Er is geen registratie, geen e-mail en geen cloud, zoals uitgelegd op [offline, zonder account](id:offline-no-account). In versie 1 zijn kluisgegevens uitgesloten van iCloud- en Finder-back-ups. Het eerlijke gevolg is dat niemand ze voor je kan terugzetten: Apple niet, Velcrypt niet en jij ook niet. Maakt dat je ongerust, lees dan eerst [kluispatroon vergeten](id:forgot-vault-pattern) voordat je beslist.
 
 ## Ontgrendelen: patroon tegenover pincode en biometrie
 
@@ -95,7 +95,7 @@ Bij Velcrypt zit dat in de structuur, niet in een extraatje. Elk patroon is een 
 ## Wanneer Velcrypt misschien beter bij je past
 
 - **Je wilt geen account.** Niets koppelt je kluis aan een e-mailadres of identiteit.
-- **Je wilt dat niets de telefoon verlaat.** Geen uploads, geen servers, geen analyse van kluisinhoud.
+- **Je wilt dat je kluis op de telefoon blijft.** Geen uploads, geen cloud, geen analyse van kluisinhoud.
 - **Je wilt kunnen ontkennen.** Aparte kluizen zonder lijst, waarbij een onbekend patroon niets verraadt.
 - **Je wilt gepubliceerde cryptodetails.** Velcrypt documenteert zijn algoritmen op de [beveiligingspagina](id:security).
 

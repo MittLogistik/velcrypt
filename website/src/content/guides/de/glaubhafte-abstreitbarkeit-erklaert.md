@@ -14,7 +14,7 @@ keyFacts:
 primaryKeyword: "glaubhafte abstreitbarkeit verschlüsselung"
 keywords: ["was ist glaubhafte abstreitbarkeit", "abstreitbare verschlüsselung", "verstecktes volume erklärt", "plausible deniability foto tresor", "abstreitbarer tresor iphone"]
 datePublished: 2026-10-21
-dateModified: 2026-10-31
+dateModified: 2026-11-23
 summary: "Das Konzept hinter versteckten Volumes und Köder-Tresoren, wie Velcrypts Design mit unbekannten Mustern es nutzt – und was es ehrlicherweise nicht kann."
 category: security
 order: 42
@@ -110,4 +110,4 @@ Die Technik liefert die Möglichkeit, dein Verhalten die Glaubwürdigkeit.
 
 ## Wo Velcrypt ins Spiel kommt
 
-Velcrypt verbindet abstreitbare Struktur mit starker Verschlüsselung: AES-256-GCM über Apple CryptoKit, Schlüssel aus deinem Muster per PBKDF2-HMAC-SHA512 (mindestens 600.000 Iterationen) und Schlüssel pro Datei per HKDF. Alles bleibt auf dem Gerät, ohne Konto und ohne Server, der verraten könnte, wie viele Tresore du hast. Die [Seite zur Verschlüsselung](id:encryption) hat die Details, und die [Sicherheitsübersicht](id:security) nennt die Bedrohungen, gegen die die App nicht gebaut ist.
+Velcrypt verbindet abstreitbare Struktur mit starker Verschlüsselung: AES-256-GCM über Apple CryptoKit, Schlüssel aus deinem Muster per PBKDF2-HMAC-SHA512 (mindestens 600.000 Iterationen) und Schlüssel pro Datei per HKDF. Alles bleibt auf dem Gerät, ohne Konto und ohne Cloud-Kopie, die verraten könnte, wie viele Tresore du hast. Die [Seite zur Verschlüsselung](id:encryption) hat die Details, und die [Sicherheitsübersicht](id:security) nennt die Bedrohungen, gegen die die App nicht gebaut ist.

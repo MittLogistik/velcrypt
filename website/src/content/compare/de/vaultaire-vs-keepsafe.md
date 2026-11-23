@@ -4,7 +4,7 @@ title: "Vaultaire vs Keepsafe: Welcher Foto-Tresor fürs iPhone?"
 description: "Vaultaire vs Keepsafe im Vergleich: Konto, Entsperren, Täuschungs- und Notfalltresor, Backup, Wiederherstellung, Preis – und wo Velcrypt passt."
 h1: "Vaultaire vs Keepsafe"
 navTitle: "Vaultaire vs Keepsafe"
-answer: "Vaultaire und Keepsafe verstecken beide Fotos auf dem iPhone, aber unterschiedlich. Vaultaire nutzt laut Website ein 5×5-Muster, kein Konto, mehrere versteckte Tresore und ein verschlüsseltes iCloud-Backup. Keepsafe nutzt laut Store-Eintrag ein Konto, eine PIN mit Face ID und eine optionale Private Cloud. Velcrypt ist eine dritte Option: musterbasiert wie Vaultaire, aber ganz ohne Cloud und Datenerfassung."
+answer: "Vaultaire und Keepsafe verstecken beide Fotos auf dem iPhone, aber unterschiedlich. Vaultaire nutzt laut Website ein 5×5-Muster, kein Konto, mehrere versteckte Tresore und ein verschlüsseltes iCloud-Backup. Keepsafe nutzt laut Store-Eintrag ein Konto, eine PIN mit Face ID und eine optionale Private Cloud. Velcrypt ist eine dritte Option: musterbasiert wie Vaultaire, ohne Cloud; Tresorinhalte verlassen nie das Handy."
 keyFacts:
   - "Vaultaire braucht kein Konto; Keepsafe nutzt laut Store-Eintrag ein an eine E-Mail-Adresse gebundenes Konto."
   - "Vaultaire entsperrt mit einem Muster auf einem 5×5-Raster und verzichtet bewusst auf Face ID; Keepsafe nutzt eine PIN und unterstützt Face ID."
@@ -14,7 +14,7 @@ keyFacts:
 primaryKeyword: "vaultaire vs keepsafe"
 keywords: ["keepsafe vs vaultaire", "vaultaire test", "vaultaire alternative", "keepsafe alternative", "foto tresor app vergleich iphone", "beste foto tresor app iphone"]
 datePublished: 2026-10-31
-dateModified: 2026-10-31
+dateModified: 2026-11-23
 summary: "Zwei beliebte Foto-Tresore fürs iPhone im Vergleich: Konto, Entsperren, Köder-Tresore, Backup, Wiederherstellung und Preis. Plus: wo Velcrypt passt."
 competitor: "Vaultaire und Keepsafe"
 lastChecked: "Oktober 2026"
@@ -41,7 +41,7 @@ Vaultaire und Keepsafe gehören zu den Apps, die am häufigsten verglichen werde
 
 - **Wähle Vaultaire**, wenn du kein Konto, ein Muster statt einer PIN, versteckte Tresore, eine Notfalloption und ein verschlüsseltes iCloud-Backup mit Wiederherstellungsphrase willst.
 - **Wähle Keepsafe**, wenn du eine vertraute PIN mit Face ID, eine kontobasierte Cloud, Einbruchswarnungen oder eine App willst, die auch auf Android läuft.
-- **Zieh Velcrypt in Betracht**, wenn dir das Mustermodell von Vaultaire gefällt, du aber nichts in der Cloud und überhaupt keine Datenerfassung willst – und akzeptierst, dass es kein automatisches Backup und keine Wiederherstellungsphrase gibt.
+- **Zieh Velcrypt in Betracht**, wenn dir das Mustermodell von Vaultaire gefällt, du aber nichts in der Cloud und keine Analyse deines Tresors willst – und akzeptierst, dass es kein automatisches Backup und keine Wiederherstellungsphrase gibt.
 
 ## Funktionen im Vergleich
 
@@ -57,7 +57,7 @@ Vaultaire und Keepsafe gehören zu den Apps, die am häufigsten verglichen werde
 | Synchronisierung zwischen Geräten | iPhone und iPad, mit Pro | Über Konto und Cloud | Nicht angeboten |
 | Wiederherstellung bei Vergessen | Wiederherstellungsphrase aus 9 Wörtern | Unterschiedlich; kontobasierte Wiederherstellung womöglich verfügbar | Keine |
 | Einbruchswarnungen | Nicht angeboten | In Premium angeboten | Nicht angeboten |
-| Analyse | Standardmäßig aktiv, abschaltbar, laut Datenschutzerklärung | Hier nicht angegeben; siehe Datenschutzetikett | Keine; „Keine Daten erfasst“ |
+| Analyse | Standardmäßig aktiv, abschaltbar, laut Datenschutzerklärung | Hier nicht angegeben; siehe Datenschutzetikett | Keine zu Tresorinhalten; Datenschutzetikett „Nicht mit dir verknüpfte Daten: Käufe“ <!-- TODO verify iOS label --> |
 | Gratisversion | Bis zu 3 Tresore, 100 Fotos und 10 Videos | Kostenlose Stufe mit Limits | 1 Tresor, bis zu 50 Objekte |
 | Bezahlpläne (USD) | $1.99/Woche, $5.99/Monat, $19.99/Jahr (7 Tage Testphase), $39.99 lebenslang, Familienpläne | Premium-Abo | $1.99/Woche, $19.99/Jahr (3 Tage Testphase), $39.99 lebenslang (siehe [Preise](id:pricing)) |
 | Plattformen | iPhone und iPad (iOS 17+) | iOS und Android | iPhone (iOS 17+) |
@@ -72,7 +72,7 @@ Keepsafe ist um ein Konto herum gebaut. Laut App-Store-Eintrag registrierst du d
 
 Vaultaire geht beim Konto den umgekehrten Weg: Es gibt keine Registrierung, das Muster selbst ist der Schlüssel. Eine Cloud gibt es trotzdem. Laut Website ist ein verschlüsseltes Backup in deine eigene iCloud in der Gratisversion enthalten und standardmäßig aktiv, und mit einer Wiederherstellungsphrase aus 9 Wörtern stellst du einen Tresor wieder her, wenn du das Muster vergisst. Die Dateien werden auf dem iPhone verschlüsselt, bevor sie es verlassen.
 
-Velcrypt geht in dieselbe Richtung noch einen Schritt weiter. Es gibt kein Konto und keinerlei Cloud, Tresordaten sind von iCloud- und Computer-Backups ausgeschlossen, und die App stellt keine Netzwerkanfragen. Der Kompromiss ist real: Verlierst du das iPhone oder vergisst das Muster, kann niemand den Tresor wiederherstellen – außer du hast selbst unter Einstellungen → Backup eine verschlüsselte Backup-Datei erstellt. Die Details stehen unter [offline, ohne Konto](id:offline-no-account).
+Velcrypt geht in dieselbe Richtung noch einen Schritt weiter. Es gibt kein Konto und keinerlei Cloud, Tresordaten sind von iCloud- und Computer-Backups ausgeschlossen, und Tresorinhalte verlassen nie das Handy; online geht die App nur für In-App-Käufe. Der Kompromiss ist real: Verlierst du das iPhone oder vergisst das Muster, kann niemand den Tresor wiederherstellen – außer du hast selbst unter Einstellungen → Backup eine verschlüsselte Backup-Datei erstellt. Die Details stehen unter [offline, ohne Konto](id:offline-no-account).
 
 ## Entsperren: Muster statt PIN und Face ID
 
@@ -121,8 +121,8 @@ Vaultaire und Velcrypt kosten im US-Store beide $1.99 pro Woche, $19.99 pro Jahr
 
 ## Wann Velcrypt besser passen kann
 
-- **Nichts soll das iPhone verlassen.** Keine Cloud, keine Synchronisierung, keine Netzwerkanfragen und keine Analyse.
-- **Du willst eine App, die keine Daten erfasst.** Das Datenschutzetikett von Velcrypt im App Store lautet „Keine Daten erfasst“.
+- **Dein Tresor soll auf dem iPhone bleiben.** Keine Cloud, keine Synchronisierung und keine Analyse von Tresorinhalten; der einzige Netzwerkverkehr ist für In-App-Käufe.
+- **Du willst eine App, die fast keine Daten erfasst.** Das Datenschutzetikett von Velcrypt im App Store nennt nur „Nicht mit dir verknüpfte Daten: Käufe“.
 - **Du willst eine endgültige Notfalllöschung.** Niemand kann die gelöschten Tresore wiederherstellen, nicht einmal du – außer du hast eine Backup-Datei aufbewahrt.
 - **Dir gefällt das Mustermodell von Vaultaire**, aber nicht die Cloud, die dazugehört.
 

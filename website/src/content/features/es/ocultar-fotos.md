@@ -14,7 +14,7 @@ keyFacts:
 primaryKeyword: "app para ocultar fotos iphone"
 keywords: ["bóveda de fotos cifrada iphone", "app álbum de fotos privado", "esconder fotos iphone", "app para bloquear fotos", "bóveda de fotos secreta"]
 datePublished: 2026-10-21
-dateModified: 2026-10-22
+dateModified: 2026-11-23
 summary: "Importa fotos como copias cifradas, borra los originales y el álbum Eliminado y míralas en álbumes con zoom y deslizamiento."
 status: available
 schemaType: WebPage
@@ -28,7 +28,7 @@ faq:
   - q: "¿Es diferente ocultar una foto en Velcrypt que en el álbum Oculto del iPhone?"
     a: "Sí. El álbum Oculto sigue formando parte de tu fototeca y puede sincronizarse con Fotos de iCloud. Una foto en Velcrypt se cifra con claves derivadas de tu patrón y no se incluye en las copias de iCloud ni del ordenador."
   - q: "¿Velcrypt sube mis fotos a algún sitio?"
-    a: "No. Velcrypt no tiene servidores ni cuentas. Las fotos importadas se cifran y se guardan solo en tu iPhone."
+    a: "No. Velcrypt no tiene nube ni cuentas. Las fotos importadas se cifran y se guardan solo en tu iPhone."
 ---
 
 El carrete es el lugar más visitado de tu teléfono. Cualquiera a quien se lo dejes para ver una foto puede seguir deslizando y ver todo lo demás. Pasar tus fotos privadas a Velcrypt las saca de ese recorrido y las pone detrás de un patrón y de cifrado.

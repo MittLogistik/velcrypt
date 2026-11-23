@@ -14,7 +14,7 @@ keyFacts:
 primaryKeyword: "velcrypt private photo vault 比較"
 keywords: ["private photo vault 代わり", "private photo vault 比較", "private photo vault 違い", "写真 保管庫 ダミー パスワード", "パターンロック 写真 隠す アプリ"]
 datePublished: 2026-10-21
-dateModified: 2026-10-22
+dateModified: 2026-11-23
 summary: "ダミーと不正アクセス記録を備えたPIN式の保管庫と、パターン式でアカウント不要の暗号化保管庫を中立的に比較します。"
 competitor: "Private Photo Vault"
 lastChecked: "2026年10月"
@@ -91,7 +91,7 @@ Private Photo Vaultについては、執筆時点で同等の公開技術資料�
 ## Velcryptのほうが合うかもしれない人
 
 - **互いの存在を明かさない保管庫が欲しい。** 保管庫の一覧はなく、未知のパターンでもエラーは出ません。
-- **アカウントもサーバーも使いたくない。** [オフライン・アカウント不要](id:offline-no-account)をご覧ください。
+- **アカウントもクラウドも使いたくない。** [オフライン・アカウント不要](id:offline-no-account)をご覧ください。
 - **暗号化について説明されていてほしい。** アルゴリズムと鍵の扱いは公開されています。
 - **書類も保存したい。** Velcryptは写真や動画と一緒に、「ファイル」アプリの書類も読み込めます。
 

@@ -14,7 +14,7 @@ keyFacts:
 primaryKeyword: "velcrypt perguntas frequentes"
 keywords: ["dúvidas velcrypt", "como funciona o velcrypt", "perguntas app cofre de fotos", "ajuda padrão velcrypt", "backup velcrypt"]
 datePublished: 2026-10-21
-dateModified: 2026-10-22
+dateModified: 2026-11-23
 schemaType: FAQPage
 order: 3
 related: [security, pricing, support, pattern-lock, forgot-vault-pattern, hidden-vaults]
@@ -87,7 +87,7 @@ faqGroups:
       - q: "O Velcrypt envia minhas fotos para algum lugar?"
         a: "Não. O Velcrypt não tem servidores para o seu conteúdo, e os arquivos do cofre só saem do seu iPhone se você mesmo exportar itens ou salvar um backup criptografado em outro lugar."
       - q: "O Velcrypt coleta dados de análise?"
-        a: "O Velcrypt não coleta análises sobre o conteúdo dos cofres. Se você escolheu compartilhar análises com desenvolvedores nos Ajustes do iOS, a Apple pode compartilhar conosco dados de falhas e diagnóstico."
+        a: "O Velcrypt não coleta análises sobre o conteúdo dos cofres. As compras no app são processadas pela App Store da Apple e pela nossa provedora de compras RevenueCat, que também nos fornece estatísticas de vendas com base no seu histórico de compras e em um ID anônimo, não vinculados à sua identidade. Se você escolheu compartilhar análises com desenvolvedores nos Ajustes do iOS, a Apple pode compartilhar conosco dados de falhas e diagnóstico."
       - q: "Outras pessoas conseguem saber que eu uso o Velcrypt?"
         a: "O ícone do app aparece na sua Tela de Início, e ferramentas forenses podem perceber que o Velcrypt guarda dados criptografados e mais ou menos quanto. O Velcrypt esconde o número de cofres e o conteúdo deles, não a própria existência."
       - q: "O Velcrypt mostra anúncios ou vende dados?"

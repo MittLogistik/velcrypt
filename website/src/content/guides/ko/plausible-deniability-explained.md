@@ -14,7 +14,7 @@ keyFacts:
 primaryKeyword: "그럴듯한 부인 가능성 암호화"
 keywords: ["그럴듯한 부인 가능성이란", "부인 가능한 암호화", "숨겨진 볼륨이란", "부인 가능성 사진 금고", "아이폰 숨겨진 금고"]
 datePublished: 2026-10-21
-dateModified: 2026-10-22
+dateModified: 2026-11-23
 summary: "숨겨진 볼륨과 위장 금고에 담긴 개념, Velcrypt의 모르는 패턴 설계가 이를 활용하는 방식, 그리고 솔직히 할 수 없는 것."
 category: security
 order: 42
@@ -110,4 +110,4 @@ Velcrypt는 기기에 암호화된 데이터가 저장되어 있다는 사실을
 
 ## Velcrypt의 경우
 
-Velcrypt는 부인 가능한 구조와 강력한 암호화를 결합합니다. Apple CryptoKit을 통한 AES-256-GCM, PBKDF2-HMAC-SHA512(최소 600,000회 반복)로 패턴에서 파생된 키, HKDF로 파생된 파일별 키를 사용합니다. 모든 것이 기기에 머물며, 금고가 몇 개인지 드러낼 수 있는 계정도 서버도 없습니다. 자세한 내용은 [암호화 페이지](id:encryption)에 있고, [보안 개요](id:security)에는 막도록 설계되지 않은 위협이 정리되어 있습니다.
+Velcrypt는 부인 가능한 구조와 강력한 암호화를 결합합니다. Apple CryptoKit을 통한 AES-256-GCM, PBKDF2-HMAC-SHA512(최소 600,000회 반복)로 패턴에서 파생된 키, HKDF로 파생된 파일별 키를 사용합니다. 모든 것이 기기에 머물며, 금고가 몇 개인지 드러낼 수 있는 계정도 클라우드 사본도 없습니다. 자세한 내용은 [암호화 페이지](id:encryption)에 있고, [보안 개요](id:security)에는 막도록 설계되지 않은 위협이 정리되어 있습니다.

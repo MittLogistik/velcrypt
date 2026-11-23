@@ -14,7 +14,7 @@ keyFacts:
 primaryKeyword: "ordner mit passwort schützen iphone"
 keywords: ["dateien app sperren iphone", "ordner sperren iphone", "ordner passwort iphone", "dateien mit passwort schützen iphone", "sicherer ordner iphone", "dateien verstecken iphone"]
 datePublished: 2026-10-21
-dateModified: 2026-10-31
+dateModified: 2026-11-23
 summary: "Was die Dateien-App sperren kann und was nicht – und praktische Wege, einen Ordner mit Dokumenten auf dem iPhone zu schützen."
 category: hiding
 order: 6
@@ -105,6 +105,6 @@ Speziell zu Ausweisdokumenten und Gesundheitsunterlagen bietet der Anwendungsfal
 
 ## Wo Velcrypt ins Spiel kommt
 
-Velcrypt bewahrt [private Dokumente](id:private-documents) in denselben verschlüsselten Tresoren auf wie Fotos und Videos. Du importierst sie aus der Dateien-App, und sie werden auf dem Gerät mit AES-256-GCM verschlüsselt, mit Schlüsseln, die aus deinem Entsperrmuster abgeleitet werden. Es gibt kein Konto, und nichts geht an einen Server; was das praktisch bedeutet, erklärt die Seite [offline und ohne Konto](id:offline-no-account).
+Velcrypt bewahrt [private Dokumente](id:private-documents) in denselben verschlüsselten Tresoren auf wie Fotos und Videos. Du importierst sie aus der Dateien-App, und sie werden auf dem Gerät mit AES-256-GCM verschlüsselt, mit Schlüsseln, die aus deinem Entsperrmuster abgeleitet werden. Es gibt kein Konto, und keine Tresorinhalte gehen an einen Server; was das praktisch bedeutet, erklärt die Seite [offline und ohne Konto](id:offline-no-account).
 
 Weil Tresordaten von iCloud- und Computer-Backups ausgeschlossen sind, solltest du von jedem Dokument, das du nicht verlieren darfst, eine unabhängige Kopie an einem vertrauenswürdigen Ort aufbewahren. Geht das Handy verloren oder ist das Muster vergessen, kann niemand den Tresor öffnen – auch Velcrypt nicht.

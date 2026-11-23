@@ -20,7 +20,7 @@ keywords:
   - "cofre de fotos no aparelho iphone"
   - "cofre de fotos sem internet"
 datePublished: 2026-10-21
-dateModified: 2026-10-22
+dateModified: 2026-11-23
 summary: "O que você ganha ao escolher um cofre de fotos sem conta nem nuvem, o que perde e testes simples para conferir se um app fica mesmo offline."
 category: choosing
 order: 23
@@ -40,7 +40,7 @@ faq:
   - q: "Um cofre offline é mais seguro que um cofre na nuvem?"
     a: "Ele elimina vários riscos, como invasão de conta, vazamentos de servidor e acesso pelo provedor. Não protege contra alguém que tenha seu celular e seu segredo, e acrescenta o risco de perda definitiva."
   - q: "Um cofre offline ainda precisa de internet para compras?"
-    a: "As compras dentro do app passam pela App Store da Apple, que precisa de conexão no momento da compra. Isso é separado de onde seus arquivos ficam."
+    a: "As compras dentro do app passam pela App Store da Apple, que precisa de conexão no momento da compra. Isso é separado de onde seus arquivos ficam. No Velcrypt, as compras são a única coisa que usa a internet: o app se comunica com a App Store da Apple e com sua provedora de compras, a RevenueCat."
 ---
 
 A maioria dos apps hoje quer que você se cadastre primeiro. Num cofre de fotos, esse hábito merece um segundo olhar. Toda conta é um vínculo entre você e o app no servidor de outra pessoa, e toda cópia na nuvem é mais um lugar onde suas fotos existem. Um cofre sem conta segue outro caminho: nada para entrar, nada enviado, tudo no celular. Veja o que isso garante e quanto custa.
@@ -110,7 +110,7 @@ Na página do app na App Store, role até **Privacidade do App**. Um app sem con
 
 ### 3. Use o Relatório de Privacidade dos Apps
 
-O iOS pode registrar quais domínios cada app contata. Ative em Ajustes › Privacidade e Segurança › **Relatório de Privacidade dos Apps**, use o cofre normalmente por alguns dias e depois confira o relatório. Um cofre que se diz offline não deveria mostrar uma lista de domínios de análise ou publicidade. Contatos com serviços da própria Apple, como para compras, são normais.
+O iOS pode registrar quais domínios cada app contata. Ative em Ajustes › Privacidade e Segurança › **Relatório de Privacidade dos Apps**, use o cofre normalmente por alguns dias e depois confira o relatório. Um cofre que se diz offline não deveria mostrar uma lista de domínios de análise ou publicidade. Contatos para compras são normais, como com serviços da própria Apple ou com um provedor de compras como a RevenueCat.
 
 <!-- TODO verify iOS label -->
 
@@ -125,7 +125,7 @@ Nada disso torna um app ruim. Só significa que ele não é o tipo de cofre de q
 
 ## Onde o Velcrypt se encaixa
 
-O Velcrypt foi feito como um cofre no aparelho e sem conta. Não há cadastro, e-mail, servidores nem uploads, e nenhuma análise sobre o que você guarda ([offline, sem conta](id:offline-no-account)). Fotos, vídeos e documentos são criptografados no iPhone com AES-256-GCM, usando chaves derivadas do padrão que você desenha ([criptografia](id:encryption)).
+O Velcrypt foi feito como um cofre no aparelho e sem conta. Não há cadastro, e-mail, nuvem nem uploads, e nenhuma análise sobre o que você guarda ([offline, sem conta](id:offline-no-account)). O único tráfego de rede é para compras opcionais no app, pela App Store da Apple e pela RevenueCat, então esses são os únicos contatos que você deve ver no Relatório de Privacidade dos Apps. Fotos, vídeos e documentos são criptografados no iPhone com AES-256-GCM, usando chaves derivadas do padrão que você desenha ([criptografia](id:encryption)).
 
 Isso significa que ele também tem as contrapartidas descritas acima. O conteúdo do cofre fica fora dos backups do iCloud e do computador, então, se você esquecer o padrão, ou perder o celular sem ter um backup, o conteúdo não pode ser recuperado, nem por você nem por nós. Explicamos o que fazer e o que não esperar em [esqueceu o padrão do cofre?](id:forgot-vault-pattern). Para ter uma cópia sem criar conta, use o backup criptografado grátis em Ajustes → Backup: um arquivo protegido por senha que você guarda onde quiser.
 

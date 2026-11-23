@@ -14,7 +14,7 @@ keyFacts:
 primaryKeyword: "ver localização da foto iphone"
 keywords: ["onde a foto foi tirada iphone", "ver metadados foto iphone", "limpar metadados", "remover metadados", "apagar metadados", "removedor de metadados"]
 datePublished: 2026-10-31
-dateModified: 2026-10-31
+dateModified: 2026-11-23
 summary: "Veja a localização e os outros metadados de uma foto no app Fotos, explore a fototeca num mapa e controle a localização que você compartilha."
 category: practical
 order: 61
@@ -143,4 +143,4 @@ Qualquer app a que você dê acesso total às fotos consegue ler os metadados de
 
 ## Onde o Velcrypt se encaixa
 
-O Velcrypt não edita nem remove metadados; ele protege as fotos. As fotos que você importa para um cofre são criptografadas no seu iPhone com AES-256-GCM, então nem o conteúdo nem as localizações embutidas podem ser lidos por outros apps ou por alguém navegando pela sua fototeca. Depois que você [apaga os originais do Fotos](id:delete-original-photos-after-import), essas imagens também somem do mapa do Fotos. Cada padrão 5×5 abre o próprio cofre, sem conta, e tudo fica offline no seu iPhone. Veja [esconder fotos no iPhone](id:hide-photos-iphone) para entender como funciona.
+O Velcrypt não edita nem remove metadados; ele protege as fotos. As fotos que você importa para um cofre são criptografadas no seu iPhone com AES-256-GCM, então nem o conteúdo nem as localizações embutidas podem ser lidos por outros apps ou por alguém navegando pela sua fototeca. Depois que você [apaga os originais do Fotos](id:delete-original-photos-after-import), essas imagens também somem do mapa do Fotos. Cada padrão 5×5 abre o próprio cofre, sem conta, e tudo o que está nele fica no seu iPhone. Veja [esconder fotos no iPhone](id:hide-photos-iphone) para entender como funciona.

@@ -14,14 +14,14 @@ keyFacts:
 primaryKeyword: "olvidé la contraseña de la bóveda de fotos"
 keywords: ["olvidé el patrón de la bóveda", "recuperar bóveda de fotos", "olvidé el pin de la app de fotos ocultas", "restablecer patrón bóveda", "no puedo entrar en mi bóveda de fotos"]
 datePublished: 2026-10-21
-dateModified: 2026-10-31
+dateModified: 2026-11-23
 summary: "Qué probar primero, por qué Velcrypt no puede restablecer un patrón olvidado, cómo gestionan la recuperación otras apps y hábitos para no quedarte fuera."
 category: security
 order: 44
 related: [pattern-lock, pattern-strength-checker, pattern-lock-vs-pin-vs-face-id, photo-vault-without-account, offline-no-account, support]
 faq:
   - q: "¿El soporte de Velcrypt puede restablecer mi patrón?"
-    a: "No. Velcrypt no tiene cuenta ni servidor, y tus claves se derivan del patrón en tu iPhone. No hay nada que el equipo pueda restablecer o consultar, y por eso mismo nadie más puede entrar."
+    a: "No. Velcrypt no tiene cuenta ni nube, y tus claves se derivan del patrón en tu iPhone. No hay nada que el equipo pueda restablecer o consultar, y por eso mismo nadie más puede entrar."
   - q: "Mi bóveda aparece de repente vacía. ¿He perdido mis datos?"
     a: "Probablemente no. En Velcrypt, un patrón que la app no ha visto abre una bóveda nueva y vacía, así que una bóveda vacía normalmente significa que dibujaste un patrón ligeramente distinto. Cierra la app, vuelve a intentarlo con cuidado y no añadas nada a la bóveda vacía."
   - q: "¿Reinstalar Velcrypt me permite empezar de nuevo y conservar mis fotos?"
@@ -54,7 +54,7 @@ Si nada de eso funciona, esta es la respuesta honesta: el contenido no se puede 
 
 No es una decisión de política que se pueda saltar. Es cómo funciona el cifrado:
 
-- Velcrypt no tiene cuenta, ni correo, ni servidor. Consulta [sin conexión, sin cuenta](id:offline-no-account).
+- Velcrypt no tiene cuenta, ni correo, ni nube. Consulta [sin conexión, sin cuenta](id:offline-no-account).
 - Las claves de tu bóveda se desbloquean con una clave derivada de tu patrón en el dispositivo, mediante PBKDF2 y una sal guardada en el llavero de iOS. Sin el patrón, esa clave no se puede generar.
 - Los datos de la bóveda se cifran con AES-256-GCM, que no se puede romper por fuerza bruta. La [explicación de AES-256](id:aes-256-encryption-explained) cuenta por qué.
 - Los datos de la bóveda están excluidos de las copias de seguridad de iCloud y del Finder/iTunes, así que esas copias no sirven para restaurarla.
@@ -114,4 +114,4 @@ La [guía sobre bóvedas de fotos sin cuenta](id:photo-vault-without-account) ex
 
 ## Dónde encaja Velcrypt
 
-Velcrypt es, por diseño, una bóveda solo en el dispositivo: sin cuenta, sin servidor, sin frase de recuperación y sin ninguna copia de tus claves en otro sitio. La única vía de recuperación es la copia de seguridad cifrada, gratuita, que tú creas y guardas. Si tienes dudas, el [soporte](id:support) puede explicarte cómo se comporta la app, pero nadie allí puede abrirte una bóveda.
+Velcrypt es, por diseño, una bóveda solo en el dispositivo: sin cuenta, sin nube, sin frase de recuperación y sin ninguna copia de tus claves en otro sitio. La única vía de recuperación es la copia de seguridad cifrada, gratuita, que tú creas y guardas. Si tienes dudas, el [soporte](id:support) puede explicarte cómo se comporta la app, pero nadie allí puede abrirte una bóveda.

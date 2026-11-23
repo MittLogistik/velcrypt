@@ -20,7 +20,7 @@ keywords:
   - "fotovalv på enheten iphone"
   - "fotovalv utan internet"
 datePublished: 2026-10-21
-dateModified: 2026-10-22
+dateModified: 2026-11-23
 summary: "Vad du vinner på ett fotovalv utan konto eller moln, vad du förlorar och enkla tester för att kontrollera att en app verkligen stannar offline."
 category: choosing
 order: 23
@@ -32,7 +32,7 @@ related:
   - travelling-with-private-photos
 faq:
   - q: "Finns det en fotovalv-app som inte kräver konto?"
-    a: "Ja. Vissa valv lagrar allt på iPhonen och ber aldrig om e-postadress eller inloggning. Velcrypt är ett av dem: det har inget konto, inga servrar och inga uppladdningar."
+    a: "Ja. Vissa valv lagrar allt på iPhonen och ber aldrig om e-postadress eller inloggning. Velcrypt är ett av dem: det har inget konto, inget moln och inga uppladdningar."
   - q: "Kan jag återställa bilder från ett offlinevalv om jag tappar bort telefonen?"
     a: "Bara om du har sparat en kopia någon annanstans. Offlinevalv som undantar sitt innehåll från säkerhetskopior kan inte återställa filer från en förlorad, trasig eller raderad telefon."
   - q: "Hur kontrollerar jag om en valvapp fungerar offline?"
@@ -40,7 +40,7 @@ faq:
   - q: "Är ett offlinevalv säkrare än ett molnvalv?"
     a: "Det tar bort flera risker, som kontokapning, serverintrång och leverantörsåtkomst. Det skyddar inte mot någon som har din telefon och din hemlighet, och det tillför risken för permanent förlust."
   - q: "Behöver ett offlinevalv ändå internet för köp?"
-    a: "Köp i appen går via Apples App Store, som kräver anslutning medan du handlar. Det är skilt från var dina filer lagras."
+    a: "Köp i appen går via Apples App Store, som kräver anslutning medan du handlar. Det är skilt från var dina filer lagras. I Velcrypt är köp det enda som går ut på nätet: appen kommunicerar med Apples App Store och med sin köpleverantör RevenueCat."
 ---
 
 De flesta appar i dag vill att du registrerar dig först. För ett fotovalv är den vanan värd att tänka över. Varje konto är en länk mellan dig och appen på någon annans server, och varje molnkopia är ytterligare ett ställe där dina bilder finns. Ett valv utan konto gör tvärtom: ingenting att logga in på, ingenting som laddas upp, allt på telefonen. Här är vad det ger dig och vad det kostar.
@@ -110,7 +110,7 @@ Scrolla ned till **Appintegritet** på appens sida i App Store. En app utan kont
 
 ### 3. Använd appintegritetsrapporten
 
-iOS kan registrera vilka domäner varje app kontaktar. Slå på det i Inställningar › Integritet och säkerhet › **Appintegritetsrapport**, använd valvet som vanligt i några dagar och titta sedan i rapporten. Ett valv som påstår sig vara offline ska inte visa en lista med analys- eller annonsdomäner. Kontakter med Apples egna tjänster, till exempel för köp, är normala.
+iOS kan registrera vilka domäner varje app kontaktar. Slå på det i Inställningar › Integritet och säkerhet › **Appintegritetsrapport**, använd valvet som vanligt i några dagar och titta sedan i rapporten. Ett valv som påstår sig vara offline ska inte visa en lista med analys- eller annonsdomäner. Kontakter för köp är normala, till exempel med Apples egna tjänster eller med en köpleverantör som RevenueCat.
 
 <!-- TODO verify iOS label -->
 
@@ -125,7 +125,7 @@ Inget av detta gör en app dålig. Det betyder bara att den inte är den sortens
 
 ## Var Velcrypt passar in
 
-Velcrypt är byggt som ett valv på enheten utan konto. Det finns ingen registrering, ingen e-post, inga servrar och inga uppladdningar, och ingen analys av det du lagrar ([offline, utan konto](id:offline-no-account)). Bilder, videor och dokument krypteras på iPhonen med AES-256-GCM med nycklar som härleds från mönstret du ritar ([kryptering](id:encryption)).
+Velcrypt är byggt som ett valv på enheten utan konto. Det finns ingen registrering, ingen e-post, inget moln och inga uppladdningar, och ingen analys av det du lagrar ([offline, utan konto](id:offline-no-account)). Den enda nätverkstrafiken gäller valfria köp i appen, via Apples App Store och RevenueCat, så det är de enda kontakterna du bör se i appintegritetsrapporten. Bilder, videor och dokument krypteras på iPhonen med AES-256-GCM med nycklar som härleds från mönstret du ritar ([kryptering](id:encryption)).
 
 Det betyder att appen också har de avvägningar som beskrivs ovan. Valvinnehållet undantas från säkerhetskopior till iCloud och dator, och ett glömt mönster kan inte återställas, varken av dig eller av oss. Vi förklarar vad du kan göra och vad du inte ska förvänta dig i [glömt mönstret till valvet?](id:forgot-vault-pattern). För att skydda dig mot en förlorad telefon kan du själv skapa en krypterad säkerhetskopia, skyddad av ett lösenord du väljer, under Inställningar → Säkerhetskopiering.
 

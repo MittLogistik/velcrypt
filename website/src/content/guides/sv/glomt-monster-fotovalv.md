@@ -14,14 +14,14 @@ keyFacts:
 primaryKeyword: "glömt lösenord fotovalv"
 keywords: ["glömt mönster valv", "återställa fotovalv", "glömt pin-kod fotovalv app", "nollställa valvmönster", "utelåst från fotovalv"]
 datePublished: 2026-10-21
-dateModified: 2026-10-22
+dateModified: 2026-11-23
 summary: "Vad du provar först, varför Velcrypt inte kan nollställa ett glömt mönster, hur andra appar hanterar återställning och vanor som förebygger utelåsning."
 category: security
 order: 44
 related: [pattern-lock, pattern-strength-checker, pattern-lock-vs-pin-vs-face-id, photo-vault-without-account, offline-no-account, support]
 faq:
   - q: "Kan Velcrypts support nollställa mitt mönster?"
-    a: "Nej. Velcrypt har inget konto och ingen server, och dina nycklar härleds från mönstret i din iPhone. Det finns inget teamet kan nollställa eller slå upp, vilket också är skälet till att ingen annan kan ta sig in."
+    a: "Nej. Velcrypt har inget konto och inget moln, och dina nycklar härleds från mönstret i din iPhone. Det finns inget teamet kan nollställa eller slå upp, vilket också är skälet till att ingen annan kan ta sig in."
   - q: "Mitt valv ser plötsligt tomt ut. Är min data borta?"
     a: "Förmodligen inte. I Velcrypt öppnar ett mönster som appen inte har sett ett nytt, tomt valv, så ett tomt valv betyder oftast att du ritade ett något annorlunda mönster. Stäng appen och försök igen noggrant, och undvik att lägga till något i det tomma valvet."
   - q: "Kan jag installera om Velcrypt för att börja om och behålla bilderna?"
@@ -54,7 +54,7 @@ Om inget av det fungerar är det ärliga svaret att mönstret inte kan återstä
 
 Det är inget policybeslut som kan kringgås. Det är så krypteringen fungerar:
 
-- Velcrypt har inget konto, ingen e-post och ingen server. Läs mer om [offline utan konto](id:offline-no-account).
+- Velcrypt har inget konto, ingen e-post och inget moln. Läs mer om [offline utan konto](id:offline-no-account).
 - Dina valvnycklar låses upp av en nyckel som härleds från ditt mönster på enheten, med PBKDF2 och ett salt som förvaras i iOS-nyckelringen. Utan mönstret kan den nyckeln inte tas fram.
 - Valvets data är krypterad med AES-256-GCM, som inte kan knäckas med totalsökning. Varför förklaras i [AES-256-kryptering förklarad](id:aes-256-encryption-explained).
 - Valvdata undantas från iCloud- och Finder/iTunes-säkerhetskopior, så det finns ingen automatisk äldre kopia att återställa från.
@@ -114,4 +114,4 @@ Guiden om [fotovalv utan konto](id:photo-vault-without-account) förklarar avvä
 
 ## Var Velcrypt passar in
 
-Velcrypt är av princip ett valv som bara finns på enheten: inget konto, ingen server, ingen återställningsfras, ingen kopia av dina nycklar någon annanstans. Det enda skyddsnätet är en krypterad säkerhetskopia som du själv skapar och sparar, gratis i alla versioner. Om du är osäker kan [supporten](id:support) förklara hur appen beter sig, men ingen där kan öppna ett valv åt dig.
+Velcrypt är av princip ett valv som bara finns på enheten: inget konto, inget moln, ingen återställningsfras, ingen kopia av dina nycklar någon annanstans. Det enda skyddsnätet är en krypterad säkerhetskopia som du själv skapar och sparar, gratis i alla versioner. Om du är osäker kan [supporten](id:support) förklara hur appen beter sig, men ingen där kan öppna ett valv åt dig.

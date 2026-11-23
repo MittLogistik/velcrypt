@@ -14,7 +14,7 @@ keyFacts:
 primaryKeyword: "iPhone 证件照片 安全保存"
 keywords: ["护照照片 存手机 安全吗", "iPhone 隐藏病历照片", "iPhone 保存医保卡", "iPhone 私密文件", "处方照片 隐私"]
 datePublished: 2026-10-21
-dateModified: 2026-10-22
+dateModified: 2026-11-23
 summary: "护照、医保卡和病情照片不该放在相机胶卷里。了解它们在 iPhone 上从哪里泄露，以及如何保持私密。"
 group: sensitive
 schemaType: Article
@@ -59,7 +59,7 @@ faq:
 
 Velcrypt 是一款 iPhone 保险箱 App，可存放照片、视频和[私密文档](id:private-documents)。你可以从「文件」App 导入 PDF 和其他文件，从图库导入照片，再按相册整理——例如“证件”“保险”和“健康”。
 
-每个保险箱都受 [AES-256-GCM 加密](id:encryption)保护，密钥由你在 5×5 网格上绘制的图案派生。不上传任何内容：无账户、无服务器，也不分析保险箱内容。保险箱中的文档不会出现在「照片」搜索、「回忆」、小组件或其他 App 的照片选择器中。
+每个保险箱都受 [AES-256-GCM 加密](id:encryption)保护，密钥由你在 5×5 网格上绘制的图案派生。不上传任何内容：无账户、不上云，也不分析保险箱内容。保险箱中的文档不会出现在「照片」搜索、「回忆」、小组件或其他 App 的照片选择器中。
 
 当你需要发送某份文档——给医生或签证办理机构——可以用安全导出只分享那一个文件，之后再删除导出的副本。
 

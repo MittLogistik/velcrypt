@@ -14,7 +14,7 @@ keyFacts:
 primaryKeyword: "kit presse velcrypt"
 keywords: ["logo velcrypt", "kit média velcrypt", "fiche d’information velcrypt", "couleurs de la marque velcrypt"]
 datePublished: 2026-10-21
-dateModified: 2026-10-22
+dateModified: 2026-11-23
 schemaType: WebPage
 order: 8
 related: [about, security, features, pricing]
@@ -37,7 +37,7 @@ Velcrypt est une app iPhone pour vos photos, vidéos et documents privés. Les f
 
 ### 100 mots
 
-Velcrypt est une app iPhone native qui conserve photos, vidéos et documents privés dans des coffres chiffrés sur l’appareil. Au lieu de Face ID ou d’un code PIN, vous ouvrez un coffre en traçant un motif sur une grille de 5×5 points — un secret qui n’existe que dans votre mémoire. Chaque motif est son propre coffre, et un motif que l’app n’a jamais vu ouvre un coffre vide : rien ne révèle combien de coffres existent. Les fichiers sont chiffrés en AES-256-GCM via Apple CryptoKit. Ni compte, ni serveur, ni suivi du contenu des coffres. Velcrypt propose une version gratuite et une option Premium.
+Velcrypt est une app iPhone native qui conserve photos, vidéos et documents privés dans des coffres chiffrés sur l’appareil. Au lieu de Face ID ou d’un code PIN, vous ouvrez un coffre en traçant un motif sur une grille de 5×5 points — un secret qui n’existe que dans votre mémoire. Chaque motif est son propre coffre, et un motif que l’app n’a jamais vu ouvre un coffre vide : rien ne révèle combien de coffres existent. Les fichiers sont chiffrés en AES-256-GCM via Apple CryptoKit. Ni compte, ni cloud, ni suivi du contenu des coffres. Velcrypt propose une version gratuite et une option Premium.
 
 ## Fiche d’information
 
@@ -51,7 +51,7 @@ Velcrypt est une app iPhone native qui conserve photos, vidéos et documents pri
 | Déverrouillage | Motif sur une grille de 5×5 points ; ni Face ID ni Touch ID, par choix |
 | Coffres | Chaque motif est son propre coffre ; aucune liste de coffres |
 | Chiffrement | AES-256-GCM (Apple CryptoKit) ; dérivation de clé PBKDF2-HMAC-SHA512 |
-| Données | 100 % sur l’appareil ; sans compte, sans synchronisation cloud, sans publicité ; sauvegarde chiffrée manuelle et gratuite |
+| Données | Contenu des coffres 100 % sur l’appareil ; sans compte, sans synchronisation cloud, sans publicité ; sauvegarde chiffrée manuelle et gratuite ; réseau uniquement pour les achats intégrés (App Store, RevenueCat) |
 | Éditeur | Swedish Treats AB, Suède |
 | Schéma de contrainte | Oui (Premium) : ouvre un coffre leurre et supprime définitivement les autres coffres |
 | Contact presse | press@velcrypt.app |

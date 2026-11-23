@@ -14,7 +14,7 @@ keyFacts:
 primaryKeyword: "app per nascondere foto iphone"
 keywords: ["nascondere foto iphone", "cassaforte foto cifrata iphone", "album foto privato app", "bloccare foto iphone", "cassaforte foto segreta"]
 datePublished: 2026-10-21
-dateModified: 2026-10-22
+dateModified: 2026-11-23
 summary: "Importa le foto come copie cifrate, elimina gli originali e svuota «Eliminati di recente», poi sfogliale in album con zoom e scorrimento."
 status: available
 schemaType: WebPage
@@ -28,7 +28,7 @@ faq:
   - q: "Nascondere foto su iPhone con Velcrypt è diverso dall'album Nascosti?"
     a: "Sì. L'album Nascosti fa ancora parte della libreria di Foto e può sincronizzarsi tramite Foto di iCloud. Una foto in Velcrypt è cifrata con chiavi derivate dalla tua sequenza e non è inclusa nei backup di iCloud o del computer."
   - q: "Velcrypt carica le mie foto da qualche parte?"
-    a: "No. Velcrypt non ha server né account. Le foto importate vengono cifrate e salvate solo sul tuo iPhone."
+    a: "No. Velcrypt non ha cloud né account. Le foto importate vengono cifrate e salvate solo sul tuo iPhone."
 ---
 
 Il rullino è il posto più visitato del telefono. Chi lo prende in mano per guardare una foto può scorrere oltre e vedere tutto il resto. Spostare le foto private in Velcrypt le toglie da quello scorrimento e le mette dietro una sequenza e la crittografia.

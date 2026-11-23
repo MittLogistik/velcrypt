@@ -14,7 +14,7 @@ keyFacts:
 primaryKeyword: "foto tresor verschlüsselung iphone"
 keywords: ["aes-256-gcm foto tresor", "verschlüsselter foto tresor iphone", "pbkdf2 tresor app", "wie ist mein tresor verschlüsselt", "authentifizierte verschlüsselung erklärt"]
 datePublished: 2026-10-21
-dateModified: 2026-10-22
+dateModified: 2026-11-23
 summary: "AES-256-GCM pro Datei, Schlüssel aus deinem Muster per PBKDF2-HMAC-SHA512 und HKDF, dazu iOS-Datenschutz."
 status: available
 schemaType: WebPage
@@ -26,7 +26,7 @@ faq:
   - q: "Wird mein Muster auf dem iPhone gespeichert?"
     a: "Dein Muster wird nicht direkt als Schlüssel verwendet. Es wird mit PBKDF2-HMAC-SHA512, mindestens 600.000 Iterationen und einem gerätespezifischen Salt gestreckt, und das Ergebnis entsperrt den Hauptschlüssel des Tresors."
   - q: "Kann Velcrypt meine Dateien entschlüsseln?"
-    a: "Nein. Velcrypt hat keine Server und keine Kopie deiner Schlüssel. Die Schlüssel lassen sich nur auf deinem Handy aus deinem Muster neu erzeugen – deshalb kann ein vergessenes Muster auch nicht zurückgesetzt werden."
+    a: "Nein. Velcrypt hat keinen Server, der deinen Tresor speichert, und keine Kopie deiner Schlüssel. Die Schlüssel lassen sich nur auf deinem Handy aus deinem Muster neu erzeugen – deshalb kann ein vergessenes Muster auch nicht zurückgesetzt werden."
   - q: "Warum wird zusätzlich der iOS-Datenschutz genutzt?"
     a: "Er bildet eine unabhängige Schicht. Die Dateien nutzen die Klasse „Complete Protection“, sodass iOS sie bei gesperrtem Handy mit an deinen Gerätecode gebundenen Schlüsseln verschlüsselt hält – zusätzlich zu Velcrypts eigener Verschlüsselung."
 ---
@@ -70,7 +70,7 @@ Die beiden Schichten sind unabhängig. Würde eine davon irgendwie umgangen, st�
 
 ## Warum es nirgendwo sonst Schlüssel gibt
 
-Velcrypt arbeitet [komplett offline und ohne Konto](id:offline-no-account). Es gibt keine Server, keine Uploads und keine Kopie deiner Schlüssel außerhalb deines Handys. Damit fällt eine ganze Risikokategorie weg: Es gibt keine Datenbank, die gehackt werden kann, und niemanden im Unternehmen, der deine Dateien entschlüsseln könnte.
+Der Tresor von Velcrypt arbeitet [offline und ohne Konto](id:offline-no-account). Es gibt keine Cloud, keinen Upload und keine Kopie deiner Schlüssel außerhalb deines Handys. Damit fällt eine ganze Risikokategorie weg: Es gibt keine Datenbank, die gehackt werden kann, und niemanden im Unternehmen, der deine Dateien entschlüsseln könnte.
 
 Das hat auch einen Preis. Weil die Schlüssel nur auf dem Gerät und nur über dein Muster existieren, kann niemand einen Tresor wiederherstellen, wenn das Muster vergessen oder das Handy verloren ist. Gegen Geräteverlust hilft ein verschlüsseltes Backup, das du unter Einstellungen → Backup selbst erstellst: eine Datei, geschützt mit einem eigenen Backup-Passwort, das sich ebenfalls nicht wiederherstellen lässt.
 

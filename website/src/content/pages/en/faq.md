@@ -14,7 +14,7 @@ keyFacts:
 primaryKeyword: "velcrypt faq"
 keywords: ["velcrypt questions", "how does velcrypt work", "photo vault app faq", "velcrypt pattern help", "velcrypt backup"]
 datePublished: 2026-10-21
-dateModified: 2026-10-22
+dateModified: 2026-11-23
 schemaType: FAQPage
 order: 3
 related: [security, pricing, support, pattern-lock, forgot-vault-pattern, hidden-vaults]
@@ -87,7 +87,7 @@ faqGroups:
       - q: "Does Velcrypt upload my photos?"
         a: "No. Velcrypt has no servers for your content, and vault files never leave your iPhone unless you export them or save a backup file yourself."
       - q: "Does Velcrypt collect analytics?"
-        a: "Velcrypt collects no analytics on vault content. If you have chosen to share analytics with app developers in iOS settings, Apple may share crash and diagnostic data with us."
+        a: "Velcrypt collects no analytics on vault content. In-app purchases are handled by Apple’s App Store and our purchase provider RevenueCat, which also gives us sales statistics based on your purchase history and an anonymous ID, not linked to your identity. If you have chosen to share analytics with app developers in iOS settings, Apple may share crash and diagnostic data with us."
       - q: "Can other people tell that I use Velcrypt?"
         a: "The app icon is visible on your Home Screen, and forensic tools may be able to tell that Velcrypt holds encrypted data and roughly how much. Velcrypt hides the number of vaults and their contents, not its own existence."
       - q: "Does Velcrypt show ads or sell data?"

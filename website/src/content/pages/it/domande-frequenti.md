@@ -14,7 +14,7 @@ keyFacts:
 primaryKeyword: "velcrypt domande frequenti"
 keywords: ["velcrypt faq", "come funziona velcrypt", "app cassaforte foto domande", "velcrypt aiuto sequenza", "velcrypt backup"]
 datePublished: 2026-10-21
-dateModified: 2026-10-22
+dateModified: 2026-11-23
 schemaType: FAQPage
 order: 3
 related: [security, pricing, support, pattern-lock, forgot-vault-pattern, hidden-vaults]
@@ -85,7 +85,7 @@ faqGroups:
       - q: "Velcrypt carica le mie foto online?"
         a: "No. Velcrypt non ha server per i tuoi contenuti. I file delle casseforti lasciano il tuo iPhone solo se sei tu a salvare un backup cifrato o un’esportazione, e solo dove li metti tu."
       - q: "Velcrypt raccoglie dati analitici?"
-        a: "Velcrypt non raccoglie statistiche sui contenuti delle casseforti. Se nelle impostazioni di iOS hai scelto di condividere le analisi con gli sviluppatori, Apple può condividere con noi dati su arresti anomali e diagnostica."
+        a: "Velcrypt non raccoglie statistiche sui contenuti delle casseforti. Gli acquisti in-app sono gestiti dall’App Store di Apple e dal nostro fornitore RevenueCat, che ci fornisce anche statistiche sulle vendite basate sul tuo storico degli acquisti e su un ID anonimo, non collegati alla tua identità. Se nelle impostazioni di iOS hai scelto di condividere le analisi con gli sviluppatori, Apple può condividere con noi dati su arresti anomali e diagnostica."
       - q: "Gli altri possono capire che uso Velcrypt?"
         a: "L’icona dell’app è visibile nella schermata Home, e strumenti forensi potrebbero rilevare che Velcrypt contiene dati cifrati e all’incirca quanti. Velcrypt nasconde il numero di casseforti e il loro contenuto, non la propria esistenza."
       - q: "Velcrypt mostra pubblicità o vende dati?"

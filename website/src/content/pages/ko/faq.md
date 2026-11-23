@@ -14,7 +14,7 @@ keyFacts:
 primaryKeyword: "velcrypt 자주 묻는 질문"
 keywords: ["velcrypt faq", "velcrypt 사용법", "사진 금고 앱 질문", "아이폰 사진 잠금 앱 faq", "velcrypt 패턴", "velcrypt 백업"]
 datePublished: 2026-10-21
-dateModified: 2026-10-22
+dateModified: 2026-11-23
 schemaType: FAQPage
 order: 3
 related: [security, pricing, support, pattern-lock, forgot-vault-pattern, hidden-vaults]
@@ -85,7 +85,7 @@ faqGroups:
       - q: "Velcrypt가 제 사진을 업로드하나요?"
         a: "아니요. Velcrypt에는 콘텐츠를 위한 서버가 없으며, 금고 파일은 iPhone을 떠나지 않습니다."
       - q: "Velcrypt는 분석 데이터를 수집하나요?"
-        a: "Velcrypt는 금고 콘텐츠에 대한 분석을 수집하지 않습니다. iOS 설정에서 앱 개발자와 분석 데이터 공유를 선택했다면, Apple이 충돌 및 진단 데이터를 저희와 공유할 수 있습니다."
+        a: "Velcrypt는 금고 콘텐츠에 대한 분석을 수집하지 않습니다. 인앱 구매는 Apple의 App Store와 구매 처리 업체 RevenueCat이 처리하며, RevenueCat은 구매 내역과 익명 ID를 바탕으로 한 판매 통계도 제공합니다. 이는 사용자의 신원과 연결되지 않습니다. iOS 설정에서 앱 개발자와 분석 데이터 공유를 선택했다면, Apple이 충돌 및 진단 데이터를 저희와 공유할 수 있습니다."
       - q: "다른 사람이 제가 Velcrypt를 쓴다는 걸 알 수 있나요?"
         a: "앱 아이콘은 홈 화면에 보이며, 포렌식 도구로 Velcrypt가 암호화된 데이터를 보관한다는 사실과 대략적인 용량을 알 수 있습니다. Velcrypt가 숨기는 것은 앱의 존재가 아니라 금고의 수와 그 내용입니다."
       - q: "Velcrypt는 광고를 보여 주거나 데이터를 판매하나요?"

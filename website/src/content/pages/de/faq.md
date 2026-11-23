@@ -14,7 +14,7 @@ keyFacts:
 primaryKeyword: "velcrypt faq"
 keywords: ["velcrypt fragen", "wie funktioniert velcrypt", "foto tresor app faq", "velcrypt muster hilfe", "velcrypt backup"]
 datePublished: 2026-10-21
-dateModified: 2026-10-22
+dateModified: 2026-11-23
 schemaType: FAQPage
 order: 3
 related: [security, pricing, support, pattern-lock, forgot-vault-pattern, hidden-vaults]
@@ -85,7 +85,7 @@ faqGroups:
       - q: "Lädt Velcrypt meine Fotos hoch?"
         a: "Nein. Velcrypt hat keine Server für deine Inhalte. Tresordateien verlassen dein iPhone nur, wenn du selbst ein verschlüsseltes Backup oder einen Export speicherst, und auch dann nur dorthin, wo du sie ablegst."
       - q: "Erhebt Velcrypt Analysedaten?"
-        a: "Velcrypt erhebt keine Analysedaten zu Tresorinhalten. Wenn du in den iOS-Einstellungen zugestimmt hast, Analysedaten mit App-Entwicklern zu teilen, kann Apple Absturz- und Diagnosedaten mit uns teilen."
+        a: "Velcrypt erhebt keine Analysedaten zu Tresorinhalten. In-App-Käufe wickeln Apples App Store und unser Kaufdienstleister RevenueCat ab, der uns auch Verkaufsstatistiken auf Basis deines Kaufverlaufs und einer anonymen ID liefert, nicht mit deiner Identität verknüpft. Wenn du in den iOS-Einstellungen zugestimmt hast, Analysedaten mit App-Entwicklern zu teilen, kann Apple Absturz- und Diagnosedaten mit uns teilen."
       - q: "Können andere erkennen, dass ich Velcrypt nutze?"
         a: "Das App-Symbol ist auf deinem Home-Bildschirm sichtbar, und forensische Werkzeuge können womöglich erkennen, dass Velcrypt verschlüsselte Daten enthält und ungefähr wie viele. Velcrypt verbirgt die Anzahl der Tresore und ihre Inhalte, nicht seine eigene Existenz."
       - q: "Zeigt Velcrypt Werbung oder verkauft es Daten?"

@@ -14,7 +14,7 @@ keyFacts:
 primaryKeyword: "se var bild är tagen iphone"
 keywords: ["var är bilden tagen iphone", "plats bild iphone", "visa metadata bild iphone", "bilder på karta iphone", "ta bort plats från bild iphone", "stänga av plats kamera iphone"]
 datePublished: 2026-10-31
-dateModified: 2026-10-31
+dateModified: 2026-11-23
 summary: "Hitta platsen och annan metadata för en bild i appen Bilder, se biblioteket på en karta och styr vilken plats du delar."
 category: practical
 order: 61
@@ -143,4 +143,4 @@ Alla appar som du ger full åtkomst till dina bilder kan läsa metadatan i varen
 
 ## Var Velcrypt passar in
 
-Velcrypt redigerar inte och tar inte bort metadata; appen skyddar bilderna. Bilder du importerar till ett valv krypteras i din iPhone med AES-256-GCM, så varken innehållet eller de inbäddade platserna kan läsas av andra appar eller av någon som bläddrar i ditt bibliotek. När du har [raderat originalen från Bilder](id:delete-original-photos-after-import) försvinner bilderna också från kartan i Bilder. Varje 5×5-mönster öppnar sitt eget valv, utan konto, och allt stannar offline i din iPhone. Läs [så döljer du bilder på iPhone](id:hide-photos-iphone) för hur det fungerar.
+Velcrypt redigerar inte och tar inte bort metadata; appen skyddar bilderna. Bilder du importerar till ett valv krypteras i din iPhone med AES-256-GCM, så varken innehållet eller de inbäddade platserna kan läsas av andra appar eller av någon som bläddrar i ditt bibliotek. När du har [raderat originalen från Bilder](id:delete-original-photos-after-import) försvinner bilderna också från kartan i Bilder. Varje 5×5-mönster öppnar sitt eget valv, utan konto, och allt i det stannar i din iPhone. Läs [så döljer du bilder på iPhone](id:hide-photos-iphone) för hur det fungerar.

@@ -14,7 +14,7 @@ keyFacts:
 primaryKeyword: "velcrypt vs keepsafe"
 keywords: ["keepsafe vs velcrypt", "keepsafe é seguro", "alternativa ao keepsafe cofre de fotos", "cofre de fotos sem conta", "keepsafe backup na nuvem"]
 datePublished: 2026-10-21
-dateModified: 2026-10-22
+dateModified: 2026-11-23
 summary: "Cofre só local e sem conta versus cofre com conta e backup na nuvem. Onde cada um se encaixa, lado a lado."
 competitor: "Keepsafe"
 lastChecked: "outubro de 2026"
@@ -22,7 +22,7 @@ order: 1
 related: [keepsafe-alternative, vaultaire-vs-keepsafe, photo-vault-without-account, offline-no-account, hidden-vaults, best-private-photo-vault-apps-iphone, encryption]
 faq:
   - q: "O Keepsafe exige conta?"
-    a: "Segundo sua página na App Store no momento em que escrevemos, o Keepsafe usa uma conta vinculada a um endereço de e-mail, que dá suporte a recursos como o backup na nuvem. O Velcrypt não tem conta nenhuma; nada sobre você ou seu cofre sai do celular."
+    a: "Segundo sua página na App Store no momento em que escrevemos, o Keepsafe usa uma conta vinculada a um endereço de e-mail, que dá suporte a recursos como o backup na nuvem. O Velcrypt não tem conta nenhuma; nada do seu cofre sai do celular, e nada do que o app processa é vinculado à sua identidade."
   - q: "O Velcrypt faz backup do cofre como a nuvem do Keepsafe?"
     a: "Não automaticamente. O Velcrypt deixa os dados do cofre fora dos backups do iCloud e do computador e não tem nuvem própria. Em vez disso, você cria um backup criptografado grátis em Ajustes → Backup: um arquivo protegido por senha que você salva no iCloud Drive ou em um computador e restaura em outro iPhone."
   - q: "Qual dos dois tem cofre de fachada?"
@@ -65,7 +65,7 @@ Nenhuma das abordagens é melhor para todo mundo. Uma troca conveniência por ex
 
 Uma conta é um recurso de conveniência. Ela permite que um app restaure seu cofre em um celular novo e o sincronize entre aparelhos. Também significa que uma empresa guarda um identificador seu e, se você usar o backup na nuvem, uma cópia dos seus arquivos fica em servidores que você não controla, protegida pela criptografia e pelas políticas de acesso que esse serviço adotar.
 
-O Velcrypt segue o caminho oposto. Não há cadastro, e-mail nem servidor, como explicado em [offline e sem conta](id:offline-no-account). Os dados do cofre ficam fora dos backups do iCloud e do Finder. A consequência honesta é que ninguém consegue restaurá-los para você: nem a Apple, nem o Velcrypt. O único caminho é um backup criptografado que você mesmo cria, guarda e mantém atualizado. Se isso preocupa você, leia [esqueceu o padrão do cofre](id:forgot-vault-pattern) antes de decidir.
+O Velcrypt segue o caminho oposto. Não há cadastro, e-mail nem nuvem, como explicado em [offline e sem conta](id:offline-no-account). Os dados do cofre ficam fora dos backups do iCloud e do Finder. A consequência honesta é que ninguém consegue restaurá-los para você: nem a Apple, nem o Velcrypt. O único caminho é um backup criptografado que você mesmo cria, guarda e mantém atualizado. Se isso preocupa você, leia [esqueceu o padrão do cofre](id:forgot-vault-pattern) antes de decidir.
 
 ## Desbloqueio: padrão versus PIN e biometria
 
@@ -95,7 +95,7 @@ No Velcrypt, esse modelo é estrutural, não um complemento. Cada padrão é um 
 ## Quando o Velcrypt pode ser melhor para você
 
 - **Você não quer conta.** Nada liga seu cofre a um e-mail ou a uma identidade.
-- **Você não quer que nada saia do celular.** Sem envios, sem servidores, sem análises sobre o conteúdo do cofre.
+- **Você quer que seu cofre fique no celular.** Sem envios, sem nuvem, sem análises sobre o conteúdo do cofre.
 - **Você quer negação plausível.** Cofres separados e não listados, em que um padrão desconhecido não revela nada.
 - **Você quer detalhes de criptografia publicados.** O Velcrypt documenta seus algoritmos na [página de segurança](id:security).
 

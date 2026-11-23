@@ -14,7 +14,7 @@ keyFacts:
 primaryKeyword: "kryptera dokument iphone"
 keywords: ["kryptera pdf iphone", "spara id-handlingar säkert iphone", "säkert dokumentvalv iphone", "dölja dokument iphone", "krypterad passkopia iphone"]
 datePublished: 2026-10-21
-dateModified: 2026-10-22
+dateModified: 2026-11-23
 summary: "Importera PDF:er, skanningar och id-kopior från Filer till ett krypterat valv, visa dem offline och exportera bara vid behov."
 status: available
 schemaType: WebPage
@@ -28,7 +28,7 @@ faq:
   - q: "Kan jag skicka ett dokument från mitt valv till någon?"
     a: "Ja, genom att exportera det. Export lägger en dekrypterad kopia utanför valvet, till exempel i Filer eller i ett mål i delningsmenyn. Den kopian skyddas inte längre av Velcrypt, så radera den när du är klar."
   - q: "Laddas mina krypterade dokument upp eller synkas de?"
-    a: "Nej. Velcrypt har inga servrar, inget konto och ingen molnsynkning. Dokumenten stannar krypterade i din iPhone och undantas från iCloud- och datorsäkerhetskopior."
+    a: "Nej. Velcrypt har inget konto och ingen molnsynkning, och laddar aldrig upp valvinnehåll. Dokumenten stannar krypterade i din iPhone och undantas från iCloud- och datorsäkerhetskopior."
 ---
 
 Pass, försäkringskort, läkarintyg och påskrivna avtal hamnar ofta som lösa filer i Hämtade filer eller som bilder i kamerarullen. Velcrypt ger dem en egen, krypterad plats i din iPhone, åtskild från allt du bläddrar i varje dag.

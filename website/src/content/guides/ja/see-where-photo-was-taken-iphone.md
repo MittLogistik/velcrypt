@@ -14,7 +14,7 @@ keyFacts:
 primaryKeyword: "写真 位置情報 確認 iphone"
 keywords: ["iphone 写真 撮影場所 確認", "写真 位置情報 確認", "iphone 写真 位置情報 削除", "iphone 写真 地図で見る", "iphone 写真 メタデータ 確認", "iphone カメラ 位置情報 オフ"]
 datePublished: 2026-10-31
-dateModified: 2026-10-31
+dateModified: 2026-11-23
 summary: "「写真」アプリで撮影場所などのメタデータを確認し、ライブラリを地図で表示して、共有する位置情報をコントロールする方法を紹介します。"
 category: practical
 order: 61
@@ -145,4 +145,4 @@ iPhoneは、ほとんどすべての写真の撮影場所を静かに記録し�
 
 ## Velcryptの位置づけ
 
-Velcryptはメタデータを編集・削除するアプリではなく、写真を守るアプリです。保管庫に読み込んだ写真はiPhone上でAES-256-GCMにより暗号化されるため、写真の中身も埋め込まれた位置情報も、ほかのアプリやライブラリを見ている人には読めません。[元の写真を「写真」から削除](id:delete-original-photos-after-import)すれば、その写真は「写真」の地図からも消えます。5×5のパターンごとに別の保管庫が開き、アカウントは不要で、すべてがiPhoneの中でオフラインのまま保たれます。仕組みは[iPhoneで写真を隠す方法](id:hide-photos-iphone)をご覧ください。
+Velcryptはメタデータを編集・削除するアプリではなく、写真を守るアプリです。保管庫に読み込んだ写真はiPhone上でAES-256-GCMにより暗号化されるため、写真の中身も埋め込まれた位置情報も、ほかのアプリやライブラリを見ている人には読めません。[元の写真を「写真」から削除](id:delete-original-photos-after-import)すれば、その写真は「写真」の地図からも消えます。5×5のパターンごとに別の保管庫が開き、アカウントは不要で、保管庫の中身はすべてiPhoneの中にとどまります。仕組みは[iPhoneで写真を隠す方法](id:hide-photos-iphone)をご覧ください。

@@ -1,21 +1,22 @@
 ---
 pageId: offline-no-account
 title: "Coffre-fort photo hors ligne : sans compte, ni cloud"
-description: "Velcrypt fonctionne entièrement sur votre iPhone : sans compte, sans e-mail, sans serveur, sans envoi ni statistiques sur le contenu. Ce que cela implique."
-h1: "Entièrement hors ligne, sans compte"
+description: "Velcrypt garde votre coffre sur votre iPhone : sans compte, sans e-mail, sans cloud, sans envoi ni statistiques sur le contenu. Ce que cela implique."
+h1: "Coffre hors ligne, sans compte"
 navTitle: "Hors ligne, sans compte"
-answer: "Velcrypt fonctionne entièrement sur votre iPhone. Pas de compte, pas d’inscription, pas d’e-mail, pas de serveur, aucun envoi de fichiers et aucune statistique sur ce que vous stockez. Les coffres sont aussi exclus des sauvegardes iCloud et sur ordinateur ; seule une sauvegarde chiffrée que vous créez vous-même permet de restaurer un coffre, et un schéma oublié ne se récupère pas."
+answer: "Le coffre Velcrypt fonctionne sur votre iPhone, hors ligne. Ni compte, ni e-mail, ni cloud, aucun envoi de fichiers et aucune statistique sur ce que vous stockez. Seuls les achats intégrés passent par Internet. Les coffres sont aussi exclus des sauvegardes iCloud et sur ordinateur ; seule une sauvegarde chiffrée que vous créez vous-même permet de restaurer un coffre, et un schéma oublié ne se récupère pas."
 keyFacts:
   - "Aucun compte, aucune inscription, aucune adresse e-mail."
-  - "Aucun serveur, aucun envoi : les fichiers des coffres ne quittent le téléphone que si vous les exportez ou les sauvegardez."
+  - "Aucun cloud, aucun envoi : les fichiers des coffres ne quittent le téléphone que si vous les exportez ou les sauvegardez."
   - "Aucune statistique sur le contenu des coffres."
+  - "Le seul trafic réseau concerne les achats intégrés, via l’App Store d’Apple et RevenueCat."
   - "Les coffres sont exclus des sauvegardes iCloud et Finder/iTunes."
   - "Une sauvegarde chiffrée gratuite, créée à la main, protège contre la perte du téléphone ; un schéma oublié reste irrécupérable."
 primaryKeyword: "coffre-fort photo sans compte"
 keywords: ["coffre-fort photo hors ligne", "app photos privées sans cloud", "coffre-fort photo sans inscription", "coffre-fort iphone hors ligne", "cacher des photos sans compte", "coffre-fort photo local"]
 datePublished: 2026-10-21
-dateModified: 2026-10-22
-summary: "Pas de compte, pas de serveur, pas d’envoi, pas de statistiques sur le contenu. Tout reste sur votre iPhone, avec une contrepartie assumée."
+dateModified: 2026-11-23
+summary: "Pas de compte, pas de cloud, pas d’envoi, pas de statistiques sur le contenu. Votre coffre reste sur votre iPhone, avec une contrepartie assumée."
 status: available
 schemaType: WebPage
 order: 5
@@ -25,13 +26,15 @@ faq:
     a: "Non. Pas d’inscription, pas de connexion, pas d’e-mail. Vous ouvrez l’app et tracez un schéma, c’est tout."
   - q: "Mes fichiers sont-ils sauvegardés dans iCloud ?"
     a: "Non. Les données des coffres sont exclues de la sauvegarde iCloud et des sauvegardes sur ordinateur faites avec le Finder ou iTunes. Si vous voulez une copie, créez une sauvegarde chiffrée dans Réglages → Sauvegarde et enregistrez-la, par exemple, dans iCloud Drive."
+  - q: "Velcrypt a-t-il besoin d’une connexion Internet ?"
+    a: "Non, pas pour le coffre. Déverrouiller, importer, consulter et sauvegarder fonctionnent hors ligne. L’app ne se connecte à Internet que pour les achats intégrés facultatifs, via l’App Store d’Apple et RevenueCat, et ce trafic ne contient jamais le contenu des coffres."
   - q: "Que devient mon coffre si je perds mon téléphone ?"
     a: "Si vous avez créé une sauvegarde chiffrée et l’avez enregistrée hors du téléphone, vous pouvez la restaurer sur un nouvel iPhone avec votre mot de passe de sauvegarde. Sinon, le coffre est perdu avec le téléphone : rien n’est stocké sur un serveur, et Velcrypt ne peut pas le restaurer."
   - q: "Velcrypt propose-t-il des sauvegardes ?"
     a: "Oui, une sauvegarde chiffrée gratuite. Dans Réglages → Sauvegarde, vous créez un fichier .velcrypt pour le coffre ouvert, protégé par un mot de passe de sauvegarde. Velcrypt ne reçoit jamais ce fichier, et un mot de passe oublié ne peut pas être récupéré."
 ---
 
-Beaucoup d’apps coffre-fort commencent par vous demander votre e-mail. Velcrypt ne vous demande rien. Rien à créer, rien à quoi se connecter, et rien sur un serveur qui pourrait fuiter, puisqu’il n’y a pas de serveur. Cette page explique ce que cela signifie concrètement, y compris l’inconvénient.
+Beaucoup d’apps coffre-fort commencent par vous demander votre e-mail. Velcrypt ne vous demande rien. Rien à créer, rien à quoi se connecter, et aucun de vos fichiers sur un serveur qui pourrait fuiter, puisque votre coffre ne quitte jamais le téléphone. Cette page explique ce que cela signifie concrètement, y compris l’inconvénient.
 
 ## Ce que « hors ligne » veut dire dans Velcrypt
 
@@ -39,9 +42,11 @@ Un coffre hors ligne est un coffre qui stocke et chiffre tout sur l’appareil l
 
 - **Pas de compte.** Ni identifiant, ni réinitialisation de mot de passe, ni profil.
 - **Pas d’e-mail ni de numéro de téléphone.** Velcrypt ne vous demande jamais qui vous êtes.
-- **Pas de serveurs.** Il n’existe aucun cloud Velcrypt qui conserverait vos fichiers ou vos clés.
+- **Pas de cloud.** Il n’existe aucun cloud ni serveur Velcrypt qui conserverait vos fichiers ou vos clés.
 - **Aucun envoi.** Les photos, vidéos et documents importés restent sur votre iPhone.
 - **Aucune statistique sur le contenu des coffres.** Rien n’est collecté sur ce que vous stockez, sur le nombre d’éléments ni sur ce qu’ils montrent.
+
+La seule exception au « hors ligne », c’est l’achat de Premium. Pour afficher l’offre Premium et pour effectuer, vérifier ou restaurer un achat, l’app se connecte à l’App Store d’Apple et à RevenueCat, notre prestataire d’achats. Ils reçoivent votre historique d’achats Velcrypt et un identifiant anonyme, jamais le contenu de vos coffres, vos motifs ni vos clés. La [politique de confidentialité](id:privacy) précise exactement ce qui est traité.
 
 Vos fichiers sont chiffrés sur le téléphone avec des clés dérivées de votre [schéma](id:pattern-lock), comme l’explique la page [chiffrement](id:encryption). Les clés n’existent nulle part ailleurs.
 

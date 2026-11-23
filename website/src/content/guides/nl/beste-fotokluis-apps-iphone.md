@@ -20,7 +20,7 @@ keywords:
   - "alternatieven voor keepsafe"
   - "app om foto's te verbergen iphone"
 datePublished: 2026-10-21
-dateModified: 2026-10-22
+dateModified: 2026-11-23
 summary: "Zeven criteria om een fotokluis te kiezen en een eerlijke blik op Apples tools, Keepsafe, Private Photo Vault, rekenmachinekluizen en Velcrypt."
 category: choosing
 order: 20
@@ -117,7 +117,7 @@ We kennen geen veelgebruikte, actief onderhouden opensource-fotokluis in de iOS 
 
 ## Velcrypt
 
-Velcrypt is een native iPhone-app die foto's, video's en documenten bewaart in versleutelde kluizen op het apparaat. Je ontgrendelt een kluis door een patroon te tekenen op een raster van 5×5 ([patroonslot](id:pattern-lock)). Elk patroon opent een eigen kluis, en een onbekend patroon opent gewoon een lege, dus de app verraadt nooit hoeveel kluizen er zijn ([verborgen kluizen](id:hidden-vaults)). Bestanden worden versleuteld met AES-256-GCM, met sleutels die van het patroon zijn afgeleid ([versleuteling](id:encryption)). Er is geen account, geen server en geen upload ([offline, zonder account](id:offline-no-account)). De gratis versie heeft één kluis met tot 50 onderdelen; Premium voegt onbeperkt onderdelen, meer kluizen en alternatieve appsymbolen toe.
+Velcrypt is een native iPhone-app die foto's, video's en documenten bewaart in versleutelde kluizen op het apparaat. Je ontgrendelt een kluis door een patroon te tekenen op een raster van 5×5 ([patroonslot](id:pattern-lock)). Elk patroon opent een eigen kluis, en een onbekend patroon opent gewoon een lege, dus de app verraadt nooit hoeveel kluizen er zijn ([verborgen kluizen](id:hidden-vaults)). Bestanden worden versleuteld met AES-256-GCM, met sleutels die van het patroon zijn afgeleid ([versleuteling](id:encryption)). Er is geen account, geen cloud en geen upload ([offline, zonder account](id:offline-no-account)). De gratis versie heeft één kluis met tot 50 onderdelen; Premium voegt onbeperkt onderdelen, meer kluizen en alternatieve appsymbolen toe.
 
 De grenzen zijn bewust gekozen, maar wel echt:
 

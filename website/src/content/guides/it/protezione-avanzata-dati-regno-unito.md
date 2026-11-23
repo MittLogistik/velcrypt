@@ -20,7 +20,7 @@ keywords:
   - "apple backdoor regno unito"
   - "protezione avanzata dei dati non disponibile"
 datePublished: 2026-10-31
-dateModified: 2026-10-31
+dateModified: 2026-11-23
 summary: "Perché l’ADP è sparita nel Regno Unito, cosa resta cifrato end-to-end, a che punto è la causa e come tenere le foto fuori da iCloud."
 category: apple
 order: 63
@@ -119,7 +119,7 @@ L’ADP non puoi averla, ma puoi decidere cosa finisce su iCloud. Dal minimo al 
 
 Senza ADP, il modo più affidabile per tenere una foto lontana dai server di Apple è non caricarla. Una cassaforte sul dispositivo cifra i file sull’iPhone, con chiavi che non lo lasciano mai.
 
-Velcrypt funziona così. Foto, video e documenti importati vengono cifrati con AES-256-GCM, con chiavi derivate da una sequenza 5×5 che disegni ([come funziona la crittografia](id:encryption)). Non ci sono account né server, e il contenuto della cassaforte è escluso dai backup di iCloud e del computer ([sul dispositivo, senza account](id:offline-no-account)). Ogni sequenza apre la propria cassaforte, quindi puoi tenere una cassaforte esca per quando qualcuno insiste perché tu apra l’app.
+Velcrypt funziona così. Foto, video e documenti importati vengono cifrati con AES-256-GCM, con chiavi derivate da una sequenza 5×5 che disegni ([come funziona la crittografia](id:encryption)). Non ci sono account né cloud, e il contenuto della cassaforte è escluso dai backup di iCloud e del computer ([sul dispositivo, senza account](id:offline-no-account)). Ogni sequenza apre la propria cassaforte, quindi puoi tenere una cassaforte esca per quando qualcuno insiste perché tu apra l’app.
 
 Dopo l’importazione elimina gli originali dalla libreria e da Eliminati di recente, altrimenti continueranno a sincronizzarsi; vedi [eliminare le foto originali dopo l’importazione](id:delete-original-photos-after-import). Se vuoi una rete di sicurezza, Velcrypt può creare un file di backup cifrato, protetto da una password di backup che scegli tu. Il file viene cifrato prima di lasciare l’app: anche se lo salvi su iCloud Drive con protezione standard, Apple conserva solo testo cifrato.
 

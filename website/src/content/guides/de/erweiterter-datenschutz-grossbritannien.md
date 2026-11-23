@@ -20,7 +20,7 @@ keywords:
   - "apple hintertür großbritannien"
   - "technical capability notice apple"
 datePublished: 2026-10-31
-dateModified: 2026-10-31
+dateModified: 2026-11-23
 summary: "Warum ADP in Großbritannien verschwand, was Ende-zu-Ende-verschlüsselt bleibt, wo der Rechtsstreit steht und wie Fotos aus iCloud bleiben."
 category: apple
 order: 63
@@ -119,7 +119,7 @@ ADP bekommst du nicht, aber du entscheidest, was überhaupt in iCloud landet. Vo
 
 Ohne ADP ist der zuverlässigste Weg, ein Foto von Apples Servern fernzuhalten, es gar nicht erst dorthin zu laden. Ein Tresor auf dem Gerät verschlüsselt Dateien auf dem iPhone, mit Schlüsseln, die es nie verlassen.
 
-So arbeitet Velcrypt. Importierte Fotos, Videos und Dokumente werden mit AES-256-GCM verschlüsselt, mit Schlüsseln, die aus einem von dir gezeichneten 5×5-Muster abgeleitet werden ([so funktioniert die Verschlüsselung](id:encryption)). Es gibt kein Konto und keinen Server, und Tresorinhalte sind von iCloud- und Computer-Backups ausgeschlossen ([auf dem Gerät, ohne Konto](id:offline-no-account)). Jedes Muster öffnet einen eigenen Tresor, du kannst also einen Köder-Tresor für den Fall anlegen, dass jemand verlangt, die App zu öffnen.
+So arbeitet Velcrypt. Importierte Fotos, Videos und Dokumente werden mit AES-256-GCM verschlüsselt, mit Schlüsseln, die aus einem von dir gezeichneten 5×5-Muster abgeleitet werden ([so funktioniert die Verschlüsselung](id:encryption)). Es gibt kein Konto und keine Cloud, und Tresorinhalte sind von iCloud- und Computer-Backups ausgeschlossen ([auf dem Gerät, ohne Konto](id:offline-no-account)). Jedes Muster öffnet einen eigenen Tresor, du kannst also einen Köder-Tresor für den Fall anlegen, dass jemand verlangt, die App zu öffnen.
 
 Lösche nach dem Import die Originale aus der Mediathek und aus „Zuletzt gelöscht“, sonst synchronisieren sie weiter; siehe [Originale nach dem Import löschen](id:delete-original-photos-after-import). Als Sicherheitsnetz kann Velcrypt eine verschlüsselte Backup-Datei erstellen, geschützt mit einem Backup-Passwort deiner Wahl. Die Datei wird verschlüsselt, bevor sie die App verlässt; selbst wenn du sie in iCloud Drive mit Standardschutz speicherst, liegt bei Apple nur Chiffretext.
 

@@ -14,7 +14,7 @@ keyFacts:
 primaryKeyword: "velcrypt よくある質問"
 keywords: ["velcrypt 質問", "velcrypt 使い方", "写真 隠す アプリ faq", "velcrypt パターン ヘルプ", "velcrypt バックアップ"]
 datePublished: 2026-10-21
-dateModified: 2026-10-22
+dateModified: 2026-11-23
 schemaType: FAQPage
 order: 3
 related: [security, pricing, support, pattern-lock, forgot-vault-pattern, hidden-vaults]
@@ -85,7 +85,7 @@ faqGroups:
       - q: "Velcryptは写真をアップロードしますか？"
         a: "いいえ。Velcryptにはあなたのコンテンツ用のサーバーがなく、保管庫のファイルがiPhoneの外に出ることはありません。"
       - q: "Velcryptは解析データを収集しますか？"
-        a: "保管庫の中身についての解析データは収集しません。iOSの設定でApp デベロッパと解析データを共有することを選んでいる場合、Appleがクラッシュや診断のデータを私たちと共有することがあります。"
+        a: "保管庫の中身についての解析データは収集しません。アプリ内課金はAppleのApp Storeと購入処理を担うRevenueCatが扱い、RevenueCatは購入履歴と匿名のIDに基づく売上統計を私たちに提供します。これはあなたの身元とは結び付けられません。iOSの設定でApp デベロッパと解析データを共有することを選んでいる場合、Appleがクラッシュや診断のデータを私たちと共有することがあります。"
       - q: "Velcryptを使っていることはほかの人にわかりますか？"
         a: "アプリのアイコンはホーム画面に表示されますし、フォレンジックツールでVelcryptが暗号化データを保持していることやおおよその容量がわかる可能性があります。Velcryptが隠すのは保管庫の数と中身であり、アプリ自体の存在ではありません。"
       - q: "Velcryptは広告を表示したりデータを販売したりしますか？"

@@ -14,7 +14,7 @@ keyFacts:
 primaryKeyword: "identiteitsbewijs veilig bewaren iphone"
 keywords: ["foto paspoort op iphone veilig", "medische foto's verbergen iphone", "zorgpas bewaren iphone", "privédocumenten iphone", "privacy foto's van recepten"]
 datePublished: 2026-10-21
-dateModified: 2026-10-22
+dateModified: 2026-11-23
 summary: "Paspoorten, zorgpassen en medische foto's verdienen beter dan je filmrol. Waar ze op de iPhone uitlekken en hoe je ze privé houdt."
 group: sensitive
 schemaType: Article
@@ -59,7 +59,7 @@ Het album Verborgen helpt om documenten uit het hoofdraster te houden, en sinds 
 
 Velcrypt is een iPhone-kluis voor foto's, video's en [privédocumenten](id:private-documents). Je importeert pdf's en andere bestanden uit de Bestanden-app en foto's uit je bibliotheek, en ordent ze in albums, bijvoorbeeld „ID”, „Verzekering” en „Gezondheid”.
 
-Elke kluis is beschermd met [AES-256-GCM-versleuteling](id:encryption), met sleutels die zijn afgeleid van een patroon dat je op een 5×5-raster tekent. Er wordt niets geüpload: geen account, geen server, geen analytics op kluisinhoud. Documenten in een kluis verschijnen niet in de zoekresultaten van Foto's, in Herinneringen, widgets of de fotokiezers van andere apps.
+Elke kluis is beschermd met [AES-256-GCM-versleuteling](id:encryption), met sleutels die zijn afgeleid van een patroon dat je op een 5×5-raster tekent. Er wordt niets geüpload: geen account, geen cloud, geen analytics op kluisinhoud. Documenten in een kluis verschijnen niet in de zoekresultaten van Foto's, in Herinneringen, widgets of de fotokiezers van andere apps.
 
 Moet je een document versturen, naar een arts of een visumloket, dan gebruik je veilig exporteren om alleen dat bestand te delen, en verwijder je de geëxporteerde kopie daarna.
 

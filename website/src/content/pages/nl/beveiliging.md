@@ -10,19 +10,19 @@ keyFacts:
   - "Elke kluis heeft een eigen willekeurige 256-bits hoofdsleutel; sleutels per bestand worden afgeleid met HKDF."
   - "Bestanden worden versleuteld met AES-256-GCM via Apple CryptoKit, plus iOS-gegevensbescherming (klasse ‘volledige bescherming’)."
   - "Een onbekend patroon opent een lege kluis — geen kluizenlijst, geen melding ‘verkeerd patroon’."
-  - "Geen netwerk, geen account, geen analyse van kluisinhoud; kluisgegevens zijn uitgesloten van iCloud- en computerback-ups."
+  - "Kluisinhoud verlaat de iPhone nooit; geen account, geen analyse van kluisinhoud; kluisgegevens zijn uitgesloten van iCloud- en computerback-ups."
   - "Optionele versleutelde back-up: een .velcrypt-bestand, beveiligd met een back-upwachtwoord dat je zelf kiest."
   - "Velcrypt is nog niet onafhankelijk op beveiliging gecontroleerd (geen audit)."
 primaryKeyword: "velcrypt beveiliging"
 keywords: ["fotokluis versleuteling iphone", "hoe werkt velcrypt versleuteling", "aes-256-gcm fotokluis", "pbkdf2 patroonvergrendeling", "dreigingsmodel fotokluis", "plausibele ontkenning kluis-app"]
 datePublished: 2026-10-21
-dateModified: 2026-10-22
+dateModified: 2026-11-23
 schemaType: WebPage
 order: 1
 related: [encryption, pattern-lock, hidden-vaults, aes-256-encryption-explained, plausible-deniability-explained, forgot-vault-pattern]
 faq:
   - q: "Kan Velcrypt mijn foto’s zien of herstellen?"
-    a: "Nee. Velcrypt heeft geen servers, geen accountsysteem en geen kopie van je sleutels. Je patroon wordt nooit opgeslagen, dus niemand bij Velcrypt kan een kluis openen, resetten of herstellen."
+    a: "Nee. Kluisinhoud wordt nooit geüpload, er is geen accountsysteem en buiten je iPhone bestaat geen kopie van je sleutels. Je patroon wordt nooit opgeslagen, dus niemand bij Velcrypt kan een kluis openen, resetten of herstellen."
   - q: "Wat gebeurt er als iemand een verkeerd patroon tekent in Velcrypt?"
     a: "Een patroon dat Velcrypt nog nooit heeft gezien, opent gewoon een nieuwe, lege kluis. Er verschijnt geen foutmelding en niets vertelt diegene of er andere kluizen bestaan."
   - q: "Is de versleuteling van Velcrypt hetzelfde als de ingebouwde versleuteling van de iPhone?"
@@ -39,7 +39,7 @@ Deze pagina legt in gewone taal uit wat er met je foto’s, video’s en documen
 
 Velcrypt is een iPhone-app die privébestanden in versleutelde kluizen op je apparaat bewaart. Je opent een kluis door een patroon te tekenen op een raster van 5×5 stippen. Dat patroon wordt nergens opgeslagen. In plaats daarvan gaat het door een trage sleutelafleidingsfunctie die er een sleutel van maakt, en die sleutel beschermt de inhoud van de kluis.
 
-Alles gebeurt op de iPhone zelf. Velcrypt heeft geen account, geen servers en geen uploadstap, dus er bestaat nergens anders een kopie van je kluis of van je sleutels. Dat is de bron van de kracht en tegelijk de belangrijkste beperking: als je het patroon vergeet, kan de kluis niet worden hersteld, en als je de telefoon kwijtraakt, kan alleen een versleuteld back-upbestand dat je zelf hebt gemaakt de kluis terugbrengen.
+Alles gebeurt op de iPhone zelf. Velcrypt heeft geen account, geen cloudopslag en geen uploadstap, dus er bestaat nergens anders een kopie van je kluis of van je sleutels. Dat is de bron van de kracht en tegelijk de belangrijkste beperking: als je het patroon vergeet, kan de kluis niet worden hersteld, en als je de telefoon kwijtraakt, kan alleen een versleuteld back-upbestand dat je zelf hebt gemaakt de kluis terugbrengen.
 
 ## Van patroon naar sleutel
 
@@ -89,9 +89,9 @@ Velcrypt vergrendelt automatisch wanneer het naar de achtergrond gaat, na een ve
 
 Ontgrendelen met Face ID of Touch ID kan bewust niet. Een gezicht of vinger kan zonder je toestemming worden gebruikt — terwijl je slaapt of onder druk. Een patroon bestaat alleen in je geheugen.
 
-## Geen netwerk, geen account, geen automatische back-ups
+## Kluis offline, geen account, geen automatische back-ups
 
-Velcrypt werkt volledig offline. Er is geen registratie, geen e-mailadres, geen server en geen upload van kluisinhoud, en er worden geen analysegegevens verzameld over wat je bewaart. Op de pagina [offline, zonder account](id:offline-no-account) lees je wat dat in de praktijk betekent.
+De kluis werkt volledig offline. Er is geen registratie, geen e-mailadres, geen cloudopslag en geen upload van kluisinhoud, en er worden geen analysegegevens verzameld over wat je bewaart. De app gaat alleen online voor optionele in-app-aankopen, die via de App Store van Apple en RevenueCat lopen; dat verkeer bevat nooit kluisinhoud, patronen of sleutels. Op de pagina [offline, zonder account](id:offline-no-account) lees je wat dat in de praktijk betekent, en het [privacybeleid](id:privacy) vermeldt precies welke aankoopgegevens worden verwerkt.
 
 Kluisgegevens zijn ook **uitgesloten van iCloud- en computerback-ups (Finder)**. Zo blijven je versleutelde bestanden van de servers van Apple en van elke computer waarmee je synchroniseert, maar dat heeft een echt gevolg: als je iPhone kwijtraakt, kapotgaat of wordt gewist, gaan de kluizen mee — tenzij je zelf een back-up hebt gemaakt.
 

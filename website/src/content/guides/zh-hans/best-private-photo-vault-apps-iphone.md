@@ -20,7 +20,7 @@ keywords:
   - "Keepsafe 替代"
   - "iPhone 隐藏照片 App"
 datePublished: 2026-10-21
-dateModified: 2026-10-22
+dateModified: 2026-11-23
 summary: "选择照片保险箱的七条标准，并坦诚评估 Apple 工具、Keepsafe、Private Photo Vault、计算器伪装 App 和 Velcrypt。"
 category: choosing
 order: 20
@@ -115,7 +115,7 @@ Legendary Software 出品的 Private Photo Vault 是另一款历史悠久的选�
 
 ## Velcrypt
 
-Velcrypt 是一款原生 iPhone App，把照片、视频和文档存放在设备上的加密保险箱中。你在 5×5 点阵上画出图案来解锁保险箱（[图案锁](id:pattern-lock)）。每个图案打开各自的保险箱，陌生的图案只会打开一个空保险箱，所以 App 从不透露存在多少个保险箱（[隐藏保险箱](id:hidden-vaults)）。文件用从图案派生出的密钥以 AES-256-GCM 加密（[加密](id:encryption)）。没有账户、没有服务器、不上传（[离线、无需账户](id:offline-no-account)）。它提供免费版本（1 个保险箱、最多 50 个项目）以及可选的 Premium 升级，详见[价格](id:pricing)。
+Velcrypt 是一款原生 iPhone App，把照片、视频和文档存放在设备上的加密保险箱中。你在 5×5 点阵上画出图案来解锁保险箱（[图案锁](id:pattern-lock)）。每个图案打开各自的保险箱，陌生的图案只会打开一个空保险箱，所以 App 从不透露存在多少个保险箱（[隐藏保险箱](id:hidden-vaults)）。文件用从图案派生出的密钥以 AES-256-GCM 加密（[加密](id:encryption)）。没有账户、不上云、不上传（[离线、无需账户](id:offline-no-account)）。它提供免费版本（1 个保险箱、最多 50 个项目）以及可选的 Premium 升级，详见[价格](id:pricing)。
 
 它的局限是有意为之的，但确实存在：
 

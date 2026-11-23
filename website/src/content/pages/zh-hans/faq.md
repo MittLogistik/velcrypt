@@ -14,7 +14,7 @@ keyFacts:
 primaryKeyword: "Velcrypt 常见问题"
 keywords: ["Velcrypt 怎么用", "私密相册 App 常见问题", "照片保险箱 问题", "Velcrypt 图案", "Velcrypt 备份"]
 datePublished: 2026-10-21
-dateModified: 2026-10-22
+dateModified: 2026-11-23
 schemaType: FAQPage
 order: 3
 related: [security, pricing, support, pattern-lock, forgot-vault-pattern, hidden-vaults]
@@ -85,7 +85,7 @@ faqGroups:
       - q: "Velcrypt 会上传我的照片吗？"
         a: "不会。Velcrypt 没有存放你内容的服务器，保险箱文件永远不会离开你的 iPhone。"
       - q: "Velcrypt 会收集分析数据吗？"
-        a: "Velcrypt 不对保险箱内容收集任何分析数据。如果你在 iOS 设置中选择了与 App 开发者共享分析数据，Apple 可能会与我们共享崩溃和诊断数据。"
+        a: "Velcrypt 不对保险箱内容收集任何分析数据。App 内购买由 Apple 的 App Store 和我们的购买服务商 RevenueCat 处理，RevenueCat 还会根据你的购买记录和一个匿名 ID 为我们提供销售统计，这些数据不与你的身份关联。如果你在 iOS 设置中选择了与 App 开发者共享分析数据，Apple 可能会与我们共享崩溃和诊断数据。"
       - q: "别人能看出我在用 Velcrypt 吗？"
         a: "App 图标在主屏幕上可见，取证工具可能看出 Velcrypt 存有加密数据以及大致数据量。Velcrypt 隐藏的是保险箱的数量和内容，而不是它自身的存在。"
       - q: "Velcrypt 会展示广告或出售数据吗？"

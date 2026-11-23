@@ -14,7 +14,7 @@ keyFacts:
 primaryKeyword: "alternativa a keepsafe"
 keywords: ["alternativa keepsafe iphone", "app come keepsafe", "passare da keepsafe", "sostituto di keepsafe", "cassaforte foto senza account"]
 datePublished: 2026-10-21
-dateModified: 2026-10-22
+dateModified: 2026-11-23
 summary: "Perché si cerca un’alternativa a Keepsafe, cosa controllare in una cassaforte foto e come spostare le foto senza lasciare copie in giro."
 competitor: "Keepsafe"
 lastChecked: "ottobre 2026"
@@ -68,7 +68,7 @@ Una cassaforte per foto è un’app che conserva foto e video selezionati separa
 
 <!-- TODO verify -->
 
-**Velcrypt** tiene tutto sull’iPhone, senza account e senza server. Sblocchi disegnando una sequenza su una griglia 5×5 e ogni sequenza apre la propria cassaforte; una sequenza sconosciuta ne apre una vuota, il che ti dà la [negabilità plausibile](id:plausible-deniability-explained). I file sono cifrati con AES-256-GCM. Il compromesso, detto onestamente: i dati delle casseforti non sono inclusi nei backup di iCloud o del computer, quindi una sequenza dimenticata non si può rimediare e un telefono perso solo con un backup cifrato creato da te. Il [confronto diretto con Keepsafe](id:velcrypt-vs-keepsafe) le mette fianco a fianco.
+**Velcrypt** tiene tutto sull’iPhone, senza account e senza cloud. Sblocchi disegnando una sequenza su una griglia 5×5 e ogni sequenza apre la propria cassaforte; una sequenza sconosciuta ne apre una vuota, il che ti dà la [negabilità plausibile](id:plausible-deniability-explained). I file sono cifrati con AES-256-GCM. Il compromesso, detto onestamente: i dati delle casseforti non sono inclusi nei backup di iCloud o del computer, quindi una sequenza dimenticata non si può rimediare e un telefono perso solo con un backup cifrato creato da te. Il [confronto diretto con Keepsafe](id:velcrypt-vs-keepsafe) le mette fianco a fianco.
 
 **Le opzioni integrate di Apple** non costano nulla. L’[album Nascosti](id:velcrypt-vs-iphone-hidden-album) è semplice e si sincronizza, ma si apre con il codice del dispositivo. Le [note bloccate](id:velcrypt-vs-apple-notes-locked-notes) vanno bene per poche immagini o scansioni delicate.
 

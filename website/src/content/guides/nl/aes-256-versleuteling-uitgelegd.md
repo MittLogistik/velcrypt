@@ -14,7 +14,7 @@ keyFacts:
 primaryKeyword: "aes-256 versleuteling uitgelegd"
 keywords: ["wat is aes 256", "aes-256-gcm", "pbkdf2 uitgelegd", "is aes 256 quantumveilig", "aes 256 vs aes 128", "geauthenticeerde versleuteling"]
 datePublished: 2026-10-21
-dateModified: 2026-10-21
+dateModified: 2026-11-23
 summary: "AES, sleutellengtes, geauthenticeerde versleuteling met GCM, waarom PBKDF2 zwaarder weegt dan het algoritme, en de quantumvraag, in gewone taal."
 category: security
 order: 43
@@ -98,6 +98,6 @@ Het ontwerp van Velcrypt volgt het principe hierboven: sterk algoritme, zorgvuld
 - **Sleutelafleiding:** je patroon wordt verwerkt met PBKDF2-HMAC-SHA512 met minstens 600.000 iteraties en een willekeurige salt per apparaat die in de iOS-sleutelhanger wordt bewaard.
 - **Sleutelhiërarchie:** elke kluis heeft een eigen willekeurige hoofdsleutel van 256 bits, en sleutels per bestand worden daaruit afgeleid met HKDF. Aparte sleutels per bestand maken het ook makkelijk om de nonceregel van GCM te respecteren.
 - **Extra laag:** iOS-gegevensbescherming (de klasse voor volledige bescherming) wordt bovenop de eigen versleuteling van Velcrypt op de bestanden toegepast.
-- **Alleen op het apparaat:** geen account en geen servers, dus er staat nergens anders een kopie van je sleutels.
+- **Alleen op het apparaat:** geen account en geen cloud, dus er staat nergens anders een kopie van je sleutels.
 
 De [functiepagina over versleuteling](id:encryption) vat dit samen, en het [beveiligingsoverzicht](id:security) zegt expliciet waar versleuteling niet tegen beschermt, zoals iemand die toekijkt terwijl je je patroon tekent of een telefoon die wordt doorgegeven met de kluis open.

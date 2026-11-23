@@ -14,7 +14,7 @@ keyFacts:
 primaryKeyword: "locatie foto achterhalen iphone"
 keywords: ["metadata foto achterhalen", "locatie foto's iphone aanzetten", "waar is foto gemaakt iphone", "foto's op kaart iphone", "locatie uit foto verwijderen iphone", "camera locatie uitzetten iphone"]
 datePublished: 2026-10-31
-dateModified: 2026-10-31
+dateModified: 2026-11-23
 summary: "Vind de locatie en andere metadata van een foto in de Foto's-app, bekijk je bibliotheek op een kaart en bepaal welke locatie je deelt."
 category: practical
 order: 61
@@ -143,4 +143,4 @@ Elke app die je volledige toegang tot je foto's geeft, kan de metadata van al je
 
 ## Waar Velcrypt past
 
-Velcrypt bewerkt of verwijdert geen metadata; de app beschermt je foto's. Foto's die je in een kluis importeert, worden op je iPhone versleuteld met AES-256-GCM, zodat noch de inhoud noch de ingebedde locaties gelezen kunnen worden door andere apps of door iemand die door je bibliotheek bladert. Zodra je [de originelen uit Foto's verwijdert](id:delete-original-photos-after-import), verdwijnen die foto's ook van de kaart in Foto's. Elk 5×5-patroon opent zijn eigen kluis, zonder account, en alles blijft offline op je iPhone. Zie [foto's verbergen op je iPhone](id:hide-photos-iphone) voor hoe het werkt.
+Velcrypt bewerkt of verwijdert geen metadata; de app beschermt je foto's. Foto's die je in een kluis importeert, worden op je iPhone versleuteld met AES-256-GCM, zodat noch de inhoud noch de ingebedde locaties gelezen kunnen worden door andere apps of door iemand die door je bibliotheek bladert. Zodra je [de originelen uit Foto's verwijdert](id:delete-original-photos-after-import), verdwijnen die foto's ook van de kaart in Foto's. Elk 5×5-patroon opent zijn eigen kluis, zonder account, en alles erin blijft op je iPhone. Zie [foto's verbergen op je iPhone](id:hide-photos-iphone) voor hoe het werkt.

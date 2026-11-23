@@ -14,7 +14,7 @@ keyFacts:
 primaryKeyword: "velcrypt pressmaterial"
 keywords: ["velcrypt logotyp", "velcrypt mediekit", "velcrypt faktablad", "velcrypt varumärkesfärger"]
 datePublished: 2026-10-21
-dateModified: 2026-10-22
+dateModified: 2026-11-23
 schemaType: WebPage
 order: 8
 related: [about, security, features, pricing]
@@ -37,7 +37,7 @@ Velcrypt är en iPhone-app för privata bilder, videor och dokument. Filerna kry
 
 ### 100 ord
 
-Velcrypt är en inbyggd iPhone-app som förvarar privata bilder, videor och dokument i krypterade valv på enheten. I stället för Face ID eller en PIN-kod öppnar du ett valv genom att rita ett mönster på ett 5×5-rutnät av punkter – en hemlighet som bara finns i ditt minne. Varje mönster är ett eget valv, och ett mönster appen aldrig sett öppnar ett tomt valv, så ingenting avslöjar hur många valv som finns. Filerna krypteras med AES-256-GCM via Apple CryptoKit. Det finns inget konto, ingen server och ingen spårning av valvinnehållet. Velcrypt har en gratisversion och en valfri Premium-uppgradering, och ges ut av Swedish Treats AB i Sverige.
+Velcrypt är en inbyggd iPhone-app som förvarar privata bilder, videor och dokument i krypterade valv på enheten. I stället för Face ID eller en PIN-kod öppnar du ett valv genom att rita ett mönster på ett 5×5-rutnät av punkter – en hemlighet som bara finns i ditt minne. Varje mönster är ett eget valv, och ett mönster appen aldrig sett öppnar ett tomt valv, så ingenting avslöjar hur många valv som finns. Filerna krypteras med AES-256-GCM via Apple CryptoKit. Det finns inget konto, inget moln och ingen spårning av valvinnehållet. Velcrypt har en gratisversion och en valfri Premium-uppgradering, och ges ut av Swedish Treats AB i Sverige.
 
 ## Faktablad
 
@@ -86,7 +86,7 @@ Några punkter som hjälper till att hålla bevakningen korrekt:
 
 - Velcrypt har **inte** granskats av en oberoende part. Beskriv inte appen som granskad.
 - Krypterad säkerhetskopiering finns och är gratis. Nödmönstret finns med Premium; beskriv det gärna som en funktion för personlig säkerhet, inte som ett sätt att komma runt polis- eller gränskontroller.
-- Velcrypt kan inte återställa glömda mönster; det är en medveten följd av att det inte finns något konto eller någon server.
+- Velcrypt kan inte återställa glömda mönster; det är en medveten följd av att det inte finns något konto eller något moln.
 - Det finns ingen pressbevakning att citera ännu, och vi publicerar inga användarsiffror eller betyg.
 
 Läs [om Velcrypt](id:about) för principerna bakom appen och [priser](id:pricing) för vad Premium innehåller och kostar.

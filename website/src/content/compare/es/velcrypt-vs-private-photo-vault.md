@@ -14,7 +14,7 @@ keyFacts:
 primaryKeyword: "velcrypt vs private photo vault"
 keywords: ["alternativa a private photo vault", "private photo vault comparativa", "private photo vault opiniones", "bóveda de fotos contraseña señuelo", "bóveda de fotos con patrón"]
 datePublished: 2026-10-21
-dateModified: 2026-10-22
+dateModified: 2026-11-23
 summary: "Bóveda con PIN, señuelo e informes de intrusión frente a una bóveda cifrada con patrón y sin cuenta. Comparativa neutral."
 competitor: "Private Photo Vault"
 lastChecked: "octubre de 2026"
@@ -91,7 +91,7 @@ En el caso de Private Photo Vault, no encontramos una descripción técnica púb
 ## Cuándo puede encajarte mejor Velcrypt
 
 - **Quieres bóvedas que no se delaten entre sí.** Sin lista de bóvedas y sin error ante patrones desconocidos.
-- **No quieres cuenta ni servidores.** Consulta [sin conexión y sin cuenta](id:offline-no-account).
+- **No quieres cuenta ni nube.** Consulta [sin conexión y sin cuenta](id:offline-no-account).
 - **Quieres un cifrado documentado.** Los algoritmos y la gestión de claves son públicos.
 - **También quieres guardar documentos.** Velcrypt importa archivos de la app Archivos además de fotos y vídeos.
 

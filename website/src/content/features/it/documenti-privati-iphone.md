@@ -14,7 +14,7 @@ keyFacts:
 primaryKeyword: "app documenti privati iphone"
 keywords: ["proteggere pdf iphone", "conservare documenti identità iphone", "cassaforte documenti iphone", "nascondere documenti iphone", "scansione passaporto cifrata iphone"]
 datePublished: 2026-10-21
-dateModified: 2026-10-22
+dateModified: 2026-11-23
 summary: "Importa PDF, scansioni e copie di documenti d'identità da File in una cassaforte cifrata, aprili offline ed esporta solo se serve."
 status: available
 schemaType: WebPage
@@ -28,7 +28,7 @@ faq:
   - q: "Posso inviare a qualcuno un documento dalla mia cassaforte?"
     a: "Sì, esportandolo. L'esportazione crea una copia decifrata fuori dalla cassaforte, per esempio in File o in una destinazione del menu di condivisione. Quella copia non è più protetta da Velcrypt, quindi eliminala quando hai finito."
   - q: "I miei documenti privati su iPhone vengono caricati o sincronizzati?"
-    a: "No. Velcrypt non ha server, account né sincronizzazione cloud. I documenti restano cifrati sul tuo iPhone e sono esclusi dai backup di iCloud e del computer; puoi crearne tu un backup cifrato."
+    a: "No. Velcrypt non ha account né sincronizzazione cloud e non carica mai i contenuti delle casseforti. I documenti restano cifrati sul tuo iPhone e sono esclusi dai backup di iCloud e del computer; puoi crearne tu un backup cifrato."
 ---
 
 Passaporti, tessere sanitarie, referti medici e contratti firmati finiscono spesso come file sparsi nei Download o come foto nel rullino. Velcrypt dà loro un posto dedicato e cifrato sul tuo iPhone, separato da tutto ciò che sfogli ogni giorno.

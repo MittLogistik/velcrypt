@@ -14,7 +14,7 @@ keyFacts:
 primaryKeyword: "velcrypt vs keepsafe"
 keywords: ["keepsafe vs velcrypt", "keepsafe comparison", "keepsafe photo vault alternative", "photo vault without account", "keepsafe cloud backup"]
 datePublished: 2026-10-21
-dateModified: 2026-10-31
+dateModified: 2026-11-23
 summary: "Local-only, account-free vault versus an account-based vault with cloud backup. Where each one fits, side by side."
 competitor: "Keepsafe"
 lastChecked: "October 2026"
@@ -65,7 +65,7 @@ Neither approach is universally better. One trades convenience for minimal expos
 
 An account is a convenience feature. It lets an app restore your vault on a new phone and sync it across devices. It also means a company holds an identifier for you, and, if you use cloud backup, a copy of your files sits on servers you don’t control, protected by whatever encryption and access policies that service uses.
 
-Velcrypt takes the opposite position. There is no sign-up, no email and no server, as explained on [offline, no account](id:offline-no-account). Vault data is excluded from iCloud and Finder backups. The honest consequence is that nobody can restore it for you — not Apple, not Velcrypt — unless you made an encrypted backup file yourself in Settings → Backup and still know its backup password. If that worries you, read [forgot your vault pattern](id:forgot-vault-pattern) before you decide.
+Velcrypt takes the opposite position. There is no sign-up, no email and no cloud, as explained on [offline, no account](id:offline-no-account). Vault data is excluded from iCloud and Finder backups. The honest consequence is that nobody can restore it for you — not Apple, not Velcrypt — unless you made an encrypted backup file yourself in Settings → Backup and still know its backup password. If that worries you, read [forgot your vault pattern](id:forgot-vault-pattern) before you decide.
 
 ## Unlocking: pattern versus PIN and biometrics
 
@@ -95,7 +95,7 @@ Velcrypt’s model is structural rather than an add-on. Every pattern is its own
 ## When Velcrypt may suit you better
 
 - **You don’t want an account.** Nothing ties your vault to an email address or identity.
-- **You want nothing to leave the phone.** No uploads, no servers, no analytics on vault content.
+- **You want your vault to stay on the phone.** No uploads, no cloud, no analytics on vault content.
 - **You want deniability.** Separate, unlisted vaults where an unknown pattern reveals nothing.
 - **You want published crypto details.** Velcrypt documents its algorithms on the [security page](id:security).
 

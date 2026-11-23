@@ -20,7 +20,7 @@ keywords:
   - "bóveda de fotos en el dispositivo iphone"
   - "ocultar fotos sin internet"
 datePublished: 2026-10-21
-dateModified: 2026-10-22
+dateModified: 2026-11-23
 summary: "Qué ganas al elegir una bóveda de fotos sin cuenta ni nube, qué pierdes y pruebas sencillas para comprobar que una app no se conecta."
 category: choosing
 order: 23
@@ -32,7 +32,7 @@ related:
   - travelling-with-private-photos
 faq:
   - q: "¿Hay alguna app de bóveda de fotos que no necesite cuenta?"
-    a: "Sí. Algunas bóvedas lo guardan todo en el iPhone y nunca piden un correo ni un inicio de sesión. Velcrypt es una de ellas: no tiene cuenta, ni servidores, ni subidas."
+    a: "Sí. Algunas bóvedas lo guardan todo en el iPhone y nunca piden un correo ni un inicio de sesión. Velcrypt es una de ellas: no tiene cuenta, ni nube, ni subidas."
   - q: "¿Puedo recuperar las fotos de una bóveda sin conexión si pierdo el teléfono?"
     a: "Solo si guardaste una copia en otro sitio. Las bóvedas sin conexión que excluyen su contenido de las copias de seguridad no pueden restaurar archivos de un teléfono perdido, roto o borrado."
   - q: "¿Cómo compruebo si una app de bóveda funciona sin conexión?"
@@ -40,7 +40,7 @@ faq:
   - q: "¿Una bóveda sin conexión es más segura que una en la nube?"
     a: "Elimina varios riesgos, como el robo de la cuenta, las filtraciones de servidores y el acceso del proveedor. No protege frente a alguien que tiene tu teléfono y tu secreto, y añade el riesgo de pérdida permanente."
   - q: "¿Una bóveda sin conexión necesita internet para las compras?"
-    a: "Las compras dentro de la app pasan por el App Store de Apple, que necesita conexión mientras compras. Eso es independiente de dónde se guardan tus archivos."
+    a: "Las compras dentro de la app pasan por el App Store de Apple, que necesita conexión mientras compras. Eso es independiente de dónde se guardan tus archivos. En Velcrypt, las compras son lo único que se conecta a internet: la app se comunica con el App Store de Apple y con su proveedor de compras, RevenueCat."
 ---
 
 Hoy en día, la mayoría de las apps quieren que te registres primero. En una bóveda de fotos, esa costumbre merece pensarse dos veces. Cada cuenta es un vínculo entre tú y la app en el servidor de otra persona, y cada copia en la nube es otro sitio donde existen tus fotos. Una bóveda sin cuenta sigue otro enfoque: nada con lo que iniciar sesión, nada que se suba, todo en el teléfono. Esto es lo que ganas y lo que te cuesta.
@@ -110,7 +110,7 @@ En la página de la app en el App Store, desplázate hasta **Privacidad de la ap
 
 ### 3. Usa el Informe de privacidad de las apps
 
-iOS puede registrar con qué dominios contacta cada app. Actívalo en Ajustes › Privacidad y seguridad › **Informe de privacidad de las apps**, usa la bóveda con normalidad unos días y luego revisa el informe. Una bóveda que dice funcionar sin conexión no debería mostrar una lista de dominios de analítica o publicidad. Es normal que contacte con servicios propios de Apple, por ejemplo para las compras.
+iOS puede registrar con qué dominios contacta cada app. Actívalo en Ajustes › Privacidad y seguridad › **Informe de privacidad de las apps**, usa la bóveda con normalidad unos días y luego revisa el informe. Una bóveda que dice funcionar sin conexión no debería mostrar una lista de dominios de analítica o publicidad. Es normal que contacte con servicios para las compras, como los propios de Apple o un proveedor de compras como RevenueCat.
 
 <!-- TODO verify iOS label -->
 
@@ -125,7 +125,7 @@ Nada de esto convierte a una app en mala. Solo significa que no es el tipo de b�
 
 ## Dónde encaja Velcrypt
 
-Velcrypt está diseñada como una bóveda en el dispositivo y sin cuenta. No hay registro, ni correo, ni servidores, ni subidas, ni analítica sobre lo que guardas ([sin conexión, sin cuenta](id:offline-no-account)). Las fotos, los videos y los documentos se cifran en el iPhone con AES-256-GCM mediante claves derivadas del patrón que dibujas ([cifrado](id:encryption)).
+Velcrypt está diseñada como una bóveda en el dispositivo y sin cuenta. No hay registro, ni correo, ni nube, ni subidas, ni analítica sobre lo que guardas ([sin conexión, sin cuenta](id:offline-no-account)). El único tráfico de red es el de las compras opcionales dentro de la app, a través del App Store de Apple y RevenueCat, así que esos son los únicos contactos que deberías ver en el Informe de privacidad de las apps. Las fotos, los videos y los documentos se cifran en el iPhone con AES-256-GCM mediante claves derivadas del patrón que dibujas ([cifrado](id:encryption)).
 
 Eso significa que también tiene las contrapartidas descritas arriba. El contenido de la bóveda está excluido de las copias de seguridad de iCloud y del ordenador, así que si olvidas tu patrón, el contenido no se puede recuperar, ni por ti ni por nosotros. Para no perderlo con el teléfono, Velcrypt ofrece una copia de seguridad cifrada y gratuita, sin cuenta: un archivo protegido con tu propia contraseña que guardas donde quieras. Explicamos qué hacer y qué no esperar en [¿olvidaste el patrón de tu bóveda?](id:forgot-vault-pattern).
 

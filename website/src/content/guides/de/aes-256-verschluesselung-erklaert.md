@@ -14,7 +14,7 @@ keyFacts:
 primaryKeyword: "aes-256 verschlüsselung erklärt"
 keywords: ["was ist aes 256", "aes-256-gcm", "pbkdf2 erklärt", "ist aes 256 quantensicher", "aes 256 vs aes 128", "authentifizierte verschlüsselung"]
 datePublished: 2026-10-21
-dateModified: 2026-10-21
+dateModified: 2026-11-23
 summary: "AES, Schlüssellängen, authentifizierte Verschlüsselung mit GCM, warum PBKDF2 wichtiger ist als die Chiffre – und die Quantenfrage, verständlich erklärt."
 category: security
 order: 43
@@ -98,6 +98,6 @@ Velcrypts Design folgt dem obigen Prinzip: starke Chiffre, sorgfältiger Umgang 
 - **Schlüsselableitung:** Dein Muster wird mit PBKDF2-HMAC-SHA512 verarbeitet, mit mindestens 600.000 Iterationen und einem zufälligen Salt pro Gerät, das im iOS-Schlüsselbund gespeichert ist.
 - **Schlüsselhierarchie:** Jeder Tresor hat einen eigenen zufälligen 256-Bit-Hauptschlüssel, aus dem per HKDF Schlüssel pro Datei abgeleitet werden. Getrennte Schlüssel pro Datei machen es auch leicht, die Nonce-Regel von GCM einzuhalten.
 - **Zusätzliche Schicht:** Der iOS-Datenschutz (vollständige Schutzklasse) wird zusätzlich zu Velcrypts eigener Verschlüsselung auf die Dateien angewendet.
-- **Nur auf dem Gerät:** kein Konto und keine Server – es gibt also nirgendwo sonst eine Kopie deiner Schlüssel.
+- **Nur auf dem Gerät:** kein Konto und keine Cloud – es gibt also nirgendwo sonst eine Kopie deiner Schlüssel.
 
 Die [Seite zur Verschlüsselung](id:encryption) fasst das zusammen, und die [Sicherheitsübersicht](id:security) sagt klar, wogegen Verschlüsselung nicht schützen kann – etwa wenn dir jemand beim Zeichnen deines Musters zusieht oder ein Handy mit geöffnetem Tresor weitergegeben wird.

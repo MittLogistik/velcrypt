@@ -20,7 +20,7 @@ keywords:
   - "alternativas ao keepsafe"
   - "app de fotos ocultas iphone"
 datePublished: 2026-10-21
-dateModified: 2026-10-22
+dateModified: 2026-11-23
 summary: "Sete critérios para escolher um cofre de fotos e uma análise honesta das ferramentas da Apple, Keepsafe, Private Photo Vault, calculadoras e Velcrypt."
 category: choosing
 order: 20
@@ -115,7 +115,7 @@ Não conhecemos um cofre de fotos de código aberto amplamente usado e mantido a
 
 ## Velcrypt
 
-O Velcrypt é um app nativo de iPhone que guarda fotos, vídeos e documentos em cofres criptografados no aparelho. Você desbloqueia um cofre desenhando um padrão numa grade de 5×5 ([bloqueio por padrão](id:pattern-lock)). Cada padrão abre o próprio cofre, e um padrão desconhecido simplesmente abre um cofre vazio, então o app nunca revela quantos cofres existem ([cofres ocultos](id:hidden-vaults)). Os arquivos são criptografados com AES-256-GCM usando chaves derivadas do padrão ([criptografia](id:encryption)). Não há conta, servidor nem upload ([offline, sem conta](id:offline-no-account)). Ele tem uma versão gratuita (1 cofre, até 50 itens) e um Premium opcional, semanal, anual ou vitalício, com itens ilimitados, mais cofres e ícones alternativos.
+O Velcrypt é um app nativo de iPhone que guarda fotos, vídeos e documentos em cofres criptografados no aparelho. Você desbloqueia um cofre desenhando um padrão numa grade de 5×5 ([bloqueio por padrão](id:pattern-lock)). Cada padrão abre o próprio cofre, e um padrão desconhecido simplesmente abre um cofre vazio, então o app nunca revela quantos cofres existem ([cofres ocultos](id:hidden-vaults)). Os arquivos são criptografados com AES-256-GCM usando chaves derivadas do padrão ([criptografia](id:encryption)). Não há conta, nuvem nem upload ([offline, sem conta](id:offline-no-account)). Ele tem uma versão gratuita (1 cofre, até 50 itens) e um Premium opcional, semanal, anual ou vitalício, com itens ilimitados, mais cofres e ícones alternativos.
 
 Os limites são deliberados, mas reais:
 

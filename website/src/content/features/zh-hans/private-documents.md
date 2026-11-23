@@ -14,7 +14,7 @@ keyFacts:
 primaryKeyword: "iPhone 文件加密"
 keywords: ["iPhone PDF 加密", "iPhone 安全保存身份证照片", "iPhone 文档保险箱", "iPhone 隐藏文件", "护照扫描件 加密保存"]
 datePublished: 2026-10-21
-dateModified: 2026-10-22
+dateModified: 2026-11-23
 summary: "把「文件」中的 PDF、扫描件和证件复印件导入加密保险箱，离线查看，仅在需要时导出。"
 status: available
 schemaType: WebPage
@@ -28,7 +28,7 @@ faq:
   - q: "可以把保险箱里的文档发给别人吗？"
     a: "可以，通过导出。导出会在保险箱外生成一份已解密的副本，例如存入「文件」或交给共享表单中的目标 App。这份副本不再受 Velcrypt 保护，用完后请删除。"
   - q: "我的文档会被上传或同步吗？"
-    a: "不会。Velcrypt 没有服务器、没有账户，也没有云同步。文档在你的 iPhone 上保持加密，并且不包含在 iCloud 和电脑备份里。"
+    a: "不会。Velcrypt 没有账户，也没有云同步，从不上传保险箱内容。文档在你的 iPhone 上保持加密，并且不包含在 iCloud 和电脑备份里。"
 ---
 
 护照、保险卡、医疗文书和签好的合同，常常散落在「下载」文件夹里，或者以照片的形式混在相机胶卷中。Velcrypt 在你的 iPhone 上为它们提供一个专门的加密空间，与你每天浏览的内容分开。

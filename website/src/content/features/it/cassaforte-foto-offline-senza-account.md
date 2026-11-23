@@ -1,21 +1,22 @@
 ---
 pageId: offline-no-account
-title: "Cassaforte foto offline: senza account, cloud né server"
-description: "Velcrypt funziona tutto sul tuo iPhone: niente account, email, server, caricamenti o analisi dei contenuti. Ecco cosa significa per te."
-h1: "Completamente offline, senza account"
+title: "Cassaforte foto offline: senza account né cloud"
+description: "Velcrypt tiene la cassaforte sul tuo iPhone: niente account, email, cloud, caricamenti o analisi dei contenuti. Ecco cosa significa per te."
+h1: "Cassaforte offline, senza account"
 navTitle: "Offline, senza account"
-answer: "Velcrypt funziona interamente sul tuo iPhone. Non ci sono account, registrazione, email, server né caricamenti, e nessuna analisi di ciò che conservi. I dati delle casseforti sono esclusi dai backup di iCloud e del computer: una sequenza dimenticata non si recupera, e un telefono perso solo da un backup cifrato creato da te."
+answer: "La cassaforte di Velcrypt funziona interamente sul tuo iPhone, anche offline. Non ci sono account, registrazione, email, cloud né caricamenti, e nessuna analisi di ciò che conservi. Solo gli acquisti in-app facoltativi vanno online. I dati delle casseforti sono esclusi dai backup di iCloud e del computer: una sequenza dimenticata non si recupera, e un telefono perso solo da un backup cifrato creato da te."
 keyFacts:
   - "Nessun account, registrazione o indirizzo email."
-  - "Nessun server e nessun caricamento: i file lasciano il telefono solo in un backup o un'esportazione che crei tu."
+  - "Nessun cloud e nessun caricamento: i file lasciano il telefono solo in un backup o un'esportazione che crei tu."
   - "Nessuna analisi dei contenuti delle casseforti."
+  - "L'unico traffico di rete riguarda gli acquisti in-app, tramite l'App Store di Apple e RevenueCat."
   - "I dati delle casseforti sono esclusi dai backup di iCloud e di Finder/iTunes."
   - "Backup cifrato gratuito: un file .velcrypt protetto da una password scelta da te, che salvi dove vuoi."
 primaryKeyword: "cassaforte foto offline senza account"
 keywords: ["cassaforte foto senza account", "app foto private senza cloud", "cassaforte offline iphone", "nascondere foto senza registrazione", "cassaforte foto solo in locale"]
 datePublished: 2026-10-21
-dateModified: 2026-10-22
-summary: "Niente account, server, caricamenti o analisi dei contenuti. Tutto resta sul tuo iPhone, con un compromesso onesto sul recupero."
+dateModified: 2026-11-23
+summary: "Niente account, cloud, caricamenti o analisi dei contenuti. La cassaforte resta sul tuo iPhone, con un compromesso onesto sul recupero."
 status: available
 schemaType: WebPage
 order: 5
@@ -25,13 +26,15 @@ faq:
     a: "No. Non ci sono registrazione, login né email. Apri l'app e disegni una sequenza: tutto qui."
   - q: "I file della mia cassaforte finiscono nel backup di iCloud?"
     a: "No. I dati delle casseforti sono esclusi da iCloud e dai backup sul computer fatti con Finder o iTunes. Per una copia di sicurezza crei tu un backup cifrato in Impostazioni → Backup."
+  - q: "Velcrypt ha bisogno di una connessione a internet?"
+    a: "No, non per la cassaforte. Sblocco, importazione, visualizzazione e backup funzionano offline. L'app si collega a internet solo per gli acquisti in-app facoltativi, tramite l'App Store di Apple e RevenueCat, e quel traffico non contiene mai contenuti delle casseforti."
   - q: "Cosa succede alla mia cassaforte se perdo il telefono?"
     a: "Se non hai un backup, la cassaforte va persa con il telefono: nulla è salvato su un server, quindi Velcrypt non può ripristinarla. Se hai creato un backup cifrato e l'hai salvato altrove, lo ripristini su un nuovo iPhone con la password del backup."
   - q: "Velcrypt offre i backup?"
     a: "Sì, un backup cifrato gratuito. In Impostazioni → Backup crei un file .velcrypt della cassaforte aperta, protetto da una password del backup scelta da te. Lo salvi in File, iCloud Drive o su un computer; Velcrypt non lo riceve mai."
 ---
 
-Molte app cassaforte iniziano chiedendoti l'email. Velcrypt non ti chiede nulla. Non c'è niente a cui registrarsi, niente in cui fare login e niente su un server che possa trapelare, perché un server non c'è. Questa pagina spiega cosa significa in pratica, svantaggi compresi.
+Molte app cassaforte iniziano chiedendoti l'email. Velcrypt non ti chiede nulla. Non c'è niente a cui registrarsi, niente in cui fare login e nessuno dei tuoi file su un server che possa trapelare, perché la cassaforte non lascia mai il telefono. Questa pagina spiega cosa significa in pratica, svantaggi compresi.
 
 ## Cosa significa «offline» in Velcrypt
 
@@ -39,9 +42,11 @@ Una cassaforte offline è una cassaforte che salva e cifra tutto sul dispositivo
 
 - **Nessun account.** Nessun nome utente, reimpostazione della password o profilo.
 - **Nessuna email o numero di telefono.** Velcrypt non ti chiede mai chi sei.
-- **Nessun server.** Non esiste un cloud di Velcrypt che conservi i tuoi file o le tue chiavi.
+- **Nessun cloud.** Non esiste un cloud o un server di Velcrypt che conservi i tuoi file o le tue chiavi.
 - **Nessun caricamento.** Foto, video e documenti che importi restano sul tuo iPhone, a meno che tu non crei un backup o un'esportazione.
 - **Nessuna analisi dei contenuti.** Non viene raccolto nulla su cosa conservi, quanti elementi hai o cosa mostrano.
+
+L'unica eccezione a «offline» è l'acquisto di Premium. Per mostrare l'offerta Premium e per completare, verificare o ripristinare un acquisto, l'app si collega all'App Store di Apple e a RevenueCat, il nostro fornitore per gli acquisti. Ricevono lo storico dei tuoi acquisti Velcrypt e un ID anonimo, mai i contenuti delle casseforti, le sequenze o le chiavi. L'[informativa sulla privacy](id:privacy) elenca esattamente cosa viene trattato.
 
 I tuoi file sono cifrati sul telefono con chiavi derivate dalla tua [sequenza](id:pattern-lock), come descritto nella pagina sulla [crittografia](id:encryption). Le chiavi non esistono da nessun'altra parte.
 

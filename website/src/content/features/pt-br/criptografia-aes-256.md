@@ -14,7 +14,7 @@ keyFacts:
 primaryKeyword: "cofre de fotos criptografado iphone"
 keywords: ["criptografia de fotos iphone", "cofre de fotos aes-256-gcm", "app cofre pbkdf2", "como meu cofre é criptografado", "criptografia autenticada explicada"]
 datePublished: 2026-10-21
-dateModified: 2026-10-22
+dateModified: 2026-11-23
 summary: "AES-256-GCM por arquivo, chaves derivadas do seu padrão com PBKDF2-HMAC-SHA512 e HKDF, mais a Proteção de Dados do iOS."
 status: available
 schemaType: WebPage
@@ -26,7 +26,7 @@ faq:
   - q: "Meu padrão fica salvo no celular?"
     a: "O padrão não é usado diretamente como chave. Ele é reforçado com PBKDF2-HMAC-SHA512, com pelo menos 600.000 iterações e um salt por aparelho, e o resultado serve para destravar a chave mestra do cofre."
   - q: "O Velcrypt consegue descriptografar meus arquivos?"
-    a: "Não. O Velcrypt não tem servidores nem cópia das suas chaves. As chaves só podem ser reconstruídas no seu celular a partir do seu padrão, e é também por isso que um padrão esquecido não pode ser redefinido."
+    a: "Não. O Velcrypt não tem servidor que guarde seu cofre nem cópia das suas chaves. As chaves só podem ser reconstruídas no seu celular a partir do seu padrão, e é também por isso que um padrão esquecido não pode ser redefinido."
   - q: "Por que usar também a Proteção de Dados do iOS?"
     a: "Ela acrescenta uma camada independente. Os arquivos usam a classe de proteção completa, então o iOS os mantém criptografados com chaves ligadas ao código do aparelho enquanto o celular está bloqueado, além da criptografia do próprio Velcrypt."
 ---
@@ -70,7 +70,7 @@ As duas camadas são independentes. Mesmo que uma fosse contornada de alguma for
 
 ## Por que as chaves não existem em nenhum outro lugar
 
-O Velcrypt é [totalmente offline e sem conta](id:offline-no-account). Não há servidores, uploads nem cópia das suas chaves fora do seu celular. Esse design elimina toda uma categoria de risco: não existe banco de dados para ser invadido nem funcionário da empresa que possa descriptografar seus arquivos.
+O cofre do Velcrypt é [offline e sem conta](id:offline-no-account). Não há nuvem, uploads nem cópia das suas chaves fora do seu celular. Esse design elimina toda uma categoria de risco: não existe banco de dados para ser invadido nem funcionário da empresa que possa descriptografar seus arquivos.
 
 Isso também tem um custo. Como as chaves só existem no aparelho e só por meio do seu padrão, ninguém consegue recuperar um cofre se o padrão for esquecido ou o celular for perdido, a menos que você tenha criado antes um backup criptografado em Ajustes → Backup. Esse backup é um arquivo protegido por uma senha que você escolhe, e uma senha de backup esquecida também não pode ser recuperada.
 

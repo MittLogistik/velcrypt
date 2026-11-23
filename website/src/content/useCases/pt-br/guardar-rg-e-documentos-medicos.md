@@ -14,7 +14,7 @@ keyFacts:
 primaryKeyword: "guardar documentos no celular com segurança"
 keywords: ["foto do passaporte no iphone é seguro", "esconder fotos médicas iphone", "guardar carteirinha do plano no iphone", "guardar rg e cnh no celular", "privacidade de fotos de receitas"]
 datePublished: 2026-10-21
-dateModified: 2026-10-22
+dateModified: 2026-11-23
 summary: "Passaporte, RG e fotos médicas merecem mais que o rolo da câmera. Por onde eles vazam no iPhone e como mantê-los privados."
 group: sensitive
 schemaType: Article
@@ -59,7 +59,7 @@ O álbum Ocultos ajuda a tirar documentos da grade principal e, no iOS 16 e post
 
 O Velcrypt é um cofre para iPhone que guarda fotos, vídeos e [documentos privados](id:private-documents). Você pode importar PDFs e outros arquivos do app Arquivos e fotos da sua biblioteca, e depois organizá-los em álbuns — por exemplo “Identidade”, “Plano de saúde” e “Saúde”.
 
-Cada cofre é protegido com [criptografia AES-256-GCM](id:encryption), com chaves derivadas de um padrão que você desenha em uma grade 5×5. Nada é enviado: sem conta, sem servidor, sem análise do conteúdo do cofre. Os documentos em um cofre não aparecem na busca do Fotos, em Memórias, em widgets nem no seletor de fotos de outros apps.
+Cada cofre é protegido com [criptografia AES-256-GCM](id:encryption), com chaves derivadas de um padrão que você desenha em uma grade 5×5. Nada é enviado: sem conta, sem nuvem, sem análise do conteúdo do cofre. Os documentos em um cofre não aparecem na busca do Fotos, em Memórias, em widgets nem no seletor de fotos de outros apps.
 
 Quando você precisar enviar um documento — para um médico ou para um consulado —, pode usar a exportação segura para compartilhar só aquele arquivo e depois apagar a cópia exportada.
 

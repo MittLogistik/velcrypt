@@ -15,14 +15,14 @@ keyFacts:
 primaryKeyword: "mot de passe coffre-fort photo oublié"
 keywords: ["schéma coffre oublié", "récupérer coffre-fort photo", "code pin coffre-fort photo oublié", "réinitialiser schéma coffre", "bloqué hors de mon coffre-fort photo"]
 datePublished: 2026-10-21
-dateModified: 2026-10-22
+dateModified: 2026-11-23
 summary: "Quoi essayer d’abord, pourquoi Velcrypt ne peut pas réinitialiser un schéma oublié, comment font les autres apps, et les habitudes qui évitent le blocage."
 category: security
 order: 44
 related: [pattern-lock, pattern-strength-checker, pattern-lock-vs-pin-vs-face-id, photo-vault-without-account, offline-no-account, support]
 faq:
   - q: "L’assistance Velcrypt peut-elle réinitialiser mon schéma ?"
-    a: "Non. Velcrypt n’a ni compte ni serveur, et vos clés sont dérivées du schéma sur votre iPhone. L’équipe n’a rien à réinitialiser ni à consulter, et c’est aussi pour cela que personne d’autre ne peut entrer."
+    a: "Non. Velcrypt n’a ni compte ni cloud, et vos clés sont dérivées du schéma sur votre iPhone. L’équipe n’a rien à réinitialiser ni à consulter, et c’est aussi pour cela que personne d’autre ne peut entrer."
   - q: "Mon coffre semble soudain vide. Mes données sont-elles perdues ?"
     a: "Probablement pas. Dans Velcrypt, un schéma que l’app n’a jamais vu ouvre un nouveau coffre vide : un coffre vide signifie donc généralement que vous avez tracé un schéma légèrement différent. Fermez l’app, réessayez soigneusement, et n’ajoutez rien au coffre vide."
   - q: "Réinstaller Velcrypt me permet-il de repartir de zéro en gardant mes photos ?"
@@ -55,7 +55,7 @@ Si rien de tout cela ne fonctionne, voici la réponse honnête : le coffre lui-m
 
 Ce n’est pas une règle à laquelle on pourrait déroger. C’est le fonctionnement même du chiffrement :
 
-- Velcrypt n’a ni compte, ni e-mail, ni serveur. Voir [hors ligne, sans compte](id:offline-no-account).
+- Velcrypt n’a ni compte, ni e-mail, ni cloud. Voir [hors ligne, sans compte](id:offline-no-account).
 - Les clés de votre coffre sont déverrouillées par une clé dérivée de votre schéma sur l’appareil, avec PBKDF2 et un sel stocké dans le trousseau iOS. Sans le schéma, cette clé ne peut pas être produite.
 - Les données du coffre sont chiffrées en AES-256-GCM, impossible à casser par force brute. L’[explication de l’AES-256](id:aes-256-encryption-explained) dit pourquoi.
 - Les données du coffre sont exclues des sauvegardes iCloud et Finder/iTunes : une sauvegarde de l’iPhone ne contient aucune copie à restaurer.
@@ -115,4 +115,4 @@ Le [guide des coffres-forts photo sans compte](id:photo-vault-without-account) e
 
 ## La place de Velcrypt
 
-Velcrypt est un coffre purement local par conception : pas de compte, pas de serveur, pas de phrase de récupération, aucune copie de vos clés ailleurs. Il propose en revanche une sauvegarde chiffrée gratuite : un fichier que vous créez dans Réglages → Sauvegarde, protégé par un mot de passe de sauvegarde, et que Velcrypt ne reçoit jamais. C’est la meilleure protection contre un schéma oublié ou un téléphone perdu, à condition de la créer avant d’en avoir besoin. En cas de doute, l’[assistance](id:support) peut vous expliquer le fonctionnement de l’app, mais personne ne peut y ouvrir un coffre à votre place.
+Velcrypt est un coffre purement local par conception : pas de compte, pas de cloud, pas de phrase de récupération, aucune copie de vos clés ailleurs. Il propose en revanche une sauvegarde chiffrée gratuite : un fichier que vous créez dans Réglages → Sauvegarde, protégé par un mot de passe de sauvegarde, et que Velcrypt ne reçoit jamais. C’est la meilleure protection contre un schéma oublié ou un téléphone perdu, à condition de la créer avant d’en avoir besoin. En cas de doute, l’[assistance](id:support) peut vous expliquer le fonctionnement de l’app, mais personne ne peut y ouvrir un coffre à votre place.

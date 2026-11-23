@@ -20,7 +20,7 @@ keywords:
   - "cassaforte foto sul dispositivo iphone"
   - "cassaforte foto senza internet"
 datePublished: 2026-10-21
-dateModified: 2026-10-22
+dateModified: 2026-11-23
 summary: "Cosa guadagni scegliendo una cassaforte per foto senza account né cloud, cosa perdi e test semplici per verificare che un’app resti davvero offline."
 category: choosing
 order: 23
@@ -32,7 +32,7 @@ related:
   - travelling-with-private-photos
 faq:
   - q: "Esiste un’app cassaforte per foto che non richiede un account?"
-    a: "Sì. Alcune casseforti conservano tutto sull’iPhone e non chiedono mai un’email o un accesso. Velcrypt è una di queste: niente account, niente server e nessun caricamento online."
+    a: "Sì. Alcune casseforti conservano tutto sull’iPhone e non chiedono mai un’email o un accesso. Velcrypt è una di queste: niente account, niente cloud e nessun caricamento online."
   - q: "Posso recuperare le foto da una cassaforte offline se perdo il telefono?"
     a: "Solo se ne hai tenuto una copia altrove. Le casseforti offline che escludono i contenuti dai backup non possono ripristinare i file da un telefono perso, rotto o inizializzato."
   - q: "Come verifico se un’app cassaforte funziona offline?"
@@ -40,7 +40,7 @@ faq:
   - q: "Una cassaforte offline è più sicura di una nel cloud?"
     a: "Elimina diversi rischi, come il furto dell’account, le violazioni dei server e l’accesso da parte del fornitore. Non protegge da chi ha il tuo telefono e il tuo segreto, e aggiunge il rischio di perdita definitiva."
   - q: "Una cassaforte offline ha comunque bisogno di internet per gli acquisti?"
-    a: "Gli acquisti in-app passano dall’App Store di Apple, che richiede una connessione mentre compri. È una cosa separata da dove sono conservati i tuoi file."
+    a: "Gli acquisti in-app passano dall’App Store di Apple, che richiede una connessione mentre compri. È una cosa separata da dove sono conservati i tuoi file. In Velcrypt gli acquisti sono l’unica cosa che va online: l’app comunica con l’App Store di Apple e con il suo fornitore per gli acquisti, RevenueCat."
 ---
 
 Oggi quasi ogni app vuole che ti registri prima di tutto. Per una cassaforte per foto, questa abitudine merita una riflessione. Ogni account è un collegamento tra te e l’app sul server di qualcun altro, e ogni copia nel cloud è un posto in più in cui esistono le tue foto. Una cassaforte senza account segue un’altra strada: niente a cui accedere, niente caricato online, tutto sul telefono. Ecco cosa ci guadagni e cosa ti costa.
@@ -110,7 +110,7 @@ Nella pagina dell’app sull’App Store, scorri fino a **Privacy dell’app**. 
 
 ### 3. Usa il Resoconto sulla privacy delle app
 
-iOS può registrare quali domini contatta ogni app. Attivalo in Impostazioni › Privacy e sicurezza › **Resoconto sulla privacy delle app**, usa la cassaforte normalmente per qualche giorno, poi controlla il resoconto. Una cassaforte che si dichiara offline non dovrebbe mostrare un elenco di domini di analisi o pubblicità. I contatti con i servizi di Apple, per esempio per gli acquisti, sono normali.
+iOS può registrare quali domini contatta ogni app. Attivalo in Impostazioni › Privacy e sicurezza › **Resoconto sulla privacy delle app**, usa la cassaforte normalmente per qualche giorno, poi controlla il resoconto. Una cassaforte che si dichiara offline non dovrebbe mostrare un elenco di domini di analisi o pubblicità. I contatti per gli acquisti sono normali, per esempio con i servizi di Apple o con un fornitore per gli acquisti come RevenueCat.
 
 <!-- TODO verify iOS label -->
 
@@ -125,7 +125,7 @@ Nessuno di questi segnali rende un’app cattiva. Significano solo che non è il
 
 ## Dove si inserisce Velcrypt
 
-Velcrypt è pensata come cassaforte sul dispositivo e senza account. Non c’è registrazione, email, server o caricamento online, e nessuna analisi di ciò che conservi ([offline, senza account](id:offline-no-account)). Foto, video e documenti vengono cifrati sull’iPhone con AES-256-GCM usando chiavi derivate dalla sequenza che disegni ([crittografia](id:encryption)).
+Velcrypt è pensata come cassaforte sul dispositivo e senza account. Non c’è registrazione, email, cloud o caricamento online, e nessuna analisi di ciò che conservi ([offline, senza account](id:offline-no-account)). L’unico traffico di rete riguarda gli acquisti in-app facoltativi, tramite l’App Store di Apple e RevenueCat, quindi sono gli unici contatti che dovresti vedere nel Resoconto sulla privacy delle app. Foto, video e documenti vengono cifrati sull’iPhone con AES-256-GCM usando chiavi derivate dalla sequenza che disegni ([crittografia](id:encryption)).
 
 Questo significa che porta con sé anche i compromessi descritti sopra. I contenuti della cassaforte sono esclusi dai backup di iCloud e del computer: se dimentichi la sequenza i contenuti non si possono recuperare, né da te né da noi, e se perdi il telefono li recuperi solo da un backup cifrato creato da te. Spieghiamo cosa fare e cosa non aspettarsi in [hai dimenticato la sequenza della cassaforte?](id:forgot-vault-pattern). Il backup cifrato è gratuito: crei un file protetto da una password che scegli tu e lo salvi dove vuoi.
 

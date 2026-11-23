@@ -14,7 +14,7 @@ keyFacts:
 primaryKeyword: "ausweis sicher speichern iphone"
 keywords: ["reisepass foto auf dem iphone sicher", "medizinische fotos verstecken iphone", "versichertenkarte iphone speichern", "private dokumente iphone", "rezepte fotos datenschutz"]
 datePublished: 2026-10-21
-dateModified: 2026-10-22
+dateModified: 2026-11-23
 summary: "Reisepass, Versichertenkarte und medizinische Fotos verdienen mehr als die Mediathek. Wo sie am iPhone durchsickern und wie sie privat bleiben."
 group: sensitive
 schemaType: Article
@@ -59,7 +59,7 @@ Das Album „Ausgeblendet“ hält Dokumente aus dem Hauptraster heraus, und ab 
 
 Velcrypt ist ein iPhone-Tresor für Fotos, Videos und [private Dokumente](id:private-documents). Du kannst PDFs und andere Dateien aus der Dateien-App sowie Fotos aus deiner Mediathek importieren und dann in Alben ordnen – etwa „Ausweise“, „Versicherung“ und „Gesundheit“.
 
-Jeder Tresor ist mit [AES-256-GCM-Verschlüsselung](id:encryption) geschützt, mit Schlüsseln, die aus einem Muster auf einem 5×5-Raster abgeleitet werden. Nichts wird hochgeladen: kein Konto, kein Server, keine Analyse von Tresorinhalten. Dokumente in einem Tresor erscheinen nicht in der Fotos-Suche, in Rückblicken, Widgets oder der Fotoauswahl anderer Apps.
+Jeder Tresor ist mit [AES-256-GCM-Verschlüsselung](id:encryption) geschützt, mit Schlüsseln, die aus einem Muster auf einem 5×5-Raster abgeleitet werden. Nichts wird hochgeladen: kein Konto, keine Cloud, keine Analyse von Tresorinhalten. Dokumente in einem Tresor erscheinen nicht in der Fotos-Suche, in Rückblicken, Widgets oder der Fotoauswahl anderer Apps.
 
 Musst du ein Dokument verschicken – an eine Arztpraxis oder ein Visumbüro –, kannst du per sicherem Export genau diese eine Datei teilen und die exportierte Kopie danach löschen.
 

@@ -14,7 +14,7 @@ keyFacts:
 primaryKeyword: "criptografia aes-256"
 keywords: ["o que é aes 256", "aes-256-gcm", "pbkdf2 explicado", "aes 256 é seguro contra computação quântica", "aes 256 vs aes 128", "criptografia autenticada"]
 datePublished: 2026-10-21
-dateModified: 2026-10-21
+dateModified: 2026-11-23
 summary: "AES, tamanhos de chave, criptografia autenticada GCM, por que o PBKDF2 importa mais que a cifra e a questão quântica, em linguagem simples."
 category: security
 order: 43
@@ -98,6 +98,6 @@ O design do Velcrypt segue o princípio acima: cifra forte, tratamento cuidadoso
 - **Derivação de chave:** o seu padrão é processado com PBKDF2-HMAC-SHA512 usando pelo menos 600.000 iterações e um salt aleatório por aparelho, guardado no Keychain do iOS.
 - **Hierarquia de chaves:** cada cofre tem a própria chave mestra aleatória de 256 bits, e as chaves por arquivo são derivadas dela com HKDF. Chaves separadas por arquivo também facilitam respeitar a regra do nonce do GCM.
 - **Camada extra:** a Proteção de Dados do iOS (classe de proteção completa) é aplicada aos arquivos por cima da criptografia do próprio Velcrypt.
-- **Só no aparelho:** sem conta e sem servidores, então não existe cópia das suas chaves em nenhum outro lugar.
+- **Só no aparelho:** sem conta e sem nuvem, então não existe cópia das suas chaves em nenhum outro lugar.
 
 A [página do recurso de criptografia](id:encryption) resume isso, e a [visão geral de segurança](id:security) deixa claro contra o que a criptografia não protege, como alguém observando você desenhar o padrão ou um celular entregue com o cofre aberto.

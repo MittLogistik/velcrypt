@@ -14,7 +14,7 @@ keyFacts:
 primaryKeyword: "velcrypt perskit"
 keywords: ["velcrypt logo", "velcrypt mediakit", "velcrypt factsheet", "velcrypt merkkleuren"]
 datePublished: 2026-10-21
-dateModified: 2026-10-22
+dateModified: 2026-11-23
 schemaType: WebPage
 order: 8
 related: [about, security, features, pricing]
@@ -37,7 +37,7 @@ Velcrypt is een iPhone-app voor privéfoto’s, video’s en documenten. Bestand
 
 ### 100 woorden
 
-Velcrypt is een native iPhone-app die privéfoto’s, video’s en documenten in versleutelde kluizen op het apparaat bewaart. In plaats van Face ID of een pincode open je een kluis door een patroon te tekenen op een raster van 5×5 stippen — een geheim dat alleen in je geheugen bestaat. Elk patroon is een eigen kluis, en een patroon dat de app nog nooit heeft gezien opent een lege, dus niets verraadt hoeveel kluizen er zijn. Bestanden worden versleuteld met AES-256-GCM via Apple CryptoKit. Er is geen account, geen server en geen tracking van kluisinhoud. Velcrypt heeft een gratis versie, een gratis versleutelde back-up en een optionele Premium-upgrade.
+Velcrypt is een native iPhone-app die privéfoto’s, video’s en documenten in versleutelde kluizen op het apparaat bewaart. In plaats van Face ID of een pincode open je een kluis door een patroon te tekenen op een raster van 5×5 stippen — een geheim dat alleen in je geheugen bestaat. Elk patroon is een eigen kluis, en een patroon dat de app nog nooit heeft gezien opent een lege, dus niets verraadt hoeveel kluizen er zijn. Bestanden worden versleuteld met AES-256-GCM via Apple CryptoKit. Er is geen account, geen cloud en geen tracking van kluisinhoud. Velcrypt heeft een gratis versie, een gratis versleutelde back-up en een optionele Premium-upgrade.
 
 ## Factsheet
 
@@ -51,7 +51,7 @@ Velcrypt is een native iPhone-app die privéfoto’s, video’s en documenten in
 | Ontgrendelen | Patroon op een raster van 5×5 stippen; bewust geen Face ID of Touch ID |
 | Kluizen | Elk patroon is een eigen kluis; geen kluizenlijst |
 | Versleuteling | AES-256-GCM (Apple CryptoKit); sleutelafleiding met PBKDF2-HMAC-SHA512 |
-| Gegevens | 100% op het apparaat; geen account, geen cloudsynchronisatie, geen advertenties |
+| Gegevens | Kluisinhoud 100% op het apparaat; geen account, geen cloudsynchronisatie, geen advertenties; netwerk alleen voor in-app-aankopen (App Store, RevenueCat) |
 | Back-up | Gratis versleuteld back-upbestand (.velcrypt) dat de gebruiker zelf bewaart |
 | Dwangpatroon | Ja (Premium): opent een lokkluis en verwijdert de andere kluizen definitief |
 | Uitgever | Swedish Treats AB, Zweden |
@@ -85,7 +85,7 @@ Een paar punten helpen om de berichtgeving correct te houden:
 
 - Velcrypt is **niet** onafhankelijk geaudit. Beschrijf de app dus niet als geaudit.
 - Versleutelde back-up is beschikbaar en gratis. Het dwangpatroon is beschikbaar met Premium; beschrijf het als een functie voor persoonlijke veiligheid, niet als manier om politie- of grenscontroles te omzeilen.
-- Velcrypt kan vergeten patronen niet herstellen; dat is een bewust gevolg van het ontbreken van een account of server.
+- Velcrypt kan vergeten patronen niet herstellen; dat is een bewust gevolg van het ontbreken van een account of cloudkopie.
 - Er is nog geen persaandacht om naar te verwijzen, en we publiceren geen gebruikersaantallen of beoordelingen.
 
 Lees [over Velcrypt](id:about) voor de principes achter de app, en [prijzen](id:pricing) voor wat er in Premium zit.

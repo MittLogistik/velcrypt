@@ -14,14 +14,14 @@ keyFacts:
 primaryKeyword: "fotokluis wachtwoord vergeten"
 keywords: ["kluispatroon vergeten", "fotokluis herstellen", "fotokluis app pincode vergeten", "kluispatroon resetten", "buitengesloten van fotokluis"]
 datePublished: 2026-10-21
-dateModified: 2026-10-22
+dateModified: 2026-11-23
 summary: "Wat je eerst probeert, waarom Velcrypt een vergeten patroon niet kan resetten, hoe andere apps herstel regelen en gewoontes die buitensluiten voorkomen."
 category: security
 order: 44
 related: [pattern-lock, pattern-strength-checker, pattern-lock-vs-pin-vs-face-id, photo-vault-without-account, offline-no-account, support]
 faq:
   - q: "Kan de support van Velcrypt mijn patroon resetten?"
-    a: "Nee. Velcrypt heeft geen account en geen server, en je sleutels worden op je iPhone van het patroon afgeleid. Er is niets wat het team kan resetten of opzoeken, en daarom kan ook niemand anders erin."
+    a: "Nee. Velcrypt heeft geen account en geen cloud, en je sleutels worden op je iPhone van het patroon afgeleid. Er is niets wat het team kan resetten of opzoeken, en daarom kan ook niemand anders erin."
   - q: "Mijn kluis ziet er ineens leeg uit. Zijn mijn gegevens weg?"
     a: "Waarschijnlijk niet. In Velcrypt opent een patroon dat de app niet kent een nieuwe, lege kluis, dus een lege kluis betekent meestal dat je een net iets ander patroon hebt getekend. Sluit de app, probeer het zorgvuldig opnieuw en voeg niets toe aan de lege kluis."
   - q: "Kan ik Velcrypt opnieuw installeren om opnieuw te beginnen en mijn foto's te houden?"
@@ -54,7 +54,7 @@ Werkt niets daarvan, dan is dit het eerlijke antwoord: de inhoud kan niet worden
 
 Dat is geen beleidskeuze die kan worden teruggedraaid. Zo werkt de versleuteling:
 
-- Velcrypt heeft geen account, geen e-mail en geen server. Zie [offline, zonder account](id:offline-no-account).
+- Velcrypt heeft geen account, geen e-mail en geen cloud. Zie [offline, zonder account](id:offline-no-account).
 - Je kluissleutels worden ontgrendeld met een sleutel die op het apparaat van je patroon wordt afgeleid, met PBKDF2 en een salt die in de iOS-sleutelhanger staat. Zonder het patroon kan die sleutel niet worden gemaakt.
 - De gegevens in de kluis zijn versleuteld met AES-256-GCM, dat niet te kraken is door alles uit te proberen. De [uitleg over AES-256](id:aes-256-encryption-explained) legt uit waarom.
 - Kluisgegevens vallen buiten iCloud- en Finder/iTunes-back-ups, dus de enige oudere kopie is een versleuteld back-upbestand dat je zelf hebt gemaakt.
@@ -114,4 +114,4 @@ De [gids over fotokluizen zonder account](id:photo-vault-without-account) legt d
 
 ## Waar Velcrypt past
 
-Velcrypt is bewust een kluis die alleen op het apparaat werkt: geen account, geen server, geen herstelzin, nergens een kopie van je sleutels. Wel kun je gratis een versleuteld back-upbestand maken, dat je zelf bewaart en dat beveiligd is met een back-upwachtwoord dat je zelf kiest. Twijfel je, dan kan [support](id:support) uitleggen hoe de app zich gedraagt, maar niemand daar kan een kluis voor je openen.
+Velcrypt is bewust een kluis die alleen op het apparaat werkt: geen account, geen cloud, geen herstelzin, nergens een kopie van je sleutels. Wel kun je gratis een versleuteld back-upbestand maken, dat je zelf bewaart en dat beveiligd is met een back-upwachtwoord dat je zelf kiest. Twijfel je, dan kan [support](id:support) uitleggen hoe de app zich gedraagt, maar niemand daar kan een kluis voor je openen.

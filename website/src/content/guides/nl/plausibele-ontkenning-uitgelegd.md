@@ -14,7 +14,7 @@ keyFacts:
 primaryKeyword: "plausibele ontkenning versleuteling"
 keywords: ["wat is plausibele ontkenning", "ontkenbare versleuteling", "verborgen volume uitgelegd", "plausibele ontkenning fotokluis", "ontkenbare kluis iphone"]
 datePublished: 2026-10-21
-dateModified: 2026-10-22
+dateModified: 2026-11-23
 summary: "Het concept achter verborgen volumes en lokkluizen, hoe Velcrypts ontwerp met onbekende patronen het gebruikt en wat het eerlijk gezegd niet kan."
 category: security
 order: 42
@@ -110,4 +110,4 @@ Technologie levert de mogelijkheid; jouw gedrag levert de geloofwaardigheid.
 
 ## Waar Velcrypt past
 
-Velcrypt combineert een ontkenbare structuur met sterke versleuteling: AES-256-GCM via Apple CryptoKit, sleutels die met PBKDF2-HMAC-SHA512 (minstens 600.000 iteraties) van je patroon worden afgeleid, en sleutels per bestand die met HKDF worden afgeleid. Alles blijft op het apparaat, zonder account en zonder server die zou kunnen verraden hoeveel kluizen je hebt. De [pagina over versleuteling](id:encryption) geeft de details, en het [beveiligingsoverzicht](id:security) noemt de dreigingen die het niet is ontworpen tegen te houden.
+Velcrypt combineert een ontkenbare structuur met sterke versleuteling: AES-256-GCM via Apple CryptoKit, sleutels die met PBKDF2-HMAC-SHA512 (minstens 600.000 iteraties) van je patroon worden afgeleid, en sleutels per bestand die met HKDF worden afgeleid. Alles blijft op het apparaat, zonder account en zonder cloudkopie die zou kunnen verraden hoeveel kluizen je hebt. De [pagina over versleuteling](id:encryption) geeft de details, en het [beveiligingsoverzicht](id:security) noemt de dreigingen die het niet is ontworpen tegen te houden.

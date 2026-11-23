@@ -10,18 +10,18 @@ keyFacts:
   - "Chaque coffre a sa propre clé maîtresse aléatoire de 256 bits ; les clés par fichier sont dérivées avec HKDF."
   - "Les fichiers sont chiffrés en AES-256-GCM via Apple CryptoKit, avec en plus la protection des données iOS (classe de protection complète)."
   - "Un motif inconnu ouvre un coffre vide — aucune liste de coffres, aucun message « motif incorrect »."
-  - "Ni réseau, ni compte, ni analyse du contenu des coffres ; données exclues des sauvegardes iCloud et ordinateur, sauvegarde chiffrée manuelle possible."
+  - "Le contenu des coffres ne quitte jamais l’iPhone ; ni compte, ni analyse du contenu des coffres ; données exclues des sauvegardes iCloud et ordinateur, sauvegarde chiffrée manuelle possible."
   - "Velcrypt n’a pas encore fait l’objet d’un audit de sécurité indépendant."
 primaryKeyword: "sécurité velcrypt"
 keywords: ["chiffrement coffre-fort photo iphone", "comment fonctionne le chiffrement velcrypt", "coffre-fort photo aes-256-gcm", "verrouillage par motif pbkdf2", "modèle de menace coffre-fort photo", "app coffre-fort déni plausible"]
 datePublished: 2026-10-21
-dateModified: 2026-10-22
+dateModified: 2026-11-23
 schemaType: WebPage
 order: 1
 related: [encryption, pattern-lock, hidden-vaults, aes-256-encryption-explained, plausible-deniability-explained, forgot-vault-pattern]
 faq:
   - q: "Velcrypt peut-il voir ou récupérer mes photos ?"
-    a: "Non. Velcrypt n’a ni serveur, ni système de comptes, ni copie de vos clés. Votre motif n’est jamais enregistré : personne chez Velcrypt ne peut ouvrir, réinitialiser ou récupérer un coffre."
+    a: "Non. Le contenu des coffres n’est jamais envoyé, il n’y a aucun système de comptes, et aucune copie de vos clés n’existe en dehors de votre iPhone. Votre motif n’est jamais enregistré : personne chez Velcrypt ne peut ouvrir, réinitialiser ou récupérer un coffre."
   - q: "Que se passe-t-il si quelqu’un trace un mauvais motif dans Velcrypt ?"
     a: "Un motif que Velcrypt n’a jamais vu ouvre simplement un nouveau coffre vide. Aucun message d’erreur, et rien n’indique à la personne si d’autres coffres existent."
   - q: "Le chiffrement de Velcrypt est-il le même que celui intégré à l’iPhone ?"
@@ -38,7 +38,7 @@ Cette page explique simplement ce qui arrive à vos photos, vidéos et documents
 
 Velcrypt est une app iPhone qui conserve vos fichiers privés dans des coffres chiffrés sur votre appareil. Vous ouvrez un coffre en traçant un motif sur une grille de 5×5 points. Ce motif n’est enregistré nulle part. Il passe par une fonction de dérivation de clé volontairement lente qui produit une clé, et c’est cette clé qui protège le contenu du coffre.
 
-Tout se passe sur l’iPhone lui-même. Velcrypt n’a ni compte, ni serveur, ni étape d’envoi : il n’existe aucune copie de votre coffre, ni de vos clés, ailleurs, sauf une sauvegarde chiffrée que vous créez vous-même. C’est sa force, et aussi sa principale limite : si le motif est oublié, le coffre ne peut pas être récupéré, et si le téléphone est perdu sans sauvegarde, le coffre est perdu.
+Tout se passe sur l’iPhone lui-même. Velcrypt n’a ni compte, ni stockage cloud, ni étape d’envoi : il n’existe aucune copie de votre coffre, ni de vos clés, ailleurs, sauf une sauvegarde chiffrée que vous créez vous-même. C’est sa force, et aussi sa principale limite : si le motif est oublié, le coffre ne peut pas être récupéré, et si le téléphone est perdu sans sauvegarde, le coffre est perdu.
 
 ## Du motif à la clé
 
@@ -88,9 +88,9 @@ Velcrypt se verrouille automatiquement lorsqu’il passe en arrière-plan, aprè
 
 Il n’y a pas de déverrouillage par Face ID ou Touch ID, par choix. Un visage ou un doigt peut être utilisé sans votre consentement — pendant votre sommeil, ou sous la pression. Un motif n’existe que dans votre mémoire.
 
-## Ni réseau, ni compte, ni sauvegarde automatique
+## Coffre hors ligne, sans compte, sans sauvegarde automatique
 
-Velcrypt fonctionne entièrement hors ligne. Pas d’inscription, pas d’adresse e-mail, pas de serveur, aucun envoi du contenu des coffres, et aucune donnée d’analyse n’est collectée sur ce que vous stockez. La page [hors ligne, sans compte](id:offline-no-account) détaille ce que cela implique concrètement.
+Le coffre fonctionne entièrement hors ligne. Pas d’inscription, pas d’adresse e-mail, pas de stockage cloud, aucun envoi du contenu des coffres, et aucune donnée d’analyse n’est collectée sur ce que vous stockez. L’app ne se connecte que pour les achats intégrés facultatifs, gérés via l’App Store d’Apple et RevenueCat ; ce trafic ne contient jamais le contenu des coffres, ni vos motifs, ni vos clés. La page [hors ligne, sans compte](id:offline-no-account) détaille ce que cela implique concrètement, et la [politique de confidentialité](id:privacy) précise quelles données d’achat sont traitées.
 
 Les données des coffres sont aussi **exclues des sauvegardes iCloud et ordinateur (Finder)**. Vos fichiers chiffrés restent ainsi en dehors des serveurs d’Apple et de tout ordinateur synchronisé, mais avec une conséquence bien réelle : si votre iPhone est perdu, cassé ou réinitialisé, les coffres disparaissent avec lui.
 

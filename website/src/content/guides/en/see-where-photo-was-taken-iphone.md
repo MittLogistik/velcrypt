@@ -14,7 +14,7 @@ keyFacts:
 primaryKeyword: "how to see where a photo was taken iphone"
 keywords: ["iphone photo location", "find location of photo iphone", "photo metadata iphone", "show map photos iphone", "how to remove data from photos iphone", "turn off photo location iphone"]
 datePublished: 2026-10-31
-dateModified: 2026-10-31
+dateModified: 2026-11-23
 summary: "Find a photo’s location and other metadata in the Photos app, see your library on a map, and control what location you share."
 category: practical
 order: 61
@@ -139,4 +139,4 @@ Any app you give full access to your photos can read the metadata of every photo
 
 ## Where Velcrypt fits
 
-Velcrypt doesn’t edit or strip metadata. It protects photos instead. Photos you import into a vault are encrypted on your iPhone with AES-256-GCM, so neither their contents nor their embedded locations can be read by other apps or by someone browsing your library. Once you [delete the originals from Photos](id:delete-original-photos-after-import), those pictures also disappear from the Photos map. Each 5×5 pattern opens its own vault, with no account, and everything stays offline on your iPhone. See [hiding photos on iPhone](id:hide-photos-iphone) for how it works.
+Velcrypt doesn’t edit or strip metadata. It protects photos instead. Photos you import into a vault are encrypted on your iPhone with AES-256-GCM, so neither their contents nor their embedded locations can be read by other apps or by someone browsing your library. Once you [delete the originals from Photos](id:delete-original-photos-after-import), those pictures also disappear from the Photos map. Each 5×5 pattern opens its own vault, with no account, and everything in it stays on your iPhone. See [hiding photos on iPhone](id:hide-photos-iphone) for how it works.

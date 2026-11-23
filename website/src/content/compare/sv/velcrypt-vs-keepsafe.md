@@ -14,7 +14,7 @@ keyFacts:
 primaryKeyword: "velcrypt vs keepsafe"
 keywords: ["keepsafe vs velcrypt", "keepsafe jämförelse", "alternativ till keepsafe fotovalv", "fotovalv utan konto", "keepsafe molnbackup"]
 datePublished: 2026-10-21
-dateModified: 2026-10-22
+dateModified: 2026-11-23
 summary: "Lokalt valv utan konto mot ett kontobaserat valv med molnbackup. Var vart och ett passar, sida vid sida."
 competitor: "Keepsafe"
 lastChecked: "oktober 2026"
@@ -65,7 +65,7 @@ Inget av upplägget är bäst för alla. Det ena byter bekvämlighet mot minimal
 
 Ett konto är en bekvämlighetsfunktion. Det låter en app återställa ditt valv på en ny telefon och synka det mellan enheter. Det betyder också att ett företag har en identifierare för dig och – om du använder molnbackup – att en kopia av dina filer ligger på servrar du inte kontrollerar, skyddad av den kryptering och de åtkomstregler som tjänsten använder.
 
-Velcrypt intar motsatt hållning. Det finns ingen registrering, ingen e-post och ingen server, vilket förklaras på sidan [offline utan konto](id:offline-no-account). Valvdata undantas från iCloud- och Finder-säkerhetskopior. Den ärliga följden är att ingen kan återställa dem åt dig: varken Apple eller Velcrypt. Det enda skyddsnätet är en krypterad säkerhetskopia som du själv skapar. Om det oroar dig, läs [glömt valvmönstret](id:forgot-vault-pattern) innan du bestämmer dig.
+Velcrypt intar motsatt hållning. Det finns ingen registrering, ingen e-post och inget moln, vilket förklaras på sidan [offline utan konto](id:offline-no-account). Valvdata undantas från iCloud- och Finder-säkerhetskopior. Den ärliga följden är att ingen kan återställa dem åt dig: varken Apple eller Velcrypt. Det enda skyddsnätet är en krypterad säkerhetskopia som du själv skapar. Om det oroar dig, läs [glömt valvmönstret](id:forgot-vault-pattern) innan du bestämmer dig.
 
 ## Upplåsning: mönster mot PIN-kod och biometri
 
@@ -95,7 +95,7 @@ Velcrypts modell är inbyggd i strukturen snarare än ett tillägg. Varje mönst
 ## När Velcrypt kan passa dig bättre
 
 - **Du vill inte ha något konto.** Ingenting knyter ditt valv till en e-postadress eller identitet.
-- **Du vill att ingenting lämnar telefonen.** Inga uppladdningar, inga servrar, ingen analys av valvinnehållet.
+- **Du vill att valvet stannar i telefonen.** Inga uppladdningar, inget moln, ingen analys av valvinnehållet.
 - **Du vill kunna förneka.** Separata valv utan lista, där ett okänt mönster inte avslöjar något.
 - **Du vill ha publicerade kryptodetaljer.** Velcrypt dokumenterar sina algoritmer på [säkerhetssidan](id:security).
 

@@ -15,14 +15,14 @@ keyFacts:
 primaryKeyword: "foto tresor passwort vergessen"
 keywords: ["tresor muster vergessen", "foto tresor wiederherstellen", "foto tresor app pin vergessen", "tresor muster zurücksetzen", "aus foto tresor ausgesperrt"]
 datePublished: 2026-10-21
-dateModified: 2026-10-22
+dateModified: 2026-11-23
 summary: "Was du zuerst probierst, warum Velcrypt ein vergessenes Muster nicht zurücksetzen kann, wie andere Apps das lösen und wie du dich nicht aussperrst."
 category: security
 order: 44
 related: [pattern-lock, pattern-strength-checker, pattern-lock-vs-pin-vs-face-id, photo-vault-without-account, offline-no-account, support]
 faq:
   - q: "Kann der Velcrypt-Support mein Muster zurücksetzen?"
-    a: "Nein. Velcrypt hat kein Konto und keinen Server, und deine Schlüssel werden auf deinem iPhone aus dem Muster abgeleitet. Das Team hat nichts, was es zurücksetzen oder nachschlagen könnte – genau deshalb kommt auch sonst niemand hinein."
+    a: "Nein. Velcrypt hat kein Konto und keine Cloud, und deine Schlüssel werden auf deinem iPhone aus dem Muster abgeleitet. Das Team hat nichts, was es zurücksetzen oder nachschlagen könnte – genau deshalb kommt auch sonst niemand hinein."
   - q: "Mein Tresor sieht plötzlich leer aus. Sind meine Daten weg?"
     a: "Wahrscheinlich nicht. In Velcrypt öffnet ein Muster, das die App nicht kennt, einen neuen, leeren Tresor – ein leerer Tresor bedeutet also meist, dass du ein leicht anderes Muster gezeichnet hast. Schließe die App, versuche es sorgfältig noch einmal und füge dem leeren Tresor nichts hinzu."
   - q: "Kann ich Velcrypt neu installieren, neu anfangen und meine Fotos behalten?"
@@ -55,7 +55,7 @@ Funktioniert nichts davon, lautet die ehrliche Antwort: Die Inhalte lassen sich 
 
 Das ist keine Richtlinie, die sich aushebeln ließe. So funktioniert die Verschlüsselung:
 
-- Velcrypt hat kein Konto, keine E-Mail und keinen Server. Siehe [offline, ohne Konto](id:offline-no-account).
+- Velcrypt hat kein Konto, keine E-Mail und keine Cloud. Siehe [offline, ohne Konto](id:offline-no-account).
 - Deine Tresorschlüssel werden mit einem Schlüssel entsperrt, der auf dem Gerät aus deinem Muster abgeleitet wird – per PBKDF2 und einem Salt, das im iOS-Schlüsselbund liegt. Ohne das Muster lässt sich dieser Schlüssel nicht erzeugen.
 - Die Tresordaten sind mit AES-256-GCM verschlüsselt, das sich nicht per Brute Force knacken lässt. Warum, erklärt [AES-256-Verschlüsselung erklärt](id:aes-256-encryption-explained).
 - Tresordaten sind von iCloud- und Finder-/iTunes-Backups ausgeschlossen. Eine ältere Kopie gibt es nur, wenn du selbst ein verschlüsseltes Backup erstellt hast (siehe unten).
@@ -125,4 +125,4 @@ Der [Ratgeber zu Foto-Tresoren ohne Konto](id:photo-vault-without-account) erkl�
 
 ## Wo Velcrypt ins Spiel kommt
 
-Velcrypt ist bewusst ein Tresor nur auf dem Gerät: kein Konto, kein Server, keine Wiederherstellungsphrase, nirgendwo sonst eine Kopie deiner Schlüssel. Als Absicherung gibt es das kostenlose verschlüsselte Backup: eine Datei, die du selbst aufbewahrst und die Velcrypt nie erhält. Bist du unsicher, kann dir der [Support](id:support) erklären, wie sich die App verhält – aber niemand dort kann einen Tresor für dich öffnen.
+Velcrypt ist bewusst ein Tresor nur auf dem Gerät: kein Konto, keine Cloud, keine Wiederherstellungsphrase, nirgendwo sonst eine Kopie deiner Schlüssel. Als Absicherung gibt es das kostenlose verschlüsselte Backup: eine Datei, die du selbst aufbewahrst und die Velcrypt nie erhält. Bist du unsicher, kann dir der [Support](id:support) erklären, wie sich die App verhält – aber niemand dort kann einen Tresor für dich öffnen.

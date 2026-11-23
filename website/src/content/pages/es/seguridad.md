@@ -10,19 +10,19 @@ keyFacts:
   - "Cada bóveda tiene su propia clave maestra aleatoria de 256 bits; las claves por archivo se derivan con HKDF."
   - "Los archivos se cifran con AES-256-GCM mediante Apple CryptoKit, más la Protección de datos de iOS (clase de protección completa)."
   - "Un patrón desconocido abre una bóveda vacía: no hay lista de bóvedas ni mensaje de «patrón incorrecto»."
-  - "Sin red, sin cuenta y sin analítica sobre el contenido; las bóvedas se excluyen de las copias de iCloud y del ordenador."
+  - "El contenido de las bóvedas nunca sale del iPhone; sin cuenta y sin analítica sobre el contenido; las bóvedas se excluyen de las copias de iCloud y del ordenador."
   - "La copia de seguridad opcional es un archivo cifrado por bóveda, protegido con una contraseña que tú eliges."
   - "Velcrypt aún no ha pasado una auditoría de seguridad independiente."
 primaryKeyword: "seguridad velcrypt"
 keywords: ["cifrado bóveda de fotos iphone", "cómo funciona el cifrado de velcrypt", "bóveda de fotos aes-256-gcm", "bloqueo con patrón pbkdf2", "modelo de amenazas bóveda de fotos", "app bóveda negación plausible"]
 datePublished: 2026-10-21
-dateModified: 2026-10-22
+dateModified: 2026-11-23
 schemaType: WebPage
 order: 1
 related: [encryption, pattern-lock, hidden-vaults, aes-256-encryption-explained, plausible-deniability-explained, forgot-vault-pattern]
 faq:
   - q: "¿Puede Velcrypt ver o recuperar mis fotos?"
-    a: "No. Velcrypt no tiene servidores, ni sistema de cuentas, ni copia de tus claves. Tu patrón nunca se guarda, así que nadie en Velcrypt puede abrir, restablecer ni recuperar una bóveda."
+    a: "No. El contenido de las bóvedas nunca se sube, no hay sistema de cuentas y no existe ninguna copia de tus claves fuera de tu iPhone. Tu patrón nunca se guarda, así que nadie en Velcrypt puede abrir, restablecer ni recuperar una bóveda."
   - q: "¿Qué pasa si alguien dibuja un patrón incorrecto en Velcrypt?"
     a: "Un patrón que Velcrypt nunca ha visto simplemente abre una bóveda nueva y vacía. No aparece ningún mensaje de error ni nada que indique si existen otras bóvedas."
   - q: "¿El cifrado de Velcrypt es el mismo que el cifrado integrado del iPhone?"
@@ -39,7 +39,7 @@ Esta página explica, en lenguaje claro, qué les ocurre a tus fotos, vídeos y 
 
 Velcrypt es una app para iPhone que guarda archivos privados en bóvedas cifradas en tu dispositivo. Abres una bóveda dibujando un patrón en una cuadrícula de 5×5 puntos. Ese patrón no se guarda en ningún sitio: pasa por una función de derivación de claves lenta que produce una clave, y esa clave es la que protege el contenido de la bóveda.
 
-Todo ocurre en el propio iPhone. Velcrypt no tiene cuenta, ni servidores, ni paso de subida, así que no existe ninguna copia de tu bóveda, ni de tus claves, en ningún otro lugar, salvo una copia de seguridad cifrada que tú decidas crear. Esa es su fortaleza y también su principal limitación: si olvidas el patrón, la bóveda no se puede abrir, y si pierdes el teléfono sin tener una copia de seguridad, la bóveda no se puede recuperar.
+Todo ocurre en el propio iPhone. Velcrypt no tiene cuenta, ni almacenamiento en la nube, ni paso de subida, así que no existe ninguna copia de tu bóveda, ni de tus claves, en ningún otro lugar, salvo una copia de seguridad cifrada que tú decidas crear. Esa es su fortaleza y también su principal limitación: si olvidas el patrón, la bóveda no se puede abrir, y si pierdes el teléfono sin tener una copia de seguridad, la bóveda no se puede recuperar.
 
 ## Del patrón a la clave
 
@@ -89,9 +89,9 @@ Velcrypt se bloquea automáticamente cuando pasa a segundo plano, tras un retard
 
 No hay desbloqueo con Face ID ni Touch ID, por diseño. Una cara o un dedo pueden usarse sin tu consentimiento: mientras duermes o bajo presión. Un patrón solo existe en tu memoria.
 
-## Sin red, sin cuenta, copias de seguridad solo si tú las creas
+## Bóveda sin conexión, sin cuenta, copias de seguridad solo si tú las creas
 
-Velcrypt funciona totalmente sin conexión. No hay registro, ni dirección de email, ni servidor, ni subida del contenido de las bóvedas, y no se recoge analítica sobre lo que guardas. La página [sin conexión y sin cuenta](id:offline-no-account) detalla lo que eso significa en la práctica.
+La bóveda funciona totalmente sin conexión. No hay registro, ni dirección de email, ni almacenamiento en la nube, ni subida del contenido de las bóvedas, y no se recoge analítica sobre lo que guardas. La app solo se conecta a internet para las compras opcionales dentro de la app, que gestiona a través del App Store de Apple y de RevenueCat; ese tráfico nunca contiene contenido de las bóvedas, patrones ni claves. La página [sin conexión y sin cuenta](id:offline-no-account) detalla lo que eso significa en la práctica, y la [política de privacidad](id:privacy) indica exactamente qué datos de compra se tratan.
 
 Los datos de las bóvedas también se **excluyen de las copias de seguridad de iCloud y del ordenador (Finder)**. Así tus archivos cifrados no acaban en los servidores de Apple ni en ningún ordenador con el que sincronices sin que tú lo decidas, pero tiene una consecuencia real: si tu iPhone se pierde, se rompe o se restablece, las bóvedas desaparecen con él, salvo que tengas una copia de seguridad.
 

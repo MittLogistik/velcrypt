@@ -14,7 +14,7 @@ keyFacts:
 primaryKeyword: "iphone 查看照片拍摄地点"
 keywords: ["iphone 照片 位置 查看", "照片在哪里拍的 iphone", "iphone 查看照片元数据", "iphone 照片 地图", "iphone 照片 删除位置信息", "iphone 相机 关闭定位"]
 datePublished: 2026-10-31
-dateModified: 2026-10-31
+dateModified: 2026-11-23
 summary: "在“照片”App 中查看照片的位置和其他元数据，在地图上浏览图库，并控制分享时带出的位置信息。"
 category: practical
 order: 61
@@ -145,4 +145,4 @@ iPhone 会悄悄记录几乎每张照片的拍摄地点。按地点找旅行照�
 
 ## Velcrypt 的定位
 
-Velcrypt 不编辑也不移除元数据，它保护照片。你导入保险箱的照片会在 iPhone 上用 AES-256-GCM 加密，因此其他 App 或翻看你图库的人既读不到照片内容，也读不到其中嵌入的位置。[从“照片”中删除原图](id:delete-original-photos-after-import)之后，这些照片也会从“照片”的地图上消失。每个 5×5 图案打开各自独立的保险箱，无需账户，一切都离线保存在你的 iPhone 上。工作原理请看 [iPhone 怎么隐藏照片](id:hide-photos-iphone)。
+Velcrypt 不编辑也不移除元数据，它保护照片。你导入保险箱的照片会在 iPhone 上用 AES-256-GCM 加密，因此其他 App 或翻看你图库的人既读不到照片内容，也读不到其中嵌入的位置。[从“照片”中删除原图](id:delete-original-photos-after-import)之后，这些照片也会从“照片”的地图上消失。每个 5×5 图案打开各自独立的保险箱，无需账户，保险箱里的一切都保存在你的 iPhone 上。工作原理请看 [iPhone 怎么隐藏照片](id:hide-photos-iphone)。

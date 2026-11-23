@@ -14,7 +14,7 @@ keyFacts:
 primaryKeyword: "store id documents securely iphone"
 keywords: ["passport photo on iphone safe", "hide medical photos iphone", "store insurance card iphone", "private documents iphone", "prescription photos privacy"]
 datePublished: 2026-10-21
-dateModified: 2026-10-22
+dateModified: 2026-11-23
 summary: "Passports, insurance cards and medical photos deserve better than the camera roll. Where they leak on iPhone and how to keep them private."
 group: sensitive
 schemaType: Article
@@ -59,7 +59,7 @@ The Hidden album helps keep documents out of the main grid, and on iOS 16 and la
 
 Velcrypt is an iPhone vault for photos, videos and [private documents](id:private-documents). You can import PDFs and other files from the Files app and photos from your library, then organise them in albums — for example “ID”, “Insurance” and “Health”.
 
-Each vault is protected with [AES-256-GCM encryption](id:encryption), with keys derived from a pattern you draw on a 5×5 grid. Nothing is uploaded: no account, no server, no analytics on vault content. Documents in a vault don’t appear in Photos search, Memories, widgets or other apps’ photo pickers.
+Each vault is protected with [AES-256-GCM encryption](id:encryption), with keys derived from a pattern you draw on a 5×5 grid. Nothing is uploaded: no account, no cloud, no analytics on vault content. Documents in a vault don’t appear in Photos search, Memories, widgets or other apps’ photo pickers.
 
 When you need to send a document — to a doctor or a visa office — you can use secure export to share just that file, then delete the exported copy afterwards.
 

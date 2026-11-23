@@ -14,7 +14,7 @@ keyFacts:
 primaryKeyword: "Keepsafe 替代"
 keywords: ["Keepsafe 替代 iPhone", "类似 Keepsafe 的 App", "从 Keepsafe 迁移", "Keepsafe 换什么", "不用注册的私密相册"]
 datePublished: 2026-10-21
-dateModified: 2026-10-22
+dateModified: 2026-11-23
 summary: "为什么有人寻找 Keepsafe 替代方案，任何照片保险箱该检查什么，以及如何迁移照片而不留下副本。"
 competitor: "Keepsafe"
 lastChecked: "2026 年 10 月"
@@ -68,7 +68,7 @@ Keepsafe 是最知名的照片保险箱 App 之一，很多人用得很满意。
 
 <!-- TODO verify -->
 
-**Velcrypt** 把一切都保存在 iPhone 上，没有账户，没有服务器。你通过在 5×5 点阵上画图案解锁，每个图案打开各自的保险箱；未知图案会打开一个空保险箱，这为你提供了[合理推诿](id:plausible-deniability-explained)。文件以 AES-256-GCM 加密。坦白说其中的取舍是：保险箱数据不包含在 iCloud 和电脑备份里，所以除非你事先创建了加密备份文件，手机丢失就无法挽回；忘记图案也无法找回。[与 Keepsafe 的直接对比](id:velcrypt-vs-keepsafe)把两者放在一起逐项比较。
+**Velcrypt** 把一切都保存在 iPhone 上，没有账户，不上云。你通过在 5×5 点阵上画图案解锁，每个图案打开各自的保险箱；未知图案会打开一个空保险箱，这为你提供了[合理推诿](id:plausible-deniability-explained)。文件以 AES-256-GCM 加密。坦白说其中的取舍是：保险箱数据不包含在 iCloud 和电脑备份里，所以除非你事先创建了加密备份文件，手机丢失就无法挽回；忘记图案也无法找回。[与 Keepsafe 的直接对比](id:velcrypt-vs-keepsafe)把两者放在一起逐项比较。
 
 **Apple 的自带功能**不花一分钱。[“已隐藏”相簿](id:velcrypt-vs-iphone-hidden-album)简单易用且能同步，但用你的设备密码就能打开。[锁定备忘录](id:velcrypt-vs-apple-notes-locked-notes)适合少量敏感图片或扫描件。
 

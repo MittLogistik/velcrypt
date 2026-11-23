@@ -13,7 +13,7 @@ keyFacts:
 primaryKeyword: "iphone foto's verschijnen op ipad"
 keywords: ["foto's niet meer synchroniseren met ipad gezin", "gedeelde apple id foto's", "gedeelde icloud-fotobibliotheek privacy", "icloud-foto's scheiden gezin", "foto's op ander apparaat zichtbaar"]
 datePublished: 2026-10-21
-dateModified: 2026-10-22
+dateModified: 2026-11-23
 summary: "Waarom je iPhone-foto's op een gezins-iPad of Mac verschijnen, hoe je gedeelde accounts en bibliotheken ontwart en waar privéfoto's horen."
 group: everyday
 schemaType: Article
@@ -62,7 +62,7 @@ iCloud-foto's zijn versleuteld, maar standaard heeft Apple de sleutels. Zet je [
 
 ## Hoe Velcrypt helpt
 
-Velcrypt kiest een andere route: het bewaart privéfoto's, video's en documenten in een versleutelde kluis die alleen op je iPhone staat. Er is [geen account, geen server en geen synchronisatie](id:offline-no-account), dus niets wat je in een kluis zet, kan op de gezins-iPad, de Mac of in een gedeelde bibliotheek verschijnen.
+Velcrypt kiest een andere route: het bewaart privéfoto's, video's en documenten in een versleutelde kluis die alleen op je iPhone staat. Er is [geen account, geen cloud en geen synchronisatie](id:offline-no-account), dus niets wat je in een kluis zet, kan op de gezins-iPad, de Mac of in een gedeelde bibliotheek verschijnen.
 
 Importeren kopieert een foto naar de kluis. Om hem van elk gesynchroniseerd apparaat te halen, [verwijder je het origineel](id:delete-original-photos-after-import) uit Foto's en leeg je Recent verwijderd; met iCloud-foto's aan synchroniseert die verwijdering ook naar je andere apparaten. De kluis opent met een patroon op een 5×5-raster, niet met de toegangscode van het toestel of Face ID.
 

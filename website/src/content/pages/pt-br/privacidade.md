@@ -1,28 +1,32 @@
 ---
 pageId: privacy
 title: "Política de Privacidade do Velcrypt"
-description: "Política de privacidade do Velcrypt: o app não coleta dados pessoais, os cofres nunca saem do seu iPhone e o site não usa cookies nem rastreamento."
+description: "Política de privacidade do Velcrypt: os cofres nunca saem do seu iPhone, sem conta, compras pela Apple e pela RevenueCat, e o site não usa cookies."
 h1: "Política de Privacidade"
 navTitle: "Política de Privacidade"
-answer: "O app Velcrypt não coleta dados pessoais: não há conta, o conteúdo dos cofres nunca sai do seu iPhone e não há anúncios nem análises sobre o que você guarda. O site não define cookies e não executa scripts de rastreamento."
+answer: "O conteúdo dos cofres nunca sai do seu iPhone, não há conta e não há anúncios nem análises sobre o que você guarda. O app só se conecta à internet para compras opcionais no app: a Apple e a RevenueCat, nossa provedora de compras, recebem seu histórico de compras do Velcrypt e um ID anônimo, nunca seu nome, e-mail ou o conteúdo dos cofres. O site não define cookies e não faz rastreamento."
 keyFacts:
-  - "O app não coleta dados pessoais e não exige conta."
-  - "O conteúdo dos cofres é criptografado no seu iPhone e nunca é enviado para nós."
-  - "As compras são processadas pela Apple; não recebemos dados de pagamento."
+  - "O conteúdo dos cofres é criptografado no seu iPhone e nunca é enviado para nós nem para ninguém."
+  - "Não é preciso conta, e o cofre funciona totalmente offline."
+  - "As compras passam pela Apple e pela RevenueCat; elas veem o histórico de compras e um ID anônimo, não seu nome, e-mail ou cofre."
+  - "Sem identificador de publicidade, sem anúncios e sem rastreamento entre apps."
   - "O site não usa cookies nem scripts de análise ou rastreamento."
-  - "Data de vigência: 22 de outubro de 2026 (rascunho pendente de revisão jurídica)."
+  - "Os arquivos de backup ficam apenas onde você escolher; nunca os recebemos."
+  - "Data de vigência: 23 de novembro de 2026 (rascunho pendente de revisão jurídica)."
 primaryKeyword: "velcrypt política de privacidade"
 keywords: ["privacidade velcrypt", "coleta de dados velcrypt", "o velcrypt coleta dados", "política de privacidade cofre de fotos"]
 datePublished: 2026-10-21
-dateModified: 2026-10-22
+dateModified: 2026-11-23
 schemaType: WebPage
 order: 6
 related: [terms, security, offline-no-account, support, about]
 faq:
   - q: "O Velcrypt coleta algum dado sobre mim?"
-    a: "O app não coleta dados pessoais e não tem conta. Se você escolheu compartilhar análises com desenvolvedores nos Ajustes do iOS, a Apple pode compartilhar conosco dados de falhas e diagnóstico; isso nunca inclui o conteúdo dos seus cofres."
+    a: "Muito pouco, e nunca o conteúdo dos seus cofres. Não há conta. Para as compras no app, nossa provedora de compras RevenueCat recebe seu histórico de compras do Velcrypt na App Store, um ID de usuário anônimo do app e dados técnicos básicos, como a versão do app e do iOS; isso não é vinculado à sua identidade. Se você escolheu compartilhar análises com desenvolvedores nos Ajustes do iOS, a Apple também pode compartilhar conosco dados de falhas e diagnóstico."
   - q: "O Velcrypt pode entregar minhas fotos a alguém?"
-    a: "Não. O conteúdo dos seus cofres é criptografado no seu iPhone e nunca é enviado para nós, então não temos nada a divulgar."
+    a: "Não. O conteúdo dos seus cofres é criptografado no seu iPhone e nunca é enviado para nós nem para ninguém, então não temos nada a divulgar."
+  - q: "Por que o app Velcrypt se conecta à internet?"
+    a: "Apenas para compras opcionais no app. O app se comunica com a App Store da Apple e com a RevenueCat para mostrar a oferta Premium, concluir ou restaurar uma compra e liberar o Premium. O cofre em si funciona totalmente offline, e o conteúdo dos cofres nunca é enviado para lugar nenhum."
   - q: "O site do Velcrypt usa cookies?"
     a: "Não. O site não define cookies e não executa scripts de análise ou rastreamento. Nosso provedor de hospedagem processa dados padrão das requisições, como endereços IP, para entregar e proteger o site."
 ---
@@ -31,19 +35,19 @@ faq:
 
 **Rascunho — pendente de revisão jurídica.** Esta política descreve com precisão nossas práticas atuais, mas o texto ainda não foi revisado por um advogado e pode mudar antes do lançamento.
 
-**Data de vigência:** 22 de outubro de 2026
+**Data de vigência:** 23 de novembro de 2026
 
-Esta Política de Privacidade explica quais informações a Swedish Treats AB, Suécia, editora do Velcrypt (“nós”), trata quando você usa o app Velcrypt para iPhone e o site velcrypt.app. Em resumo: o app foi projetado para que nunca recebamos o seu conteúdo, e coletamos o mínimo possível em todo o resto.
+Esta Política de Privacidade explica quais informações a Swedish Treats AB, Suécia, editora do Velcrypt (“nós”), trata quando você usa o app Velcrypt para iPhone e o site velcrypt.app. Em resumo: o app foi projetado para que o conteúdo dos seus cofres nunca saia do seu iPhone, e coletamos o mínimo possível em todo o resto. Os únicos dados que o app envia são os necessários para as compras opcionais no app.
 
 ## O app Velcrypt
 
-### Nenhum dado pessoal coletado
+### Sem conta, pouquíssimos dados
 
-O app Velcrypt não coleta dados pessoais. Não há conta, cadastro, endereço de e-mail nem login. Não sabemos quem usa o app.
+Não há conta, cadastro, endereço de e-mail nem login. Não sabemos quem usa o app. O cofre em si funciona totalmente offline. O app só se conecta à internet para compras no app: ele se comunica com a App Store da Apple e com a RevenueCat, nossa provedora de compras, como descrito em Compras, abaixo. Fora esses dados de compra e os dados de diagnóstico que a Apple pode compartilhar se você tiver autorizado, o app não coleta nenhum dado sobre você.
 
 ### O conteúdo dos cofres fica no seu aparelho
 
-Fotos, vídeos e documentos que você adiciona ao Velcrypt são criptografados no seu iPhone e armazenados nele. Eles nunca são enviados para nós nem para qualquer servidor que operamos, e não temos como visualizá-los, descriptografá-los ou recuperá-los. Os dados dos cofres também ficam fora dos backups do iCloud e do computador. O funcionamento da criptografia está descrito na página do [modelo de segurança](id:security).
+Fotos, vídeos e documentos que você adiciona ao Velcrypt são criptografados no seu iPhone e armazenados nele. Eles nunca são enviados para nós, para a RevenueCat nem para qualquer outro servidor, e não temos como visualizá-los, descriptografá-los ou recuperá-los. O mesmo vale para seus padrões e chaves. Os dados dos cofres também ficam fora dos backups do iCloud e do computador. O funcionamento da criptografia está descrito na página do [modelo de segurança](id:security).
 
 ### Backups criptografados
 
@@ -51,11 +55,36 @@ Se você criar um backup em Ajustes → Backup, o Velcrypt gera no seu iPhone um
 
 ### Sem análises de conteúdo, sem anúncios
 
-O app não contém publicidade e não coleta análises sobre o conteúdo dos seus cofres. Não vendemos, alugamos nem compartilhamos dados pessoais, porque não os coletamos.
+O app não contém publicidade e não coleta análises sobre o conteúdo dos seus cofres. Ele não coleta o identificador de publicidade (IDFA) e não rastreia você em apps ou sites de outras empresas. Não vendemos nem alugamos dados pessoais, e só os compartilhamos com os prestadores de serviço descritos nesta política.
 
 ### Compras
 
-Qualquer compra, como as assinaturas ou a compra vitalícia do Velcrypt Premium, é processada pela Apple por meio da App Store. A Apple cuida do seu pagamento, das renovações e dos reembolsos; não recebemos seu nome, número do cartão nem endereço de cobrança. A App Store confirma a compra para o app no seu aparelho, para que ele possa liberar os recursos correspondentes. A forma como a própria Apple trata seus dados está descrita em [apple.com/privacy](https://www.apple.com/privacy/).
+Qualquer compra, como as assinaturas ou a compra vitalícia do Velcrypt Premium, é processada pela Apple por meio da App Store. A Apple cuida do seu pagamento, das renovações e dos reembolsos; não recebemos seu nome, número do cartão nem endereço de cobrança. A forma como a própria Apple trata seus dados está descrita em [apple.com/privacy](https://www.apple.com/privacy/).
+
+### RevenueCat, nossa provedora de compras
+
+Para gerenciar as compras opcionais no app e mostrar a oferta Premium, o app usa o serviço RevenueCat, da RevenueCat, Inc., EUA. Além da App Store da Apple, a RevenueCat é o único serviço com que o app se conecta.
+
+**O que a RevenueCat recebe:**
+
+- seu histórico de compras do Velcrypt na App Store (transações e recibos);
+- um ID de usuário do app aleatório e anônimo, gerado no seu iPhone; não o vinculamos ao seu nome, e-mail ou identidade;
+- dados técnicos básicos necessários para as requisições: versão do app, versão do iOS, modelo do aparelho, idioma e país da App Store (storefront), moeda e o endereço IP que toda requisição de rede carrega.
+
+A RevenueCat não recebe seu nome, endereço de e-mail, cartão de pagamento nem qualquer conteúdo dos cofres. O app não coleta o identificador de publicidade (IDFA), a coleta automática de identificadores do aparelho da RevenueCat está desativada, e não há anúncios nem rastreamento entre apps.
+
+**Para que é usado:**
+
+- validar compras e liberar o Premium;
+- restaurar compras;
+- estatísticas de vendas e assinaturas;
+- testar diferentes designs e preços da oferta Premium (testes A/B). O design e os textos da tela da oferta podem ser baixados da RevenueCat.
+
+Na App Store, o rótulo de privacidade do Velcrypt mostra isso como “Dados não vinculados a você: Compras” <!-- TODO verify iOS label -->: histórico de compras, usado para a funcionalidade do app e para análises, não vinculado à sua identidade e não usado para rastreamento.
+
+**Transferência para os EUA.** <!-- TODO: legal review --> A RevenueCat tem sede nos Estados Unidos, então esses dados são processados lá. A transferência ocorre com base nas salvaguardas dos termos de processamento de dados da RevenueCat, como as Cláusulas Contratuais Padrão da UE.
+
+A forma como a RevenueCat trata dados está descrita na [política de privacidade](https://www.revenuecat.com/privacy) dela.
 
 ### Informações que a Apple pode compartilhar conosco
 
@@ -81,13 +110,13 @@ Se você nos enviar um e-mail — por exemplo, para support@velcrypt.app —, re
 
 ## Crianças
 
-O Velcrypt não é direcionado a crianças, e não coletamos intencionalmente dados pessoais de ninguém, incluindo crianças. Como o app não coleta dados pessoais, não há dados de crianças a tratar. Se você acredita que uma criança nos enviou informações pessoais por e-mail, entre em contato e nós as apagaremos.
+O Velcrypt não é direcionado a crianças, e não coletamos intencionalmente dados pessoais de crianças. O app não tem conta e nunca pergunta quem você é; os únicos dados de compra que ele trata são os dados anônimos descritos acima. Se você acredita que uma criança nos enviou informações pessoais por e-mail, entre em contato e nós as apagaremos.
 
 ## Seus direitos
 
 Dependendo de onde você mora, leis como o Regulamento Geral sobre a Proteção de Dados (GDPR) da UE e do Reino Unido ou a California Consumer Privacy Act (CCPA) podem lhe dar direitos de acessar, corrigir, apagar ou restringir o uso dos seus dados pessoais, de se opor ao tratamento e de receber uma cópia dos seus dados. Você também tem o direito de apresentar uma reclamação à autoridade de proteção de dados do seu país.
 
-Na prática, os únicos dados pessoais que podemos ter sobre você são o conteúdo dos e-mails que você nos enviou e eventuais dados de diagnóstico que a Apple compartilhe, se você tiver autorizado. Para exercer qualquer um dos seus direitos, escreva para privacy@velcrypt.app. Não vendemos dados pessoais e não os usamos para publicidade direcionada.
+Na prática, os únicos dados pessoais que podemos ter sobre você são o conteúdo dos e-mails que você nos enviou, eventuais dados de diagnóstico que a Apple compartilhe, se você tiver autorizado, e os dados anônimos de compra que a RevenueCat processa para nós. Para exercer qualquer um dos seus direitos, escreva para privacy@velcrypt.app. Não vendemos dados pessoais e não os usamos para publicidade direcionada.
 
 ## Segurança
 
@@ -95,7 +124,7 @@ Protegemos as poucas informações que mantemos com medidas técnicas e organiza
 
 ## Alterações nesta política
 
-Se nossas práticas mudarem, atualizaremos esta página e a data de vigência no topo. Mudanças significativas, como adicionar análises ao site, serão publicadas aqui antes de entrarem em vigor.
+Se nossas práticas mudarem, atualizaremos esta página e a data de vigência no topo. Mudanças significativas, como adicionar análises ao site ou um novo prestador de serviço ao app, serão publicadas aqui antes de entrarem em vigor.
 
 ## Contato
 

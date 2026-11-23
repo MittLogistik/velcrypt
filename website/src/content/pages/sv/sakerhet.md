@@ -10,18 +10,18 @@ keyFacts:
   - "Varje valv har en egen slumpmässig 256-bitars huvudnyckel; nycklar per fil härleds med HKDF."
   - "Filerna krypteras med AES-256-GCM via Apple CryptoKit, plus iOS Dataskydd (fullständig skyddsklass)."
   - "Ett okänt mönster öppnar ett tomt valv – ingen valvlista, inget meddelande om ”fel mönster”."
-  - "Inget nätverk, inget konto, ingen analys av valvinnehållet; valvdata undantas från iCloud- och datorsäkerhetskopior."
+  - "Valvinnehållet lämnar aldrig iPhonen; inget konto, ingen analys av valvinnehållet; valvdata undantas från iCloud- och datorsäkerhetskopior."
   - "Velcrypt har ännu inte granskats av en oberoende säkerhetsrevision."
 primaryKeyword: "krypterat fotovalv iphone säkerhet"
 keywords: ["velcrypt säkerhet", "kryptering fotovalv iphone", "hur fungerar velcrypts kryptering", "aes-256-gcm fotovalv", "pbkdf2 mönsterlås", "trovärdigt förnekande valvapp"]
 datePublished: 2026-10-21
-dateModified: 2026-10-22
+dateModified: 2026-11-23
 schemaType: WebPage
 order: 1
 related: [encryption, pattern-lock, hidden-vaults, aes-256-encryption-explained, plausible-deniability-explained, forgot-vault-pattern]
 faq:
   - q: "Kan Velcrypt se eller återställa mina bilder?"
-    a: "Nej. Velcrypt har inga servrar, inget kontosystem och ingen kopia av dina nycklar. Ditt mönster sparas aldrig, så ingen hos Velcrypt kan öppna, nollställa eller återställa ett valv."
+    a: "Nej. Valvinnehållet laddas aldrig upp, det finns inget kontosystem och ingen kopia av dina nycklar utanför din iPhone. Ditt mönster sparas aldrig, så ingen hos Velcrypt kan öppna, nollställa eller återställa ett valv."
   - q: "Vad händer om någon ritar fel mönster i Velcrypt?"
     a: "Ett mönster som Velcrypt aldrig sett öppnar helt enkelt ett nytt, tomt valv. Det visas inget felmeddelande och ingenting som avslöjar om det finns andra valv."
   - q: "Är Velcrypts kryptering samma sak som iPhones inbyggda kryptering?"
@@ -38,7 +38,7 @@ Den här sidan förklarar på vanlig svenska vad som händer med dina bilder, vi
 
 Velcrypt är en iPhone-app som förvarar privata filer i krypterade valv på din enhet. Du öppnar ett valv genom att rita ett mönster på ett 5×5-rutnät av punkter. Mönstret sparas aldrig någonstans. I stället körs det genom en långsam nyckelhärledningsfunktion som skapar en nyckel, och det är den nyckeln som skyddar valvets innehåll.
 
-Allt sker på själva iPhonen. Velcrypt har inget konto, inga servrar och ingen uppladdning, så det finns ingen kopia av ditt valv – eller av dina nycklar – någon annanstans. Det är både styrkan och den största begränsningen: om mönstret glöms bort eller telefonen försvinner kan valvet inte återställas, om du inte själv har skapat en krypterad säkerhetskopia.
+Allt sker på själva iPhonen. Velcrypt har inget konto, ingen molnlagring och ingen uppladdning, så det finns ingen kopia av ditt valv – eller av dina nycklar – någon annanstans. Det är både styrkan och den största begränsningen: om mönstret glöms bort eller telefonen försvinner kan valvet inte återställas, om du inte själv har skapat en krypterad säkerhetskopia.
 
 ## Från mönster till nyckel
 
@@ -88,9 +88,9 @@ Velcrypt låses automatiskt när appen går till bakgrunden, efter en fördröjn
 
 Det finns ingen upplåsning med Face ID eller Touch ID, med avsikt. Ett ansikte eller ett finger kan användas utan ditt samtycke – medan du sover eller under press. Ett mönster finns bara i ditt minne.
 
-## Inget nätverk, inget konto, inga automatiska säkerhetskopior
+## Valvet offline, inget konto, inga automatiska säkerhetskopior
 
-Velcrypt fungerar helt offline. Det finns ingen registrering, ingen e-postadress, ingen server och ingen uppladdning av valvinnehåll, och ingen analysdata samlas in om det du sparar. Sidan [offline utan konto](id:offline-no-account) beskriver vad det innebär i praktiken.
+Valvet fungerar helt offline. Det finns ingen registrering, ingen e-postadress, ingen molnlagring och ingen uppladdning av valvinnehåll, och ingen analysdata samlas in om det du sparar. Appen går bara ut på nätet för valfria köp i appen, som hanteras via Apples App Store och RevenueCat; den trafiken innehåller aldrig valvinnehåll, mönster eller nycklar. [Integritetspolicyn](id:privacy) listar exakt vilka köpuppgifter som behandlas. Sidan [offline utan konto](id:offline-no-account) beskriver vad det innebär i praktiken.
 
 Valvdata **undantas dessutom från iCloud- och datorsäkerhetskopior (Finder)**. Det håller dina krypterade filer borta från Apples servrar och från datorer du synkar med, men det har en verklig följd: om din iPhone försvinner, går sönder eller återställs försvinner valven med den.
 

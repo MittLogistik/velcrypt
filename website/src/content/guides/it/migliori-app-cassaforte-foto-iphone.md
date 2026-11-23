@@ -20,7 +20,7 @@ keywords:
   - "alternative a keepsafe"
   - "app per nascondere foto iphone"
 datePublished: 2026-10-21
-dateModified: 2026-10-22
+dateModified: 2026-11-23
 summary: "Sette criteri per scegliere una cassaforte per foto e uno sguardo onesto a strumenti Apple, Keepsafe, Private Photo Vault, calcolatrici e Velcrypt."
 category: choosing
 order: 20
@@ -117,7 +117,7 @@ Non conosciamo una cassaforte per foto open source diffusa e mantenuta attivamen
 
 ## Velcrypt
 
-Velcrypt è un’app nativa per iPhone che conserva foto, video e documenti in casseforti cifrate sul dispositivo. Sblocchi una cassaforte disegnando una sequenza su una griglia 5×5 ([blocco a sequenza](id:pattern-lock)). Ogni sequenza apre una cassaforte propria, e una sequenza sconosciuta apre semplicemente una cassaforte vuota, quindi l’app non rivela mai quante casseforti esistono ([casseforti nascoste](id:hidden-vaults)). I file sono cifrati con AES-256-GCM usando chiavi derivate dalla sequenza ([crittografia](id:encryption)). Non c’è nessun account, nessun server e nessun caricamento online ([offline, senza account](id:offline-no-account)). È disponibile come versione gratuita (1 cassaforte, fino a 50 elementi) più un upgrade Premium facoltativo con elementi illimitati e più casseforti.
+Velcrypt è un’app nativa per iPhone che conserva foto, video e documenti in casseforti cifrate sul dispositivo. Sblocchi una cassaforte disegnando una sequenza su una griglia 5×5 ([blocco a sequenza](id:pattern-lock)). Ogni sequenza apre una cassaforte propria, e una sequenza sconosciuta apre semplicemente una cassaforte vuota, quindi l’app non rivela mai quante casseforti esistono ([casseforti nascoste](id:hidden-vaults)). I file sono cifrati con AES-256-GCM usando chiavi derivate dalla sequenza ([crittografia](id:encryption)). Non c’è nessun account, nessun cloud e nessun caricamento online ([offline, senza account](id:offline-no-account)). È disponibile come versione gratuita (1 cassaforte, fino a 50 elementi) più un upgrade Premium facoltativo con elementi illimitati e più casseforti.
 
 I suoi limiti sono voluti, ma reali:
 

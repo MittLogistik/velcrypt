@@ -14,7 +14,7 @@ keyFacts:
 primaryKeyword: "velcrypt vs private photo vault"
 keywords: ["alternative à private photo vault", "comparatif private photo vault", "private photo vault avis", "coffre-fort photo mot de passe leurre", "coffre-fort photo verrouillage par motif"]
 datePublished: 2026-10-21
-dateModified: 2026-10-22
+dateModified: 2026-11-23
 summary: "Un coffre à code PIN avec leurre et rapports d’intrusion face à un coffre chiffré par motif, sans compte. Comparatif neutre."
 competitor: "Private Photo Vault"
 lastChecked: "octobre 2026"
@@ -91,7 +91,7 @@ Pour Private Photo Vault, nous n’avons pas trouvé de description technique pu
 ## Quand Velcrypt peut mieux vous convenir
 
 - **Vous voulez des coffres qui ne se trahissent pas entre eux.** Aucune liste de coffres, aucune erreur pour un motif inconnu.
-- **Vous ne voulez ni compte ni serveur.** Voir [hors ligne, sans compte](id:offline-no-account).
+- **Vous ne voulez ni compte ni cloud.** Voir [hors ligne, sans compte](id:offline-no-account).
 - **Vous voulez un chiffrement documenté.** Les algorithmes et la gestion des clés sont publics.
 - **Vous voulez aussi des documents.** Velcrypt importe des fichiers depuis l’app Fichiers, en plus des photos et vidéos.
 

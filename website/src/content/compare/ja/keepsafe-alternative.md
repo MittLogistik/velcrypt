@@ -14,7 +14,7 @@ keyFacts:
 primaryKeyword: "keepsafe 代わり"
 keywords: ["keepsafe 代わり iphone", "keepsafe 似た アプリ", "keepsafe 乗り換え", "keepsafe 代替アプリ", "アカウント不要 写真 隠す アプリ"]
 datePublished: 2026-10-21
-dateModified: 2026-10-22
+dateModified: 2026-11-23
 summary: "Keepsafeの代わりを探す理由、写真保管庫アプリで確認すべき点、そしてコピーを残さずに写真を移す方法。"
 competitor: "Keepsafe"
 lastChecked: "2026年10月"
@@ -68,7 +68,7 @@ Keepsafeは最もよく知られた写真保管庫アプリの1つで、満足�
 
 <!-- TODO verify -->
 
-**Velcrypt**は、アカウントもサーバーもなく、すべてをiPhoneの中に保存します。5×5のグリッドにパターンを描いてロックを解除し、パターンごとに専用の保管庫が開きます。未知のパターンでは空の保管庫が開くため、[否認可能性](id:plausible-deniability-explained)が得られます。ファイルはAES-256-GCMで暗号化されます。正直なトレードオフとして、保管庫のデータはiCloudなどのバックアップに含まれないため、暗号化バックアップを自分で作成していなければ、iPhoneの紛失やパターンの忘却は取り返しがつきません。[Keepsafeとの直接比較](id:velcrypt-vs-keepsafe)で2つを並べて比べています。
+**Velcrypt**は、アカウントもクラウドもなく、すべてをiPhoneの中に保存します。5×5のグリッドにパターンを描いてロックを解除し、パターンごとに専用の保管庫が開きます。未知のパターンでは空の保管庫が開くため、[否認可能性](id:plausible-deniability-explained)が得られます。ファイルはAES-256-GCMで暗号化されます。正直なトレードオフとして、保管庫のデータはiCloudなどのバックアップに含まれないため、暗号化バックアップを自分で作成していなければ、iPhoneの紛失やパターンの忘却は取り返しがつきません。[Keepsafeとの直接比較](id:velcrypt-vs-keepsafe)で2つを並べて比べています。
 
 **Appleの標準機能**は無料です。[「非表示」アルバム](id:velcrypt-vs-iphone-hidden-album)は手軽で同期もできますが、端末のパスコードで開きます。[ロックしたメモ](id:velcrypt-vs-apple-notes-locked-notes)は、少数の機密性の高い画像やスキャンに向いています。
 

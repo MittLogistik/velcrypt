@@ -14,7 +14,7 @@ keyFacts:
 primaryKeyword: "photo vault encryption iphone"
 keywords: ["aes-256-gcm photo vault", "encrypted photo vault iphone", "pbkdf2 vault app", "how is my vault encrypted", "authenticated encryption explained"]
 datePublished: 2026-10-21
-dateModified: 2026-10-22
+dateModified: 2026-11-23
 summary: "AES-256-GCM per file, keys derived from your pattern with PBKDF2-HMAC-SHA512 and HKDF, plus iOS Data Protection."
 status: available
 schemaType: WebPage
@@ -26,7 +26,7 @@ faq:
   - q: "Is my pattern stored on the phone?"
     a: "Your pattern is not used directly as a key. It is stretched with PBKDF2-HMAC-SHA512 using at least 600,000 iterations and a per-device salt, and the result is used to unlock the vault's master key."
   - q: "Can Velcrypt decrypt my files?"
-    a: "No. Velcrypt has no servers and no copy of your keys. The keys can only be rebuilt on your phone from your pattern, which is also why a forgotten pattern cannot be reset."
+    a: "No. Velcrypt has no server that stores your vault and no copy of your keys. The keys can only be rebuilt on your phone from your pattern, which is also why a forgotten pattern cannot be reset."
   - q: "Why is iOS Data Protection used as well?"
     a: "It adds an independent layer. Files use the complete protection class, so iOS keeps them encrypted with keys tied to your device passcode while the phone is locked, in addition to Velcrypt's own encryption."
 ---
@@ -70,7 +70,7 @@ The two layers are independent. Even if one were somehow bypassed, the other wou
 
 ## Why there are no keys anywhere else
 
-Velcrypt is [fully offline with no account](id:offline-no-account). There are no servers, no uploads and no copy of your keys outside your phone. That design removes a whole category of risk: there is no database to breach and no company employee who could decrypt your files.
+Velcrypt’s vault is [offline with no account](id:offline-no-account). There is no cloud, no upload and no copy of your keys outside your phone. That design removes a whole category of risk: there is no database to breach and no company employee who could decrypt your files.
 
 It also has a cost. Because the keys exist only on the device and only through your pattern, nobody can recover a vault if the pattern is forgotten. If the phone is lost, only an encrypted backup file you created yourself in Settings → Backup can bring the vault back, and it needs the backup password you chose.
 

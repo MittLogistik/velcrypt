@@ -1,29 +1,32 @@
 ---
 pageId: privacy
 title: "Privacybeleid van Velcrypt"
-description: "Privacybeleid van Velcrypt: de app verzamelt geen persoonsgegevens, kluisinhoud verlaat je iPhone nooit en de website gebruikt geen cookies of tracking."
+description: "Privacybeleid van Velcrypt: kluisinhoud verlaat je iPhone nooit, geen account, aankopen via Apple en RevenueCat, en de website plaatst geen cookies."
 h1: "Privacybeleid"
 navTitle: "Privacybeleid"
-answer: "De Velcrypt-app verzamelt geen persoonsgegevens: er is geen account, kluisinhoud verlaat je iPhone nooit, en er zijn geen advertenties of analyses van wat je bewaart. De website plaatst geen cookies en draait geen trackingscripts."
+answer: "Kluisinhoud verlaat je iPhone nooit, er is geen account, en er zijn geen advertenties of analyses van wat je bewaart. De app gaat alleen online voor optionele in-app-aankopen: Apple en onze aankoopprovider RevenueCat ontvangen je aankoopgeschiedenis bij Velcrypt en een anonieme ID, nooit je naam, e-mail of kluisinhoud. De website plaatst geen cookies en draait geen tracking."
 keyFacts:
-  - "De app verzamelt geen persoonsgegevens en vraagt geen account."
-  - "Kluisinhoud wordt op je iPhone versleuteld en nooit naar ons gestuurd."
-  - "Aankopen lopen via Apple; wij ontvangen geen betaalgegevens."
+  - "Kluisinhoud wordt op je iPhone versleuteld en nooit naar ons of naar iemand anders gestuurd."
+  - "Je hebt geen account nodig, en de kluis werkt volledig offline."
+  - "Aankopen lopen via Apple en RevenueCat; zij zien je aankoopgeschiedenis en een anonieme ID, niet je naam, e-mail of kluis."
+  - "Geen advertentie-ID, geen advertenties en geen tracking via andere apps."
   - "De website gebruikt geen cookies en geen analyse- of trackingscripts."
   - "Back-upbestanden staan alleen waar jij ze bewaart; wij ontvangen ze nooit."
-  - "Ingangsdatum: 22 oktober 2026 (concept, juridische controle volgt nog)."
+  - "Ingangsdatum: 23 november 2026 (concept, juridische controle volgt nog)."
 primaryKeyword: "velcrypt privacybeleid"
 keywords: ["velcrypt privacy", "velcrypt gegevensverzameling", "verzamelt velcrypt gegevens", "privacybeleid fotokluis"]
 datePublished: 2026-10-21
-dateModified: 2026-10-22
+dateModified: 2026-11-23
 schemaType: WebPage
 order: 6
 related: [terms, security, offline-no-account, support, about]
 faq:
   - q: "Verzamelt Velcrypt gegevens over mij?"
-    a: "De app verzamelt geen persoonsgegevens en heeft geen account. Als je in de iOS-instellingen hebt gekozen om analysegegevens met app-ontwikkelaars te delen, kan Apple crash- en diagnosegegevens met ons delen; daar zit nooit je kluisinhoud bij."
+    a: "Heel weinig, en nooit je kluisinhoud. Er is geen account. Voor in-app-aankopen ontvangt onze aankoopprovider RevenueCat je App Store-aankoopgeschiedenis bij Velcrypt, een anonieme app-gebruikers-ID en technische basisgegevens zoals de app- en iOS-versie; dit is niet aan je identiteit gekoppeld. Als je in de iOS-instellingen hebt gekozen om analysegegevens met app-ontwikkelaars te delen, kan Apple ook crash- en diagnosegegevens met ons delen."
   - q: "Kan Velcrypt mijn foto’s aan iemand overdragen?"
-    a: "Nee. Je kluisinhoud wordt op je iPhone versleuteld en nooit naar ons gestuurd, dus we hebben niets om te verstrekken."
+    a: "Nee. Je kluisinhoud wordt op je iPhone versleuteld en nooit naar ons of naar iemand anders gestuurd, dus we hebben niets om te verstrekken."
+  - q: "Waarom maakt de Velcrypt-app verbinding met internet?"
+    a: "Alleen voor optionele in-app-aankopen. De app communiceert met de App Store van Apple en met RevenueCat om het Premium-aanbod te tonen, een aankoop af te ronden of te herstellen en Premium te ontgrendelen. De kluis zelf werkt volledig offline, en kluisinhoud wordt nooit ergens naartoe gestuurd."
   - q: "Gebruikt de website van Velcrypt cookies?"
     a: "Nee. De website plaatst geen cookies en draait geen analyse- of trackingscripts. Onze hostingprovider verwerkt standaard verzoekgegevens, zoals IP-adressen, om de site te leveren en te beveiligen."
 ---
@@ -32,19 +35,19 @@ faq:
 
 **Concept — juridische controle volgt nog.** Dit beleid beschrijft onze huidige werkwijze nauwkeurig, maar de formulering is nog niet door een jurist beoordeeld en kan vóór de lancering veranderen.
 
-**Ingangsdatum:** 22 oktober 2026
+**Ingangsdatum:** 23 november 2026
 
-Dit privacybeleid legt uit met welke informatie Velcrypt (“wij”, “ons”), geëxploiteerd door Swedish Treats AB in Zweden, omgaat wanneer je de Velcrypt-app voor iPhone en de website velcrypt.app gebruikt. De korte versie: de app is zo ontworpen dat wij je inhoud nooit ontvangen, en overal elders verzamelen we zo weinig mogelijk.
+Dit privacybeleid legt uit met welke informatie Velcrypt (“wij”, “ons”), geëxploiteerd door Swedish Treats AB in Zweden, omgaat wanneer je de Velcrypt-app voor iPhone en de website velcrypt.app gebruikt. De korte versie: de app is zo ontworpen dat je kluisinhoud je iPhone nooit verlaat, en overal elders verzamelen we zo weinig mogelijk. De enige gegevens die de app verstuurt, zijn die welke optionele in-app-aankopen nodig hebben.
 
 ## De Velcrypt-app
 
-### Geen persoonsgegevens verzameld
+### Geen account, heel weinig gegevens
 
-De Velcrypt-app verzamelt geen persoonsgegevens. Er is geen account, geen registratie, geen e-mailadres en geen login. We weten niet wie de app gebruikt.
+Er is geen account, geen registratie, geen e-mailadres en geen login. We weten niet wie de app gebruikt. De kluis zelf werkt volledig offline. De app maakt alleen verbinding met internet voor in-app-aankopen: hij communiceert met de App Store van Apple en met RevenueCat, onze aankoopprovider, zoals hieronder bij Aankopen beschreven. Afgezien van die aankoopgegevens, en de diagnosegegevens die Apple kan delen als je daarvoor hebt gekozen, verzamelt de app geen gegevens over je.
 
 ### Kluisinhoud blijft op je apparaat
 
-Foto’s, video’s en documenten die je aan Velcrypt toevoegt, worden op je iPhone versleuteld en daar opgeslagen. Ze worden nooit geüpload naar ons of naar een server die wij beheren, en we kunnen ze op geen enkele manier bekijken, ontsleutelen of herstellen. Kluisgegevens zijn bovendien uitgesloten van iCloud- en computerback-ups. Hoe de versleuteling werkt, staat op de pagina over het [beveiligingsmodel](id:security).
+Foto’s, video’s en documenten die je aan Velcrypt toevoegt, worden op je iPhone versleuteld en daar opgeslagen. Ze worden nooit geüpload naar ons, naar RevenueCat of naar een andere server, en we kunnen ze op geen enkele manier bekijken, ontsleutelen of herstellen. Hetzelfde geldt voor je patronen en sleutels. Kluisgegevens zijn bovendien uitgesloten van iCloud- en computerback-ups. Hoe de versleuteling werkt, staat op de pagina over het [beveiligingsmodel](id:security).
 
 ### Versleutelde back-upbestanden
 
@@ -52,11 +55,36 @@ Als je Instellingen → Back-up gebruikt, maakt de app op je iPhone een versleut
 
 ### Geen analyse van inhoud, geen advertenties
 
-De app bevat geen advertenties en verzamelt geen analysegegevens over je kluisinhoud. We verkopen, verhuren of delen geen persoonsgegevens, omdat we ze niet verzamelen.
+De app bevat geen advertenties en verzamelt geen analysegegevens over je kluisinhoud. Hij verzamelt de advertentie-ID (IDFA) niet en volgt je niet via apps of websites van andere bedrijven. We verkopen of verhuren geen persoonsgegevens, en we delen ze alleen met de dienstverleners die in dit beleid worden beschreven.
 
 ### Aankopen
 
-Elke aankoop, zoals de optionele Premium-upgrade, wordt door Apple verwerkt via de App Store. Apple handelt je betaling af; Velcrypt ontvangt geen betaalgegevens, en wij ontvangen je naam, kaartnummer of factuuradres niet. De App Store bevestigt de aankoop aan de app op je apparaat, zodat die de bijbehorende functies kan ontgrendelen. Hoe Apple zelf met je gegevens omgaat, lees je op [apple.com/privacy](https://www.apple.com/privacy/).
+Elke aankoop, zoals de optionele Premium-upgrade, wordt door Apple verwerkt via de App Store. Apple handelt je betaling af; Velcrypt ontvangt geen betaalgegevens, en wij ontvangen je naam, kaartnummer of factuuradres niet. Hoe Apple zelf met je gegevens omgaat, lees je op [apple.com/privacy](https://www.apple.com/privacy/).
+
+### RevenueCat, onze aankoopprovider
+
+Om de optionele in-app-aankopen te beheren en het Premium-aanbod te tonen, gebruikt de app de dienst RevenueCat van RevenueCat, Inc. in de VS. Naast de App Store van Apple is RevenueCat de enige dienst waarmee de app verbinding maakt.
+
+**Wat RevenueCat ontvangt:**
+
+- je App Store-aankoopgeschiedenis voor aankopen bij Velcrypt (transacties en aankoopbewijzen);
+- een willekeurige, anonieme app-gebruikers-ID die op je iPhone wordt aangemaakt; wij koppelen die niet aan je naam, e-mail of identiteit;
+- technische basisgegevens die voor de verzoeken nodig zijn: app-versie, iOS-versie, apparaatmodel, taal en App Store-land (storefront), valuta, en het IP-adres dat elk netwerkverzoek meestuurt.
+
+RevenueCat ontvangt niet je naam, e-mailadres, betaalkaart of enige kluisinhoud. De app verzamelt de advertentie-ID (IDFA) niet, het automatisch verzamelen van apparaat-ID’s door RevenueCat staat uit, en er zijn geen advertenties en geen tracking via andere apps.
+
+**Waarvoor het wordt gebruikt:**
+
+- aankopen controleren en Premium ontgrendelen;
+- aankopen herstellen;
+- verkoop- en abonnementsstatistieken;
+- verschillende ontwerpen en prijzen voor het Premium-aanbod testen (A/B-tests). Het ontwerp en de teksten van het aanbodscherm kunnen van RevenueCat worden gedownload.
+
+In de App Store toont het privacylabel van Velcrypt dit als “Gegevens die niet aan jou zijn gekoppeld: Aankopen” <!-- TODO verify iOS label -->: aankoopgeschiedenis, gebruikt voor de werking van de app en voor analyses, niet aan je identiteit gekoppeld en niet gebruikt voor tracking.
+
+**Doorgifte naar de VS.** <!-- TODO: legal review --> RevenueCat is gevestigd in de Verenigde Staten, dus deze gegevens worden daar verwerkt. De doorgifte vindt plaats onder de waarborgen in de gegevensverwerkingsvoorwaarden van RevenueCat, zoals de standaardcontractbepalingen van de EU.
+
+Hoe RevenueCat met gegevens omgaat, lees je in het eigen [privacybeleid](https://www.revenuecat.com/privacy) van RevenueCat.
 
 ### Informatie die Apple met ons kan delen
 
@@ -82,13 +110,13 @@ Als je ons mailt — bijvoorbeeld op support@velcrypt.app — ontvangen we je e-
 
 ## Kinderen
 
-Velcrypt is niet op kinderen gericht, en we verzamelen niet bewust persoonsgegevens van wie dan ook, ook niet van kinderen. Omdat de app geen persoonsgegevens verzamelt, zijn er geen gegevens van kinderen om mee om te gaan. Denk je dat een kind ons per e-mail persoonlijke informatie heeft gestuurd, neem dan contact met ons op en we verwijderen die.
+Velcrypt is niet op kinderen gericht, en we verzamelen niet bewust persoonsgegevens van kinderen. De app heeft geen account en vraagt nooit wie je bent; de enige aankoopgegevens die hij verwerkt, zijn de anonieme gegevens die hierboven zijn beschreven. Denk je dat een kind ons per e-mail persoonlijke informatie heeft gestuurd, neem dan contact met ons op en we verwijderen die.
 
 ## Je rechten
 
 Afhankelijk van waar je woont, kunnen wetten zoals de Algemene verordening gegevensbescherming (AVG/GDPR) van de EU en het VK of de California Consumer Privacy Act (CCPA) je het recht geven om je persoonsgegevens in te zien, te corrigeren, te laten verwijderen of het gebruik ervan te beperken, bezwaar te maken tegen verwerking en een kopie van je gegevens te ontvangen. Je hebt ook het recht om een klacht in te dienen bij je lokale toezichthouder voor gegevensbescherming.
 
-In de praktijk zijn de enige persoonsgegevens die we mogelijk over je hebben de inhoud van e-mails die je ons hebt gestuurd, en eventuele diagnosegegevens die Apple deelt als je daarvoor hebt gekozen. Wil je een van je rechten uitoefenen, schrijf dan naar privacy@velcrypt.app. We verkopen geen persoonsgegevens en gebruiken ze niet voor gerichte advertenties.
+In de praktijk zijn de enige persoonsgegevens die we mogelijk over je hebben de inhoud van e-mails die je ons hebt gestuurd, eventuele diagnosegegevens die Apple deelt als je daarvoor hebt gekozen, en de anonieme aankoopgegevens die RevenueCat voor ons verwerkt. Wil je een van je rechten uitoefenen, schrijf dan naar privacy@velcrypt.app. We verkopen geen persoonsgegevens en gebruiken ze niet voor gerichte advertenties.
 
 ## Beveiliging
 
@@ -96,7 +124,7 @@ We beschermen de beperkte informatie die we hebben met redelijke technische en o
 
 ## Wijzigingen in dit beleid
 
-Als onze werkwijze verandert, passen we deze pagina aan en wijzigen we de ingangsdatum bovenaan. Belangrijke wijzigingen, zoals het toevoegen van analyses aan de website, worden hier vermeld voordat ze ingaan.
+Als onze werkwijze verandert, passen we deze pagina aan en wijzigen we de ingangsdatum bovenaan. Belangrijke wijzigingen, zoals het toevoegen van analyses aan de website of van een nieuwe dienstverlener aan de app, worden hier vermeld voordat ze ingaan.
 
 ## Contact
 

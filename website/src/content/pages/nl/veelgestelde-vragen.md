@@ -14,7 +14,7 @@ keyFacts:
 primaryKeyword: "velcrypt veelgestelde vragen"
 keywords: ["velcrypt vragen", "hoe werkt velcrypt", "fotokluis app vragen", "velcrypt patroon hulp", "velcrypt back-up"]
 datePublished: 2026-10-21
-dateModified: 2026-10-22
+dateModified: 2026-11-23
 schemaType: FAQPage
 order: 3
 related: [security, pricing, support, pattern-lock, forgot-vault-pattern, hidden-vaults]
@@ -87,7 +87,7 @@ faqGroups:
       - q: "Uploadt Velcrypt mijn foto’s?"
         a: "Nee. Velcrypt heeft geen servers voor je inhoud, en kluisbestanden verlaten je iPhone niet, tenzij je ze zelf exporteert of een back-upbestand bewaart."
       - q: "Verzamelt Velcrypt analysegegevens?"
-        a: "Velcrypt verzamelt geen analysegegevens over kluisinhoud. Als je in de iOS-instellingen hebt gekozen om analysegegevens met app-ontwikkelaars te delen, kan Apple crash- en diagnosegegevens met ons delen."
+        a: "Velcrypt verzamelt geen analysegegevens over kluisinhoud. In-app-aankopen worden afgehandeld door de App Store van Apple en onze aankoopprovider RevenueCat, die ons ook verkoopstatistieken geeft op basis van je aankoopgeschiedenis en een anonieme ID, niet gekoppeld aan je identiteit. Als je in de iOS-instellingen hebt gekozen om analysegegevens met app-ontwikkelaars te delen, kan Apple crash- en diagnosegegevens met ons delen."
       - q: "Kunnen anderen zien dat ik Velcrypt gebruik?"
         a: "Het app-symbool is zichtbaar op je beginscherm, en forensische tools kunnen mogelijk zien dat Velcrypt versleutelde gegevens bevat en ongeveer hoeveel. Velcrypt verbergt het aantal kluizen en hun inhoud, niet zijn eigen bestaan."
       - q: "Toont Velcrypt advertenties of verkoopt het gegevens?"

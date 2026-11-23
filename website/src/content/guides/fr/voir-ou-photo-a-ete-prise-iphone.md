@@ -14,7 +14,7 @@ keyFacts:
 primaryKeyword: "voir où une photo a été prise iphone"
 keywords: ["localisation photo iphone", "savoir où une photo a été prise", "voir métadonnées photo iphone", "photos sur un plan iphone", "supprimer localisation photo iphone", "désactiver localisation appareil photo iphone"]
 datePublished: 2026-10-31
-dateModified: 2026-10-31
+dateModified: 2026-11-23
 summary: "Trouver le lieu et les autres métadonnées d’une photo dans l’app Photos, voir sa photothèque sur un plan et contrôler la position partagée."
 category: practical
 order: 61
@@ -145,4 +145,4 @@ Toute app à laquelle vous donnez un accès complet à vos photos peut lire les 
 
 ## La place de Velcrypt
 
-Velcrypt ne modifie ni ne supprime les métadonnées : il protège les photos. Les photos importées dans un coffre sont chiffrées sur votre iPhone en AES-256-GCM ; ni leur contenu ni leurs lieux intégrés ne peuvent être lus par d’autres apps ou par quelqu’un qui parcourt votre photothèque. Une fois que vous avez [supprimé les originaux de Photos](id:delete-original-photos-after-import), ces images disparaissent aussi du plan de Photos. Chaque schéma 5×5 ouvre son propre coffre, sans compte, et tout reste hors ligne sur votre iPhone. Voir [cacher des photos sur iPhone](id:hide-photos-iphone) pour comprendre le fonctionnement.
+Velcrypt ne modifie ni ne supprime les métadonnées : il protège les photos. Les photos importées dans un coffre sont chiffrées sur votre iPhone en AES-256-GCM ; ni leur contenu ni leurs lieux intégrés ne peuvent être lus par d’autres apps ou par quelqu’un qui parcourt votre photothèque. Une fois que vous avez [supprimé les originaux de Photos](id:delete-original-photos-after-import), ces images disparaissent aussi du plan de Photos. Chaque schéma 5×5 ouvre son propre coffre, sans compte, et tout ce qu’il contient reste sur votre iPhone. Voir [cacher des photos sur iPhone](id:hide-photos-iphone) pour comprendre le fonctionnement.

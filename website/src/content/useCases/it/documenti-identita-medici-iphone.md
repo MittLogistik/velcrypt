@@ -14,7 +14,7 @@ keyFacts:
 primaryKeyword: "conservare documenti d'identità su iphone"
 keywords: ["foto del passaporto su iphone sicura", "nascondere foto mediche iphone", "tessera sanitaria su iphone", "documenti privati iphone", "privacy foto ricette mediche"]
 datePublished: 2026-10-21
-dateModified: 2026-10-22
+dateModified: 2026-11-23
 summary: "Passaporti, tessere sanitarie e foto mediche meritano più del rullino. Dove trapelano su iPhone e come tenerli privati."
 group: sensitive
 schemaType: Article
@@ -59,7 +59,7 @@ L'album Nascosti aiuta a tenere i documenti fuori dalla griglia principale e da 
 
 Velcrypt è una cassaforte per iPhone dedicata a foto, video e [documenti privati](id:private-documents). Puoi importare PDF e altri file dall'app File e foto dalla libreria, poi organizzarli in album, per esempio «Identità», «Assicurazione» e «Salute».
 
-Ogni cassaforte è protetta con [crittografia AES-256-GCM](id:encryption), con chiavi derivate da una sequenza che disegni su una griglia 5×5. Nulla viene caricato: nessun account, nessun server, nessuna analisi dei contenuti. I documenti in una cassaforte non compaiono nella ricerca di Foto, nei Ricordi, nei widget o nei selettori foto di altre app.
+Ogni cassaforte è protetta con [crittografia AES-256-GCM](id:encryption), con chiavi derivate da una sequenza che disegni su una griglia 5×5. Nulla viene caricato: nessun account, nessun cloud, nessuna analisi dei contenuti. I documenti in una cassaforte non compaiono nella ricerca di Foto, nei Ricordi, nei widget o nei selettori foto di altre app.
 
 Quando devi inviare un documento, al medico o a un ufficio visti, puoi usare l'esportazione sicura per condividere solo quel file e poi eliminare la copia esportata.
 

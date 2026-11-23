@@ -20,7 +20,7 @@ keywords:
   - "fotokluis op het apparaat iphone"
   - "fotokluis zonder internet"
 datePublished: 2026-10-21
-dateModified: 2026-10-22
+dateModified: 2026-11-23
 summary: "Wat je wint met een fotokluis zonder account of cloud, wat je verliest en eenvoudige tests om te checken of een app echt offline blijft."
 category: choosing
 order: 23
@@ -32,7 +32,7 @@ related:
   - travelling-with-private-photos
 faq:
   - q: "Bestaat er een fotokluis-app zonder account?"
-    a: "Ja. Sommige kluizen bewaren alles op de iPhone en vragen nooit om een e-mailadres of inlog. Velcrypt is er een van: geen account, geen servers en geen uploads."
+    a: "Ja. Sommige kluizen bewaren alles op de iPhone en vragen nooit om een e-mailadres of inlog. Velcrypt is er een van: geen account, geen cloud en geen uploads."
   - q: "Kan ik foto's uit een offline kluis herstellen als ik mijn telefoon kwijtraak?"
     a: "Alleen als je ergens anders een kopie hebt bewaard. Offline kluizen die hun inhoud uitsluiten van back-ups, kunnen geen bestanden terugzetten van een verloren, kapotte of gewiste telefoon."
   - q: "Hoe controleer ik of een kluisapp offline werkt?"
@@ -40,7 +40,7 @@ faq:
   - q: "Is een offline kluis veiliger dan een cloudkluis?"
     a: "Hij neemt een aantal risico's weg, zoals accountovername, datalekken bij servers en toegang door de aanbieder. Hij beschermt niet tegen iemand die je telefoon én je geheim heeft, en hij voegt het risico van definitief verlies toe."
   - q: "Heeft een offline kluis nog internet nodig voor aankopen?"
-    a: "Aankopen in de app lopen via de App Store van Apple, die tijdens het kopen een verbinding nodig heeft. Dat staat los van waar je bestanden worden bewaard."
+    a: "Aankopen in de app lopen via de App Store van Apple, die tijdens het kopen een verbinding nodig heeft. Dat staat los van waar je bestanden worden bewaard. Bij Velcrypt zijn aankopen het enige wat online gaat: de app communiceert met de App Store van Apple en met zijn aankoopprovider RevenueCat."
 ---
 
 De meeste apps willen tegenwoordig dat je je eerst registreert. Bij een fotokluis verdient die gewoonte een tweede blik. Elk account is een verbinding tussen jou en de app op de server van een ander, en elke cloudkopie is nog een plek waar je foto's bestaan. Een kluis zonder account kiest een andere aanpak: niets om op in te loggen, niets geüpload, alles op de telefoon. Dit is wat dat je oplevert en wat het kost.
@@ -110,7 +110,7 @@ Scrol op de App Store-pagina van de app naar **App-privacy**. Een app zonder acc
 
 ### 3. Gebruik het rapport over appprivacy
 
-iOS kan bijhouden met welke domeinen elke app contact maakt. Zet het aan in Instellingen › Privacy en beveiliging › **Rapport over appprivacy**, gebruik de kluis een paar dagen normaal en bekijk dan het rapport. Een kluis die zegt offline te zijn, hoort geen lijst met analyse- of advertentiedomeinen te tonen. Contact met diensten van Apple zelf, bijvoorbeeld voor aankopen, is normaal.
+iOS kan bijhouden met welke domeinen elke app contact maakt. Zet het aan in Instellingen › Privacy en beveiliging › **Rapport over appprivacy**, gebruik de kluis een paar dagen normaal en bekijk dan het rapport. Een kluis die zegt offline te zijn, hoort geen lijst met analyse- of advertentiedomeinen te tonen. Contact voor aankopen is normaal, bijvoorbeeld met diensten van Apple zelf of met een aankoopprovider zoals RevenueCat.
 
 <!-- TODO verify iOS label -->
 
@@ -125,7 +125,7 @@ Geen van deze maakt een app slecht. Ze betekenen alleen dat het niet het soort k
 
 ## Waar Velcrypt past
 
-Velcrypt is gebouwd als kluis op het apparaat, zonder account. Er is geen registratie, geen e-mail, geen servers en geen uploads, en geen analyse van wat je bewaart ([offline, zonder account](id:offline-no-account)). Foto's, video's en documenten worden op de iPhone versleuteld met AES-256-GCM, met sleutels die zijn afgeleid van het patroon dat je tekent ([versleuteling](id:encryption)).
+Velcrypt is gebouwd als kluis op het apparaat, zonder account. Er is geen registratie, geen e-mail, geen cloud en geen uploads, en geen analyse van wat je bewaart ([offline, zonder account](id:offline-no-account)). Het enige netwerkverkeer is voor optionele in-app-aankopen, via de App Store van Apple en RevenueCat, dus dat zijn de enige contacten die je in het rapport over appprivacy hoort te zien. Foto's, video's en documenten worden op de iPhone versleuteld met AES-256-GCM, met sleutels die zijn afgeleid van het patroon dat je tekent ([versleuteling](id:encryption)).
 
 Dat betekent ook dat de app de hierboven beschreven afwegingen meedraagt. Kluisinhoud valt buiten iCloud- en computerback-ups. Vergeet je je patroon, dan is de inhoud niet te herstellen, niet door jou en niet door ons; verlies je de telefoon, dan helpt alleen een versleuteld back-upbestand dat je zelf hebt gemaakt. We leggen uit wat je dan kunt doen en wat je niet moet verwachten in [kluispatroon vergeten?](id:forgot-vault-pattern). Zo'n back-up is gratis: via Instellingen → Back-up maak je een .velcrypt-bestand, beveiligd met een back-upwachtwoord dat je zelf kiest en dat Velcrypt nooit ontvangt.
 

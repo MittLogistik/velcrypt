@@ -14,7 +14,7 @@ keyFacts:
 primaryKeyword: "protéger ses documents sur iphone"
 keywords: ["chiffrer un pdf iphone", "stocker ses papiers d’identité iphone", "coffre-fort documents iphone", "cacher des documents iphone", "scan passeport chiffré iphone", "app documents privés iphone"]
 datePublished: 2026-10-21
-dateModified: 2026-10-22
+dateModified: 2026-11-23
 summary: "Importez PDF, scans et pièces d’identité depuis Fichiers dans un coffre chiffré, consultez-les hors ligne et n’exportez qu’au besoin."
 status: available
 schemaType: WebPage
@@ -28,7 +28,7 @@ faq:
   - q: "Puis-je envoyer un document de mon coffre à quelqu’un ?"
     a: "Oui, en l’exportant. L’export place une copie déchiffrée hors du coffre, par exemple dans Fichiers ou vers une destination de la feuille de partage. Cette copie n’est plus protégée par Velcrypt : supprimez-la une fois terminé."
   - q: "Mes documents sont-ils envoyés ou synchronisés ?"
-    a: "Non. Velcrypt n’a ni serveurs, ni compte, ni synchronisation cloud. Les documents restent chiffrés sur votre iPhone et sont exclus des sauvegardes iCloud et sur ordinateur. Vous pouvez créer vous-même une sauvegarde chiffrée dans Réglages → Sauvegarde."
+    a: "Non. Velcrypt n’a ni compte ni synchronisation cloud, et n’envoie jamais le contenu des coffres. Les documents restent chiffrés sur votre iPhone et sont exclus des sauvegardes iCloud et sur ordinateur. Vous pouvez créer vous-même une sauvegarde chiffrée dans Réglages → Sauvegarde."
 ---
 
 Passeports, cartes de mutuelle, courriers médicaux et contrats signés finissent souvent en fichiers épars dans les Téléchargements ou en photos dans la pellicule. Velcrypt leur réserve un espace dédié et chiffré sur votre iPhone, à l’écart de tout ce que vous consultez au quotidien.

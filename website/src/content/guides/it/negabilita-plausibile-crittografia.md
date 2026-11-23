@@ -14,7 +14,7 @@ keyFacts:
 primaryKeyword: "negabilità plausibile crittografia"
 keywords: ["cos’è la negabilità plausibile", "crittografia negabile", "volume nascosto spiegato", "negabilità plausibile cassaforte foto", "cassaforte negabile iphone"]
 datePublished: 2026-10-21
-dateModified: 2026-10-22
+dateModified: 2026-11-23
 summary: "Il concetto dietro volumi nascosti e casseforti esca, come lo usa Velcrypt con le sequenze sconosciute e cosa, onestamente, non può fare."
 category: security
 order: 42
@@ -110,4 +110,4 @@ La tecnologia fornisce la possibilità; il tuo comportamento fornisce la plausib
 
 ## Dove si inserisce Velcrypt
 
-Velcrypt unisce una struttura negabile a una crittografia robusta: AES-256-GCM tramite Apple CryptoKit, chiavi derivate dalla tua sequenza con PBKDF2-HMAC-SHA512 (almeno 600.000 iterazioni) e chiavi per singolo file derivate con HKDF. Tutto resta sul dispositivo, senza account e senza server che possano rivelare quante casseforti hai. La [pagina sulla crittografia](id:encryption) contiene i dettagli, e la [panoramica sulla sicurezza](id:security) elenca le minacce che non è progettata per fermare.
+Velcrypt unisce una struttura negabile a una crittografia robusta: AES-256-GCM tramite Apple CryptoKit, chiavi derivate dalla tua sequenza con PBKDF2-HMAC-SHA512 (almeno 600.000 iterazioni) e chiavi per singolo file derivate con HKDF. Tutto resta sul dispositivo, senza account e senza copie nel cloud che possano rivelare quante casseforti hai. La [pagina sulla crittografia](id:encryption) contiene i dettagli, e la [panoramica sulla sicurezza](id:security) elenca le minacce che non è progettata per fermare.

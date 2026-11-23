@@ -14,7 +14,7 @@ keyFacts:
 primaryKeyword: "ver donde se tomó una foto iphone"
 keywords: ["ubicación de una foto iphone", "saber dónde se hizo una foto", "ver metadatos foto iphone", "mapa de fotos iphone", "quitar ubicación foto iphone", "desactivar ubicación cámara iphone"]
 datePublished: 2026-10-31
-dateModified: 2026-10-31
+dateModified: 2026-11-23
 summary: "Encuentra la ubicación y otros metadatos de una foto en la app Fotos, ve tu fototeca en un mapa y controla qué ubicación compartes."
 category: practical
 order: 61
@@ -145,4 +145,4 @@ Cualquier app a la que des acceso completo a tus fotos puede leer los metadatos 
 
 ## Dónde encaja Velcrypt
 
-Velcrypt no edita ni elimina metadatos: protege las fotos. Las fotos que importas a una bóveda se cifran en tu iPhone con AES-256-GCM, así que ni su contenido ni sus ubicaciones incrustadas pueden leerlas otras apps ni alguien que hojee tu fototeca. Cuando [borras los originales de Fotos](id:delete-original-photos-after-import), esas imágenes desaparecen también del mapa de Fotos. Cada patrón de 5×5 abre su propia bóveda, sin cuenta, y todo se queda sin conexión en tu iPhone. Consulta [cómo ocultar fotos en el iPhone](id:hide-photos-iphone) para ver cómo funciona.
+Velcrypt no edita ni elimina metadatos: protege las fotos. Las fotos que importas a una bóveda se cifran en tu iPhone con AES-256-GCM, así que ni su contenido ni sus ubicaciones incrustadas pueden leerlas otras apps ni alguien que hojee tu fototeca. Cuando [borras los originales de Fotos](id:delete-original-photos-after-import), esas imágenes desaparecen también del mapa de Fotos. Cada patrón de 5×5 abre su propia bóveda, sin cuenta, y todo lo que contiene se queda en tu iPhone. Consulta [cómo ocultar fotos en el iPhone](id:hide-photos-iphone) para ver cómo funciona.

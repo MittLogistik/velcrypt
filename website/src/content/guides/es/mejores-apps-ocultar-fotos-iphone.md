@@ -20,7 +20,7 @@ keywords:
   - "alternativas a keepsafe"
   - "app para esconder fotos iphone"
 datePublished: 2026-10-21
-dateModified: 2026-10-31
+dateModified: 2026-11-23
 summary: "Siete criterios para elegir una bóveda de fotos y un análisis honesto de las herramientas de Apple, Keepsafe, Private Photo Vault, calculadoras y Velcrypt."
 category: choosing
 order: 20
@@ -115,7 +115,7 @@ No conocemos ninguna bóveda de fotos de código abierto en el App Store de iOS 
 
 ## Velcrypt
 
-Velcrypt es una app nativa para iPhone que guarda fotos, videos y documentos en bóvedas cifradas en el dispositivo. Desbloqueas una bóveda dibujando un patrón en una cuadrícula de 5×5 ([bloqueo por patrón](id:pattern-lock)). Cada patrón abre su propia bóveda, y un patrón desconocido simplemente abre una vacía, así que la app nunca revela cuántas bóvedas existen ([bóvedas ocultas](id:hidden-vaults)). Los archivos se cifran con AES-256-GCM mediante claves derivadas del patrón ([cifrado](id:encryption)). No hay cuenta, ni servidor, ni subidas ([sin conexión, sin cuenta](id:offline-no-account)). La versión gratuita incluye 1 bóveda con hasta 50 elementos; Premium (semanal, anual o vitalicio) añade elementos ilimitados, más bóvedas e iconos alternativos.
+Velcrypt es una app nativa para iPhone que guarda fotos, videos y documentos en bóvedas cifradas en el dispositivo. Desbloqueas una bóveda dibujando un patrón en una cuadrícula de 5×5 ([bloqueo por patrón](id:pattern-lock)). Cada patrón abre su propia bóveda, y un patrón desconocido simplemente abre una vacía, así que la app nunca revela cuántas bóvedas existen ([bóvedas ocultas](id:hidden-vaults)). Los archivos se cifran con AES-256-GCM mediante claves derivadas del patrón ([cifrado](id:encryption)). No hay cuenta, ni nube, ni subidas ([sin conexión, sin cuenta](id:offline-no-account)). La versión gratuita incluye 1 bóveda con hasta 50 elementos; Premium (semanal, anual o vitalicio) añade elementos ilimitados, más bóvedas e iconos alternativos.
 
 Sus límites son deliberados, pero reales:
 

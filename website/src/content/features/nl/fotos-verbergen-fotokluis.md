@@ -14,7 +14,7 @@ keyFacts:
 primaryKeyword: "foto's verbergen iphone app"
 keywords: ["fotokluis iphone", "versleutelde fotokluis", "privé fotoalbum app", "foto's vergrendelen app", "geheime fotokluis"]
 datePublished: 2026-10-21
-dateModified: 2026-10-22
+dateModified: 2026-11-23
 summary: "Importeer foto's als versleutelde kopieën, wis de originelen en Recent verwijderd, en blader door albums met zoomen en vegen."
 status: available
 schemaType: WebPage
@@ -28,7 +28,7 @@ faq:
   - q: "Is foto's verbergen in Velcrypt anders dan in het album Verborgen?"
     a: "Ja. Het album Verborgen hoort nog steeds bij je fotobibliotheek en kan via iCloud-foto's synchroniseren. Een foto in Velcrypt is versleuteld met sleutels die van je patroon zijn afgeleid en zit niet in iCloud- of computerbackups."
   - q: "Uploadt Velcrypt mijn foto's ergens naartoe?"
-    a: "Nee. Velcrypt heeft geen servers en geen account. Geïmporteerde foto's worden versleuteld en alleen op je iPhone bewaard."
+    a: "Nee. Velcrypt heeft geen cloud en geen account. Geïmporteerde foto's worden versleuteld en alleen op je iPhone bewaard."
 ---
 
 Je filmrol is de meest bezochte plek op je telefoon. Wie hem leent om naar één foto te kijken, kan zo doorscrollen naar al het andere. Door privéfoto's naar Velcrypt te verplaatsen, haal je ze uit die scroll en zet je ze achter een patroon en versleuteling.

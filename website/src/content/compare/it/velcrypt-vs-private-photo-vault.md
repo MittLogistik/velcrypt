@@ -14,7 +14,7 @@ keyFacts:
 primaryKeyword: "velcrypt vs private photo vault"
 keywords: ["alternativa a private photo vault", "private photo vault confronto", "private photo vault opinioni", "cassaforte foto password esca", "cassaforte foto con sequenza"]
 datePublished: 2026-10-21
-dateModified: 2026-10-22
+dateModified: 2026-11-23
 summary: "Cassaforte con PIN, esca e rilevamento intrusioni contro una cassaforte cifrata a sequenza e senza account. Confronto neutrale."
 competitor: "Private Photo Vault"
 lastChecked: "ottobre 2026"
@@ -91,7 +91,7 @@ Per Private Photo Vault non abbiamo trovato, al momento della stesura, una descr
 ## Quando Velcrypt potrebbe fare più al caso tuo
 
 - **Vuoi casseforti che non si rivelano a vicenda.** Nessun elenco, nessun errore con sequenze sconosciute.
-- **Non vuoi account né server.** Vedi [offline, senza account](id:offline-no-account).
+- **Non vuoi account né cloud.** Vedi [offline, senza account](id:offline-no-account).
 - **Vuoi una cifratura documentata.** Algoritmi e gestione delle chiavi sono pubblici.
 - **Vuoi conservare anche documenti.** Velcrypt importa file dall’app File insieme a foto e video.
 

@@ -10,19 +10,19 @@ keyFacts:
   - "Each vault has its own random 256-bit master key; per-file keys are derived with HKDF."
   - "Files are encrypted with AES-256-GCM via Apple CryptoKit, plus iOS Data Protection (complete protection class)."
   - "An unknown pattern opens an empty vault — no list of vaults, no “wrong pattern” message."
-  - "No network, no account, no analytics on vault content; vault data is excluded from iCloud and computer backups."
+  - "Vault content never leaves the iPhone; no account, no analytics on vault content; vault data is excluded from iCloud and computer backups."
   - "Optional encrypted backup: a .velcrypt file protected by a backup password you choose."
   - "Velcrypt has not had an independent security audit yet."
 primaryKeyword: "velcrypt security"
 keywords: ["photo vault encryption iphone", "how velcrypt encryption works", "aes-256-gcm photo vault", "pbkdf2 pattern lock", "photo vault threat model", "plausible deniability vault app"]
 datePublished: 2026-10-21
-dateModified: 2026-10-22
+dateModified: 2026-11-23
 schemaType: WebPage
 order: 1
 related: [encryption, pattern-lock, hidden-vaults, aes-256-encryption-explained, plausible-deniability-explained, forgot-vault-pattern]
 faq:
   - q: "Can Velcrypt see or recover my photos?"
-    a: "No. Velcrypt has no servers, no account system and no copy of your keys. Your pattern is never stored, so nobody at Velcrypt can open, reset or recover a vault."
+    a: "No. Vault content is never uploaded, there is no account system and no copy of your keys exists outside your iPhone. Your pattern is never stored, so nobody at Velcrypt can open, reset or recover a vault."
   - q: "What happens if someone draws the wrong pattern in Velcrypt?"
     a: "A pattern Velcrypt has never seen simply opens a new, empty vault. There is no error message and nothing that tells the person whether other vaults exist."
   - q: "Is Velcrypt’s encryption the same as the iPhone’s built-in encryption?"
@@ -39,7 +39,7 @@ This page explains, in plain language, what happens to your photos, videos and d
 
 Velcrypt is an iPhone app that keeps private files in encrypted vaults on your device. You open a vault by drawing a pattern on a 5×5 grid of dots. That pattern is never saved anywhere. Instead, it is fed through a slow key-derivation function to produce a key, and that key is what protects the vault’s contents.
 
-Everything happens on the iPhone itself. Velcrypt has no account, no servers and no upload step, so there is no copy of your vault, or of your keys, anywhere else. That is the source of its strength and also its main limitation: if the pattern is forgotten, the vault cannot be recovered, and if the phone is lost, only an encrypted backup file you made yourself can bring the vault back.
+Everything happens on the iPhone itself. Velcrypt has no account, no cloud storage and no upload step, so there is no copy of your vault, or of your keys, anywhere else. That is the source of its strength and also its main limitation: if the pattern is forgotten, the vault cannot be recovered, and if the phone is lost, only an encrypted backup file you made yourself can bring the vault back.
 
 ## From pattern to key
 
@@ -89,9 +89,9 @@ Velcrypt locks automatically when it goes to the background, after a delay you c
 
 There is no Face ID or Touch ID unlock, by design. A face or a finger can be used without your consent — while you sleep, or under pressure. A pattern exists only in your memory.
 
-## No network, no account, no automatic backups
+## Vault offline, no account, no automatic backups
 
-Velcrypt works entirely offline. There is no sign-up, no email address, no server and no upload of vault content, and no analytics are collected on what you store. The [offline, no-account](id:offline-no-account) page lists what that means in practice.
+The vault works entirely offline. There is no sign-up, no email address, no cloud storage and no upload of vault content, and no analytics are collected on what you store. The app only goes online for optional in-app purchases, which it handles through Apple’s App Store and RevenueCat; that traffic never contains vault content, patterns or keys. The [offline, no-account](id:offline-no-account) page lists what that means in practice, and the [privacy policy](id:privacy) lists exactly what purchase data is processed.
 
 Vault data is also **excluded from iCloud and computer (Finder) backups**. That keeps your encrypted files off Apple’s servers and off any computer you sync with, but it has a real consequence: if your iPhone is lost, broken or reset, the vaults go with it — unless you made a backup yourself.
 

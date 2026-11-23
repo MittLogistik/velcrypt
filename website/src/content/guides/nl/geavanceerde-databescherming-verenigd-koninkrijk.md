@@ -20,7 +20,7 @@ keywords:
   - "icloud versleuteling verenigd koninkrijk"
   - "apple achterdeur britse overheid"
 datePublished: 2026-10-31
-dateModified: 2026-10-31
+dateModified: 2026-11-23
 summary: "Waarom ADP in het VK verdween, wat end-to-end versleuteld blijft, hoe de rechtszaak ervoor staat en hoe je foto’s uit iCloud houdt."
 category: apple
 order: 63
@@ -119,7 +119,7 @@ ADP krijg je niet, maar je bepaalt zelf wat er in iCloud belandt. Van weinig naa
 
 Zonder ADP is de betrouwbaarste manier om een foto van Apples servers te houden: hem er niet op zetten. Een kluis op het toestel versleutelt bestanden op de iPhone, met sleutels die het toestel nooit verlaten.
 
-Zo werkt Velcrypt. Foto’s, video’s en documenten die je importeert, worden versleuteld met AES-256-GCM, met sleutels die zijn afgeleid van een 5×5-patroon dat je tekent ([hoe de versleuteling werkt](id:encryption)). Er is geen account en geen server, en kluisinhoud is uitgesloten van iCloud- en computerreservekopieën ([op het toestel, zonder account](id:offline-no-account)). Elk patroon opent een eigen kluis, dus je kunt een lokkluis aanhouden voor als iemand erop staat dat je de app opent.
+Zo werkt Velcrypt. Foto’s, video’s en documenten die je importeert, worden versleuteld met AES-256-GCM, met sleutels die zijn afgeleid van een 5×5-patroon dat je tekent ([hoe de versleuteling werkt](id:encryption)). Er is geen account en geen cloud, en kluisinhoud is uitgesloten van iCloud- en computerreservekopieën ([op het toestel, zonder account](id:offline-no-account)). Elk patroon opent een eigen kluis, dus je kunt een lokkluis aanhouden voor als iemand erop staat dat je de app opent.
 
 Verwijder na het importeren de originelen uit de fotobibliotheek en uit Recent verwijderd, anders blijven ze synchroniseren; zie [originele foto’s verwijderen na importeren](id:delete-original-photos-after-import). Wil je een vangnet, dan kan Velcrypt een versleuteld reservekopiebestand maken, beschermd met een reservekopiewachtwoord dat je zelf kiest. Dat bestand wordt versleuteld voordat het de app verlaat, dus zelfs als je het in iCloud Drive met standaardbescherming bewaart, slaat Apple alleen versleutelde tekst op.
 

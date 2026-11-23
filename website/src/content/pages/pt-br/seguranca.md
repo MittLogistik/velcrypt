@@ -10,19 +10,19 @@ keyFacts:
   - "Cada cofre tem sua própria chave mestra aleatória de 256 bits; as chaves de cada arquivo são derivadas com HKDF."
   - "Os arquivos são criptografados com AES-256-GCM via Apple CryptoKit, além da Proteção de Dados do iOS (classe de proteção completa)."
   - "Um padrão desconhecido abre um cofre vazio — sem lista de cofres, sem mensagem de “padrão incorreto”."
-  - "Sem rede, sem conta, sem análises sobre o conteúdo do cofre; os dados do cofre ficam fora dos backups do iCloud e do computador."
+  - "O conteúdo do cofre nunca sai do iPhone; sem conta, sem análises sobre o conteúdo do cofre; os dados do cofre ficam fora dos backups do iCloud e do computador."
   - "Backup opcional: um arquivo .velcrypt criptografado, protegido por uma senha de backup que você escolhe."
   - "O Velcrypt ainda não passou por uma auditoria de segurança independente."
 primaryKeyword: "segurança velcrypt"
 keywords: ["criptografia cofre de fotos iphone", "como funciona a criptografia do velcrypt", "cofre de fotos aes-256-gcm", "bloqueio por padrão pbkdf2", "modelo de ameaças cofre de fotos", "app cofre com negação plausível"]
 datePublished: 2026-10-21
-dateModified: 2026-10-22
+dateModified: 2026-11-23
 schemaType: WebPage
 order: 1
 related: [encryption, pattern-lock, hidden-vaults, aes-256-encryption-explained, plausible-deniability-explained, forgot-vault-pattern]
 faq:
   - q: "O Velcrypt consegue ver ou recuperar minhas fotos?"
-    a: "Não. O Velcrypt não tem servidores, nem sistema de contas, nem cópia das suas chaves. Seu padrão nunca é armazenado, então ninguém no Velcrypt consegue abrir, redefinir ou recuperar um cofre."
+    a: "Não. O conteúdo do cofre nunca é enviado, não há sistema de contas e não existe cópia das suas chaves fora do seu iPhone. Seu padrão nunca é armazenado, então ninguém no Velcrypt consegue abrir, redefinir ou recuperar um cofre."
   - q: "O que acontece se alguém desenhar o padrão errado no Velcrypt?"
     a: "Um padrão que o Velcrypt nunca viu simplesmente abre um cofre novo e vazio. Não aparece mensagem de erro nem nada que indique à pessoa se existem outros cofres."
   - q: "A criptografia do Velcrypt é a mesma criptografia nativa do iPhone?"
@@ -39,7 +39,7 @@ Esta página explica, em linguagem simples, o que acontece com suas fotos, víde
 
 O Velcrypt é um app para iPhone que guarda arquivos privados em cofres criptografados no próprio aparelho. Você abre um cofre desenhando um padrão em uma grade de 5×5 pontos. Esse padrão nunca é salvo em lugar nenhum. Em vez disso, ele passa por uma função lenta de derivação de chave, que gera uma chave — e é essa chave que protege o conteúdo do cofre.
 
-Tudo acontece no próprio iPhone. O Velcrypt não tem conta, nem servidores, nem etapa de envio, então não existe cópia do seu cofre, nem das suas chaves, em nenhum outro lugar. Essa é a origem da sua força e também a sua principal limitação: se você esquecer o padrão, o cofre não pode ser recuperado, e se perder o celular, só recupera os cofres dos quais tiver criado um backup criptografado.
+Tudo acontece no próprio iPhone. O Velcrypt não tem conta, nem armazenamento na nuvem, nem etapa de envio, então não existe cópia do seu cofre, nem das suas chaves, em nenhum outro lugar. Essa é a origem da sua força e também a sua principal limitação: se você esquecer o padrão, o cofre não pode ser recuperado, e se perder o celular, só recupera os cofres dos quais tiver criado um backup criptografado.
 
 ## Do padrão à chave
 
@@ -89,9 +89,9 @@ O Velcrypt bloqueia automaticamente quando vai para segundo plano, depois de um 
 
 Não há desbloqueio por Face ID ou Touch ID, por escolha de design. Um rosto ou um dedo pode ser usado sem o seu consentimento — enquanto você dorme ou sob pressão. Um padrão existe apenas na sua memória.
 
-## Sem rede, sem conta, sem backups automáticos
+## Cofre offline, sem conta, sem backups automáticos
 
-O Velcrypt funciona totalmente offline. Não há cadastro, endereço de e-mail, servidor nem envio do conteúdo do cofre, e nenhuma análise é coletada sobre o que você guarda. A página [offline e sem conta](id:offline-no-account) mostra o que isso significa na prática.
+O cofre funciona totalmente offline. Não há cadastro, endereço de e-mail, armazenamento na nuvem nem envio do conteúdo do cofre, e nenhuma análise é coletada sobre o que você guarda. O app só se conecta à internet para compras opcionais no app, que ele processa pela App Store da Apple e pela RevenueCat; esse tráfego nunca contém conteúdo do cofre, padrões ou chaves. A página [offline e sem conta](id:offline-no-account) mostra o que isso significa na prática, e a [política de privacidade](id:privacy) lista exatamente quais dados de compra são tratados.
 
 Os dados do cofre também ficam **fora dos backups do iCloud e do computador (Finder)**. Isso mantém seus arquivos criptografados longe dos servidores da Apple e de qualquer computador com o qual você sincronize, mas tem uma consequência real: se o seu iPhone for perdido, quebrar ou for redefinido, os cofres vão junto.
 

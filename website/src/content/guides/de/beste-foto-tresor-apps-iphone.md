@@ -20,7 +20,7 @@ keywords:
   - "keepsafe alternativen"
   - "app zum fotos verstecken iphone"
 datePublished: 2026-10-21
-dateModified: 2026-10-22
+dateModified: 2026-11-23
 summary: "Sieben Kriterien für die Wahl eines Foto-Tresors und ein ehrlicher Blick auf Apples Werkzeuge, Keepsafe, Private Photo Vault, Rechner-Tresore und Velcrypt."
 category: choosing
 order: 20
@@ -115,7 +115,7 @@ Uns ist kein weit verbreiteter, aktiv gepflegter Open-Source-Foto-Tresor im iOS 
 
 ## Velcrypt
 
-Velcrypt ist eine native iPhone-App, die Fotos, Videos und Dokumente in verschlüsselten Tresoren auf dem Gerät speichert. Du entsperrst einen Tresor, indem du ein Muster auf ein 5×5-Raster zeichnest ([Mustersperre](id:pattern-lock)). Jedes Muster öffnet einen eigenen Tresor, und ein unbekanntes Muster öffnet einfach einen leeren – die App verrät also nie, wie viele Tresore es gibt ([versteckte Tresore](id:hidden-vaults)). Dateien werden mit AES-256-GCM verschlüsselt, mit Schlüsseln, die aus dem Muster abgeleitet werden ([Verschlüsselung](id:encryption)). Es gibt kein Konto, keinen Server und keinen Upload ([offline, ohne Konto](id:offline-no-account)). Die kostenlose Version hat einen Tresor mit bis zu 50 Objekten; Premium bringt unbegrenzte Objekte, mehr Tresore und alternative App-Symbole (siehe [Preise](id:pricing)).
+Velcrypt ist eine native iPhone-App, die Fotos, Videos und Dokumente in verschlüsselten Tresoren auf dem Gerät speichert. Du entsperrst einen Tresor, indem du ein Muster auf ein 5×5-Raster zeichnest ([Mustersperre](id:pattern-lock)). Jedes Muster öffnet einen eigenen Tresor, und ein unbekanntes Muster öffnet einfach einen leeren – die App verrät also nie, wie viele Tresore es gibt ([versteckte Tresore](id:hidden-vaults)). Dateien werden mit AES-256-GCM verschlüsselt, mit Schlüsseln, die aus dem Muster abgeleitet werden ([Verschlüsselung](id:encryption)). Es gibt kein Konto, keine Cloud und keinen Upload ([offline, ohne Konto](id:offline-no-account)). Die kostenlose Version hat einen Tresor mit bis zu 50 Objekten; Premium bringt unbegrenzte Objekte, mehr Tresore und alternative App-Symbole (siehe [Preise](id:pricing)).
 
 Ihre Grenzen sind gewollt, aber real:
 

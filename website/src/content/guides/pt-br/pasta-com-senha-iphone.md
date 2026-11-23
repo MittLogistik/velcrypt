@@ -14,7 +14,7 @@ keyFacts:
 primaryKeyword: "pasta com senha iphone"
 keywords: ["bloquear app arquivos iphone", "colocar senha em pasta iphone", "bloquear pasta iphone", "proteger arquivos com senha iphone", "pasta segura iphone", "esconder arquivos iphone"]
 datePublished: 2026-10-21
-dateModified: 2026-10-21
+dateModified: 2026-11-23
 summary: "O que o app Arquivos consegue e não consegue bloquear, e as formas práticas de proteger uma pasta de documentos no iPhone."
 category: hiding
 order: 6
@@ -109,6 +109,6 @@ Para documentos de identidade e registros de saúde em especial, o caso de uso s
 
 ## Onde o Velcrypt se encaixa
 
-O Velcrypt guarda [documentos privados](id:private-documents) nos mesmos cofres criptografados que fotos e vídeos. Você os importa do app Arquivos, e eles são criptografados no aparelho com AES-256-GCM, com chaves derivadas do seu padrão de desbloqueio. Não há conta e nada vai para um servidor; a página sobre [armazenamento offline e sem conta](id:offline-no-account) explica o que isso significa na prática.
+O Velcrypt guarda [documentos privados](id:private-documents) nos mesmos cofres criptografados que fotos e vídeos. Você os importa do app Arquivos, e eles são criptografados no aparelho com AES-256-GCM, com chaves derivadas do seu padrão de desbloqueio. Não há conta e nenhum conteúdo do cofre vai para um servidor; a página sobre [armazenamento offline e sem conta](id:offline-no-account) explica o que isso significa na prática.
 
 Como os dados do cofre ficam fora dos backups do iCloud e do computador, mantenha uma cópia independente de qualquer documento que você não pode perder, guardada num lugar de confiança. Se o celular for perdido ou o padrão esquecido, ninguém consegue abrir o cofre, nem o Velcrypt.

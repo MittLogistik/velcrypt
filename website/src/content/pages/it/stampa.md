@@ -14,7 +14,7 @@ keyFacts:
 primaryKeyword: "velcrypt press kit"
 keywords: ["logo velcrypt", "velcrypt cartella stampa", "scheda informativa velcrypt", "colori brand velcrypt"]
 datePublished: 2026-10-21
-dateModified: 2026-10-22
+dateModified: 2026-11-23
 schemaType: WebPage
 order: 8
 related: [about, security, features, pricing]
@@ -37,7 +37,7 @@ Velcrypt è un’app per iPhone dedicata a foto, video e documenti privati. I fi
 
 ### 100 parole
 
-Velcrypt è un’app nativa per iPhone che conserva foto, video e documenti privati in casseforti cifrate sul dispositivo. Invece di Face ID o di un PIN, apri una cassaforte disegnando una sequenza su una griglia di 5×5 punti: un segreto che esiste solo nella tua memoria. Ogni sequenza è una cassaforte a sé, e una sequenza mai vista dall’app ne apre una vuota, quindi nulla rivela quante casseforti esistono. I file sono cifrati con AES-256-GCM tramite Apple CryptoKit. Non ci sono account, server né tracciamento dei contenuti. Velcrypt ha una versione gratuita e un upgrade Premium facoltativo.
+Velcrypt è un’app nativa per iPhone che conserva foto, video e documenti privati in casseforti cifrate sul dispositivo. Invece di Face ID o di un PIN, apri una cassaforte disegnando una sequenza su una griglia di 5×5 punti: un segreto che esiste solo nella tua memoria. Ogni sequenza è una cassaforte a sé, e una sequenza mai vista dall’app ne apre una vuota, quindi nulla rivela quante casseforti esistono. I file sono cifrati con AES-256-GCM tramite Apple CryptoKit. Non ci sono account, cloud né tracciamento dei contenuti. Velcrypt ha una versione gratuita e un upgrade Premium facoltativo.
 
 ## Scheda informativa
 
@@ -51,7 +51,7 @@ Velcrypt è un’app nativa per iPhone che conserva foto, video e documenti priv
 | Sblocco | Sequenza su una griglia di 5×5 punti; niente Face ID né Touch ID per scelta |
 | Casseforti | Ogni sequenza è una cassaforte a sé; nessun elenco di casseforti |
 | Cifratura | AES-256-GCM (Apple CryptoKit); derivazione delle chiavi con PBKDF2-HMAC-SHA512 |
-| Dati | 100% sul dispositivo; nessun account, nessuna sincronizzazione cloud, nessuna pubblicità |
+| Dati | Contenuti delle casseforti 100% sul dispositivo; nessun account, nessuna sincronizzazione cloud, nessuna pubblicità; rete solo per gli acquisti in-app (App Store, RevenueCat) |
 | Backup | Backup cifrato gratuito in un file .velcrypt protetto da password |
 | Editore | Swedish Treats AB, Svezia |
 | Sequenza di emergenza | Sì (Premium): apre una cassaforte esca ed elimina definitivamente le altre casseforti |
@@ -85,7 +85,7 @@ Alcuni punti per una copertura accurata:
 
 - Velcrypt **non** è stato sottoposto a un audit indipendente. Non descriverlo come verificato da un audit.
 - Il backup cifrato è disponibile e gratuito. La sequenza di emergenza è disponibile con il Premium; descrivila come una funzione per la sicurezza personale, non come un modo per aggirare controlli di polizia o di frontiera.
-- Velcrypt non può recuperare sequenze dimenticate: è una conseguenza voluta dell’assenza di account e server.
+- Velcrypt non può recuperare sequenze dimenticate: è una conseguenza voluta dell’assenza di account e cloud.
 - Non ci sono ancora articoli da citare e non pubblichiamo numeri di utenti né valutazioni.
 
 Leggi [chi siamo](id:about) per i principi alla base dell’app e i [prezzi](id:pricing) per sapere cosa include il Premium.

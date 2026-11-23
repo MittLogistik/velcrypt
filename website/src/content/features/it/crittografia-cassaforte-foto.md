@@ -14,7 +14,7 @@ keyFacts:
 primaryKeyword: "cassaforte foto crittografata iphone"
 keywords: ["crittografia aes-256-gcm foto", "app foto cifrate iphone", "pbkdf2 app cassaforte", "come viene cifrata la mia cassaforte", "cifratura autenticata spiegata"]
 datePublished: 2026-10-21
-dateModified: 2026-10-22
+dateModified: 2026-11-23
 summary: "AES-256-GCM per ogni file, chiavi derivate dalla sequenza con PBKDF2-HMAC-SHA512 e HKDF, più la Protezione dati di iOS."
 status: available
 schemaType: WebPage
@@ -26,7 +26,7 @@ faq:
   - q: "La mia sequenza viene salvata sul telefono?"
     a: "La sequenza non viene usata direttamente come chiave. Viene rafforzata con PBKDF2-HMAC-SHA512 con almeno 600.000 iterazioni e un salt per dispositivo, e il risultato serve a sbloccare la chiave principale della cassaforte."
   - q: "Velcrypt può decifrare i miei file?"
-    a: "No. Velcrypt non ha server e nessuna copia delle tue chiavi. Le chiavi possono essere ricostruite solo sul tuo telefono a partire dalla sequenza, ed è anche per questo che una sequenza dimenticata non si può reimpostare."
+    a: "No. Velcrypt non ha alcun server che conservi la tua cassaforte e nessuna copia delle tue chiavi. Le chiavi possono essere ricostruite solo sul tuo telefono a partire dalla sequenza, ed è anche per questo che una sequenza dimenticata non si può reimpostare."
   - q: "Perché si usa anche la Protezione dati di iOS?"
     a: "Aggiunge un livello indipendente. I file usano la classe di protezione completa, quindi iOS li mantiene cifrati con chiavi legate al codice del dispositivo mentre il telefono è bloccato, oltre alla cifratura di Velcrypt."
 ---
@@ -70,7 +70,7 @@ I due livelli sono indipendenti. Anche se uno venisse in qualche modo aggirato, 
 
 ## Perché le chiavi non esistono da nessun'altra parte
 
-Velcrypt funziona [completamente offline e senza account](id:offline-no-account). Non ci sono server, né caricamenti, né copie delle tue chiavi fuori dal telefono. Questo approccio elimina un'intera categoria di rischi: non c'è un database da violare né un dipendente dell'azienda in grado di decifrare i tuoi file.
+La cassaforte di Velcrypt è [offline e senza account](id:offline-no-account). Non c’è cloud, né caricamento, né copia delle tue chiavi fuori dal telefono. Questo approccio elimina un'intera categoria di rischi: non c'è un database da violare né un dipendente dell'azienda in grado di decifrare i tuoi file.
 
 Ha anche un costo. Poiché le chiavi esistono solo sul dispositivo e solo attraverso la tua sequenza, nessuno può recuperare una cassaforte se dimentichi la sequenza o perdi il telefono. Per proteggerti dalla perdita del telefono puoi creare un backup cifrato in Impostazioni → Backup, protetto da una password del backup che, se dimenticata, non si può recuperare.
 

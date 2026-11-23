@@ -14,7 +14,7 @@ keyFacts:
 primaryKeyword: "alternativa a keepsafe"
 keywords: ["alternativa a keepsafe iphone", "apps como keepsafe", "dejar keepsafe", "sustituto de keepsafe", "bóveda de fotos sin cuenta"]
 datePublished: 2026-10-21
-dateModified: 2026-10-22
+dateModified: 2026-11-23
 summary: "Por qué la gente busca una alternativa a Keepsafe, qué revisar en cualquier bóveda de fotos y cómo trasladar tus fotos sin dejar copias."
 competitor: "Keepsafe"
 lastChecked: "octubre de 2026"
@@ -68,7 +68,7 @@ Una bóveda de fotos es una app que guarda las fotos y vídeos que eliges separa
 
 <!-- TODO verify -->
 
-**Velcrypt** lo guarda todo en el iPhone, sin cuenta y sin servidores. Desbloqueas dibujando un patrón en una cuadrícula de 5×5, y cada patrón abre su propia bóveda; un patrón desconocido abre una vacía, lo que te da [negación plausible](id:plausible-deniability-explained). Los archivos se cifran con AES-256-GCM. La contrapartida honesta: los datos de las bóvedas no se incluyen en las copias de iCloud ni del ordenador, así que, sin una copia de seguridad cifrada creada por ti, perder el teléfono no tiene vuelta atrás, y un patrón olvidado nunca la tiene. La [comparativa directa con Keepsafe](id:velcrypt-vs-keepsafe) pone las dos frente a frente.
+**Velcrypt** lo guarda todo en el iPhone, sin cuenta y sin nube. Desbloqueas dibujando un patrón en una cuadrícula de 5×5, y cada patrón abre su propia bóveda; un patrón desconocido abre una vacía, lo que te da [negación plausible](id:plausible-deniability-explained). Los archivos se cifran con AES-256-GCM. La contrapartida honesta: los datos de las bóvedas no se incluyen en las copias de iCloud ni del ordenador, así que, sin una copia de seguridad cifrada creada por ti, perder el teléfono no tiene vuelta atrás, y un patrón olvidado nunca la tiene. La [comparativa directa con Keepsafe](id:velcrypt-vs-keepsafe) pone las dos frente a frente.
 
 **Las opciones integradas de Apple** no cuestan nada. El [álbum Oculto](id:velcrypt-vs-iphone-hidden-album) es fácil y se sincroniza, pero se abre con el código del dispositivo. Las [notas bloqueadas](id:velcrypt-vs-apple-notes-locked-notes) sirven para unas pocas imágenes o escaneos sensibles.
 

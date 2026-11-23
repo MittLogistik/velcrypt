@@ -14,7 +14,7 @@ keyFacts:
 primaryKeyword: "hide photos iphone app"
 keywords: ["encrypted photo vault iphone", "private photo album app", "hide pictures iphone", "lock photos app", "secret photo vault"]
 datePublished: 2026-10-21
-dateModified: 2026-10-22
+dateModified: 2026-11-23
 summary: "Import photos as encrypted copies, clear the originals and Recently Deleted, then browse them in albums with zoom and swipe."
 status: available
 schemaType: WebPage
@@ -28,7 +28,7 @@ faq:
   - q: "Is a photo in Velcrypt different from a photo in the Hidden album?"
     a: "Yes. The Hidden album is still part of your Photos library and can sync through iCloud Photos. A photo in Velcrypt is encrypted with keys derived from your pattern and is not included in iCloud or computer backups."
   - q: "Does Velcrypt upload my photos anywhere?"
-    a: "No. Velcrypt has no servers and no account. Imported photos are encrypted and stored only on your iPhone."
+    a: "No. Velcrypt has no cloud and no account. Imported photos are encrypted and stored only on your iPhone."
 ---
 
 Your camera roll is the most visited place on your phone. Anyone who borrows it to look at one picture can scroll past it to everything else. Moving private photos into Velcrypt takes them out of that scroll and puts them behind a pattern and encryption.

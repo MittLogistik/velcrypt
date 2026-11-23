@@ -14,7 +14,7 @@ keyFacts:
 primaryKeyword: "keepsafe 대안"
 keywords: ["keepsafe 대체 앱", "keepsafe 같은 앱", "keepsafe에서 옮기기", "아이폰 사진 숨기기 앱 추천", "계정 없는 사진 금고"]
 datePublished: 2026-10-21
-dateModified: 2026-10-22
+dateModified: 2026-11-23
 summary: "Keepsafe 대안을 찾는 이유, 사진 금고에서 확인할 점, 사본을 남기지 않고 사진을 옮기는 방법을 정리했습니다."
 competitor: "Keepsafe"
 lastChecked: "2026년 10월"
@@ -68,7 +68,7 @@ Keepsafe는 가장 잘 알려진 사진 금고 앱 중 하나이며, 만족하�
 
 <!-- TODO verify -->
 
-**Velcrypt**는 계정도 서버도 없이 모든 것을 iPhone에 보관합니다. 5×5 격자에 패턴을 그려 잠금을 해제하고, 패턴마다 각각의 금고가 열립니다. 모르는 패턴은 빈 금고를 열기 때문에 [그럴듯한 부인 가능성](id:plausible-deniability-explained)이 생깁니다. 파일은 AES-256-GCM으로 암호화됩니다. 솔직한 대가도 있습니다. 금고 데이터는 iCloud 및 컴퓨터 백업에 포함되지 않으므로, 직접 암호화 백업을 만들어 두지 않으면 휴대폰을 잃어버렸을 때 되돌릴 수 없습니다. 잊어버린 패턴은 복구할 수 없습니다. [Keepsafe와의 직접 비교](id:velcrypt-vs-keepsafe)에서 둘을 나란히 볼 수 있습니다.
+**Velcrypt**는 계정도 클라우드도 없이 모든 것을 iPhone에 보관합니다. 5×5 격자에 패턴을 그려 잠금을 해제하고, 패턴마다 각각의 금고가 열립니다. 모르는 패턴은 빈 금고를 열기 때문에 [그럴듯한 부인 가능성](id:plausible-deniability-explained)이 생깁니다. 파일은 AES-256-GCM으로 암호화됩니다. 솔직한 대가도 있습니다. 금고 데이터는 iCloud 및 컴퓨터 백업에 포함되지 않으므로, 직접 암호화 백업을 만들어 두지 않으면 휴대폰을 잃어버렸을 때 되돌릴 수 없습니다. 잊어버린 패턴은 복구할 수 없습니다. [Keepsafe와의 직접 비교](id:velcrypt-vs-keepsafe)에서 둘을 나란히 볼 수 있습니다.
 
 **Apple 기본 기능**은 비용이 들지 않습니다. [가려진 항목 앨범](id:velcrypt-vs-iphone-hidden-album)은 쉽고 동기화되지만 기기 암호로 열립니다. [잠긴 메모](id:velcrypt-vs-apple-notes-locked-notes)는 민감한 이미지나 스캔본 몇 개를 보관하기에 적합합니다.
 

@@ -14,7 +14,7 @@ keyFacts:
 primaryKeyword: "velcrypt vs keepsafe"
 keywords: ["keepsafe vs velcrypt", "keepsafe vergleich", "keepsafe foto tresor alternative", "foto tresor ohne konto", "keepsafe cloud backup"]
 datePublished: 2026-10-21
-dateModified: 2026-10-22
+dateModified: 2026-11-23
 summary: "Rein lokaler Tresor ohne Konto gegen kontobasierten Tresor mit Cloud-Backup. Wo welcher passt – direkt nebeneinander."
 competitor: "Keepsafe"
 lastChecked: "Oktober 2026"
@@ -65,7 +65,7 @@ Keiner der beiden Ansätze ist grundsätzlich besser. Der eine tauscht Komfort g
 
 Ein Konto ist eine Komfortfunktion. Es erlaubt einer App, deinen Tresor auf einem neuen iPhone wiederherzustellen und geräteübergreifend zu synchronisieren. Es bedeutet aber auch, dass ein Unternehmen eine Kennung von dir hat – und wenn du das Cloud-Backup nutzt, liegt eine Kopie deiner Dateien auf Servern, die du nicht kontrollierst, geschützt durch die Verschlüsselung und Zugriffsregeln dieses Dienstes.
 
-Velcrypt nimmt die Gegenposition ein. Es gibt keine Registrierung, keine E-Mail und keinen Server, wie unter [offline, ohne Konto](id:offline-no-account) erklärt. Tresordaten sind von iCloud- und Finder-Backups ausgeschlossen. Die ehrliche Konsequenz: Ohne ein verschlüsseltes Backup, das du selbst erstellt hast, kann sie niemand für dich wiederherstellen – nicht Apple, nicht Velcrypt, nicht du. Wenn dich das beunruhigt, lies [Tresormuster vergessen](id:forgot-vault-pattern), bevor du dich entscheidest.
+Velcrypt nimmt die Gegenposition ein. Es gibt keine Registrierung, keine E-Mail und keine Cloud, wie unter [offline, ohne Konto](id:offline-no-account) erklärt. Tresordaten sind von iCloud- und Finder-Backups ausgeschlossen. Die ehrliche Konsequenz: Ohne ein verschlüsseltes Backup, das du selbst erstellt hast, kann sie niemand für dich wiederherstellen – nicht Apple, nicht Velcrypt, nicht du. Wenn dich das beunruhigt, lies [Tresormuster vergessen](id:forgot-vault-pattern), bevor du dich entscheidest.
 
 ## Entsperren: Muster statt PIN und Biometrie
 
@@ -95,7 +95,7 @@ Bei Velcrypt ist das Prinzip Teil der Architektur statt ein Zusatz. Jedes Muster
 ## Wann Velcrypt besser passen kann
 
 - **Du willst kein Konto.** Nichts verknüpft deinen Tresor mit einer E-Mail-Adresse oder Identität.
-- **Nichts soll das iPhone verlassen.** Keine Uploads, keine Server, keine Analyse von Tresorinhalten.
+- **Dein Tresor soll auf dem iPhone bleiben.** Keine Uploads, keine Cloud, keine Analyse von Tresorinhalten.
 - **Du willst Abstreitbarkeit.** Getrennte, nicht aufgelistete Tresore, bei denen ein unbekanntes Muster nichts verrät.
 - **Du willst veröffentlichte Krypto-Details.** Velcrypt dokumentiert seine Algorithmen auf der [Sicherheitsseite](id:security).
 

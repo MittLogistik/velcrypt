@@ -14,7 +14,7 @@ keyFacts:
 primaryKeyword: "faq velcrypt"
 keywords: ["questions velcrypt", "comment fonctionne velcrypt", "faq app coffre-fort photo", "aide motif velcrypt", "sauvegarde velcrypt"]
 datePublished: 2026-10-21
-dateModified: 2026-10-22
+dateModified: 2026-11-23
 schemaType: FAQPage
 order: 3
 related: [security, pricing, support, pattern-lock, forgot-vault-pattern, hidden-vaults]
@@ -85,7 +85,7 @@ faqGroups:
       - q: "Velcrypt envoie-t-il mes photos sur internet ?"
         a: "Non. Velcrypt n’a aucun serveur pour votre contenu. Les fichiers des coffres ne quittent votre iPhone que si vous enregistrez vous-même une sauvegarde chiffrée ou un export, et seulement là où vous les placez."
       - q: "Velcrypt collecte-t-il des données d’analyse ?"
-        a: "Velcrypt ne collecte aucune donnée d’analyse sur le contenu des coffres. Si vous avez choisi de partager les analyses avec les développeurs dans les réglages d’iOS, Apple peut nous transmettre des données de plantage et de diagnostic."
+        a: "Velcrypt ne collecte aucune donnée d’analyse sur le contenu des coffres. Les achats intégrés sont gérés par l’App Store d’Apple et par notre prestataire d’achats RevenueCat, qui nous fournit aussi des statistiques de ventes fondées sur votre historique d’achats et un identifiant anonyme, non associés à votre identité. Si vous avez choisi de partager les analyses avec les développeurs dans les réglages d’iOS, Apple peut nous transmettre des données de plantage et de diagnostic."
       - q: "Les autres peuvent-ils savoir que j’utilise Velcrypt ?"
         a: "L’icône de l’app est visible sur votre écran d’accueil, et des outils d’investigation peuvent révéler que Velcrypt contient des données chiffrées, et en quelle quantité approximative. Velcrypt cache le nombre de coffres et leur contenu, pas sa propre existence."
       - q: "Velcrypt affiche-t-il de la publicité ou vend-il des données ?"

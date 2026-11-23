@@ -14,7 +14,7 @@ keyFacts:
 primaryKeyword: "guardar dni en el iphone de forma segura"
 keywords: ["foto del pasaporte en el iphone es seguro", "ocultar fotos médicas iphone", "guardar tarjeta sanitaria en el iphone", "documentos privados iphone", "privacidad fotos de recetas"]
 datePublished: 2026-10-21
-dateModified: 2026-10-22
+dateModified: 2026-11-23
 summary: "El pasaporte, la tarjeta del seguro y las fotos médicas merecen algo mejor que el carrete. Dónde se filtran en el iPhone y cómo protegerlos."
 group: sensitive
 schemaType: Article
@@ -59,7 +59,7 @@ El álbum Oculto ayuda a sacar los documentos de la cuadrícula principal y, des
 
 Velcrypt es una bóveda para iPhone para fotos, vídeos y [documentos privados](id:private-documents). Puedes importar PDF y otros archivos desde la app Archivos y fotos desde tu fototeca, y organizarlos en álbumes, por ejemplo «Identidad», «Seguro» y «Salud».
 
-Cada bóveda está protegida con [cifrado AES-256-GCM](id:encryption), con claves derivadas de un patrón que dibujas en una cuadrícula 5×5. No se sube nada: sin cuenta, sin servidor y sin analíticas del contenido de la bóveda. Los documentos de una bóveda no aparecen en la búsqueda de Fotos, en Recuerdos, en los widgets ni en el selector de fotos de otras apps.
+Cada bóveda está protegida con [cifrado AES-256-GCM](id:encryption), con claves derivadas de un patrón que dibujas en una cuadrícula 5×5. No se sube nada: sin cuenta, sin nube y sin analíticas del contenido de la bóveda. Los documentos de una bóveda no aparecen en la búsqueda de Fotos, en Recuerdos, en los widgets ni en el selector de fotos de otras apps.
 
 Cuando necesites enviar un documento, a tu médico o a una oficina de visados, puedes usar la exportación segura para compartir solo ese archivo y luego borrar la copia exportada.
 

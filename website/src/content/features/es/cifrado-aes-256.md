@@ -14,7 +14,7 @@ keyFacts:
 primaryKeyword: "bóveda de fotos cifrada iphone"
 keywords: ["bóveda de fotos aes-256-gcm", "cifrado de fotos iphone", "app bóveda pbkdf2", "cómo se cifra mi bóveda", "cifrado autenticado explicado"]
 datePublished: 2026-10-21
-dateModified: 2026-10-22
+dateModified: 2026-11-23
 summary: "AES-256-GCM por archivo, claves derivadas de tu patrón con PBKDF2-HMAC-SHA512 y HKDF, más la protección de datos de iOS."
 status: available
 schemaType: WebPage
@@ -26,7 +26,7 @@ faq:
   - q: "¿Se guarda mi patrón en el teléfono?"
     a: "Tu patrón no se usa directamente como clave. Se refuerza con PBKDF2-HMAC-SHA512 con al menos 600.000 iteraciones y una sal propia del dispositivo, y el resultado sirve para desbloquear la clave maestra de la bóveda."
   - q: "¿Puede Velcrypt descifrar mis archivos?"
-    a: "No. Velcrypt no tiene servidores ni ninguna copia de tus claves. Las claves solo se pueden reconstruir en tu teléfono a partir de tu patrón, y por eso un patrón olvidado no se puede restablecer."
+    a: "No. Velcrypt no tiene ningún servidor que guarde tu bóveda ni ninguna copia de tus claves. Las claves solo se pueden reconstruir en tu teléfono a partir de tu patrón, y por eso un patrón olvidado no se puede restablecer."
   - q: "¿Por qué se usa además la protección de datos de iOS?"
     a: "Añade una capa independiente. Los archivos usan la clase de protección completa, así que iOS los mantiene cifrados con claves vinculadas al código de tu dispositivo mientras el teléfono está bloqueado, además del cifrado propio de Velcrypt."
 ---
@@ -70,7 +70,7 @@ Las dos capas son independientes. Aunque de algún modo se sorteara una, la otra
 
 ## Por qué no hay claves en ningún otro sitio
 
-Velcrypt funciona [totalmente sin conexión y sin cuenta](id:offline-no-account). No hay servidores, ni subidas, ni ninguna copia de tus claves fuera de tu teléfono. Ese diseño elimina toda una categoría de riesgos: no hay base de datos que vulnerar ni empleado de una empresa que pueda descifrar tus archivos.
+La bóveda de Velcrypt funciona [sin conexión y sin cuenta](id:offline-no-account). No hay nube, ni subidas, ni ninguna copia de tus claves fuera de tu teléfono. Ese diseño elimina toda una categoría de riesgos: no hay base de datos que vulnerar ni empleado de una empresa que pueda descifrar tus archivos.
 
 También tiene un coste. Como las claves solo existen en el dispositivo y solo a través de tu patrón, nadie puede recuperar una bóveda si se olvida el patrón o se pierde el teléfono. La única vía es una copia de seguridad cifrada que tú crees en Ajustes → Copia de seguridad, protegida con su propia contraseña.
 

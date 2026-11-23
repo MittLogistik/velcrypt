@@ -1,22 +1,23 @@
 ---
 pageId: offline-no-account
-title: "Offline Photo Vault with No Account, No Cloud, No Servers"
-description: "Velcrypt works fully on your iPhone: no account, no email, no servers, no uploads and no analytics on vault content. Here is what that means for you."
-h1: "Fully offline, no account"
+title: "Offline Photo Vault with No Account and No Cloud"
+description: "Velcrypt keeps your vault on your iPhone: no account, no email, no cloud, no uploads and no analytics on vault content. Here is what that means for you."
+h1: "Offline vault, no account"
 navTitle: "Offline, no account"
-answer: "Velcrypt runs entirely on your iPhone. There is no account, no sign-up, no email, no server and no upload, and no analytics on what you store. Vault data is also excluded from iCloud and computer backups; a forgotten pattern can’t be recovered, and a lost phone only with an encrypted backup file you made."
+answer: "Velcrypt’s vault runs entirely on your iPhone and works offline. There is no account, no sign-up, no email, no cloud and no upload, and no analytics on what you store. Only optional in-app purchases go online. Vault data is also excluded from iCloud and computer backups; a forgotten pattern can’t be recovered, and a lost phone only with an encrypted backup file you made."
 keyFacts:
   - "No account, sign-up or email address."
-  - "No servers and no uploads; vault files never leave the phone."
+  - "No cloud and no uploads; vault files never leave the phone."
   - "No analytics on vault content."
+  - "The only network traffic is for in-app purchases, via Apple’s App Store and RevenueCat."
   - "Vault data is excluded from iCloud and Finder/iTunes backups."
   - "Optional, free encrypted backup: a .velcrypt file you store where you choose."
   - "Trade-off: no recovery for a forgotten pattern or backup password."
 primaryKeyword: "offline photo vault no account"
 keywords: ["photo vault without account", "private photo app no cloud", "offline vault iphone", "photo vault no sign up", "local only photo vault"]
 datePublished: 2026-10-21
-dateModified: 2026-10-22
-summary: "No account, no servers, no uploads, no content analytics. Everything stays on your iPhone, with an honest trade-off on recovery."
+dateModified: 2026-11-23
+summary: "No account, no cloud, no uploads, no content analytics. Your vault stays on your iPhone, with an honest trade-off on recovery."
 status: available
 schemaType: WebPage
 order: 5
@@ -26,13 +27,15 @@ faq:
     a: "No. There is no sign-up, no login and no email. You open the app and draw a pattern; that is all."
   - q: "Are my vault files backed up to iCloud?"
     a: "No. Vault data is excluded from iCloud and from computer backups made with Finder or iTunes. Your files exist only on your iPhone, unless you create an encrypted backup file yourself."
+  - q: "Does Velcrypt need an internet connection?"
+    a: "No, not for the vault. Unlocking, importing, viewing and backing up all work offline. The app only connects to the internet for optional in-app purchases, through Apple’s App Store and RevenueCat, and that traffic never contains vault content."
   - q: "What happens to my vault if I lose my phone?"
     a: "Unless you made an encrypted backup, the vault is lost with it. Nothing is stored on a server or in an iCloud backup, so neither you nor Velcrypt can restore it. With a backup file, you restore the vault on another iPhone using your backup password."
   - q: "Does Velcrypt offer backups?"
     a: "Yes, as a manual, encrypted backup that is free for everyone. Settings → Backup creates a .velcrypt file for the open vault, protected by a backup password you choose. You save it to Files, iCloud Drive or a computer; Velcrypt never receives it."
 ---
 
-Many vault apps start by asking for your email. Velcrypt does not ask for anything. There is nothing to sign up for, nothing to log into and nothing on a server that could leak, because there is no server. This page explains what that means in practice, including the downside.
+Many vault apps start by asking for your email. Velcrypt does not ask for anything. There is nothing to sign up for, nothing to log into and none of your files on a server that could leak, because your vault never leaves the phone. This page explains what that means in practice, including the downside.
 
 ## What “offline” means in Velcrypt
 
@@ -40,9 +43,11 @@ An offline vault is one that stores and encrypts everything on the device itself
 
 - **No account.** No username, password reset or profile.
 - **No email or phone number.** Velcrypt never asks who you are.
-- **No servers.** There is no Velcrypt cloud that holds your files or keys.
+- **No cloud.** There is no Velcrypt cloud or server that holds your files or keys.
 - **No uploads.** Photos, videos and documents you import stay on your iPhone.
 - **No analytics on vault content.** Nothing about what you store, how many items you have or what they show is collected.
+
+The one exception to “offline” is buying Premium. To show the Premium offer and to complete, check or restore a purchase, the app connects to Apple’s App Store and to RevenueCat, our purchase provider. They receive your Velcrypt purchase history and an anonymous ID, never your vault content, patterns or keys. The [privacy policy](id:privacy) lists exactly what is processed.
 
 Your files are encrypted on the phone with keys derived from your [pattern](id:pattern-lock), as described on the [encryption](id:encryption) page. The keys never exist anywhere else.
 

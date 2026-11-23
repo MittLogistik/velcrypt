@@ -14,7 +14,7 @@ keyFacts:
 primaryKeyword: "versleutelde fotokluis iphone"
 keywords: ["aes-256-gcm fotokluis", "foto's versleutelen iphone", "pbkdf2 kluis app", "hoe wordt mijn kluis versleuteld", "geauthenticeerde versleuteling uitgelegd"]
 datePublished: 2026-10-21
-dateModified: 2026-10-22
+dateModified: 2026-11-23
 summary: "AES-256-GCM per bestand, sleutels uit je patroon via PBKDF2-HMAC-SHA512 en HKDF, plus iOS-gegevensbescherming."
 status: available
 schemaType: WebPage
@@ -26,7 +26,7 @@ faq:
   - q: "Wordt mijn patroon op de telefoon opgeslagen?"
     a: "Je patroon wordt niet rechtstreeks als sleutel gebruikt. Het wordt opgerekt met PBKDF2-HMAC-SHA512 met minstens 600.000 iteraties en een salt per toestel, en het resultaat ontgrendelt de hoofdsleutel van de kluis."
   - q: "Kan Velcrypt mijn versleutelde foto's ontsleutelen?"
-    a: "Nee. Velcrypt heeft geen servers en geen kopie van je sleutels. De sleutels kunnen alleen op je telefoon uit je patroon worden herbouwd. Daarom kan een vergeten patroon ook niet worden gereset."
+    a: "Nee. Velcrypt heeft geen server die je kluis opslaat en geen kopie van je sleutels. De sleutels kunnen alleen op je telefoon uit je patroon worden herbouwd. Daarom kan een vergeten patroon ook niet worden gereset."
   - q: "Waarom wordt ook iOS-gegevensbescherming gebruikt?"
     a: "Het voegt een onafhankelijke laag toe. Bestanden gebruiken de strengste beschermingsklasse (‘complete protection’), dus iOS houdt ze versleuteld met sleutels die aan je toegangscode zijn gekoppeld zolang de telefoon vergrendeld is, bovenop de eigen versleuteling van Velcrypt."
 ---
@@ -70,7 +70,7 @@ De twee lagen zijn onafhankelijk. Zelfs als de ene op de een of andere manier zo
 
 ## Waarom je sleutels nergens anders staan
 
-Velcrypt werkt [volledig offline, zonder account](id:offline-no-account). Er zijn geen servers, geen uploads en geen kopie van je sleutels buiten je telefoon. Dat ontwerp schrapt een hele categorie risico's: er is geen database om te hacken en geen medewerker die je bestanden zou kunnen ontsleutelen.
+De kluis van Velcrypt is [offline, zonder account](id:offline-no-account). Er is geen cloud, geen upload en geen kopie van je sleutels buiten je telefoon. Dat ontwerp schrapt een hele categorie risico's: er is geen database om te hacken en geen medewerker die je bestanden zou kunnen ontsleutelen.
 
 Het heeft ook een prijs. Omdat de sleutels alleen op het toestel en alleen via je patroon bestaan, kan niemand een kluis herstellen als het patroon vergeten is. Raak je de telefoon kwijt, dan helpt alleen een versleuteld back-upbestand dat je zelf hebt gemaakt. Dat bestand is beveiligd met een eigen back-upwachtwoord, dat evenmin te herstellen is.
 

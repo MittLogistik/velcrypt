@@ -14,7 +14,7 @@ keyFacts:
 primaryKeyword: "alternative à keepsafe"
 keywords: ["alternative keepsafe iphone", "apps comme keepsafe", "quitter keepsafe", "remplacer keepsafe", "coffre-fort photo sans compte"]
 datePublished: 2026-10-21
-dateModified: 2026-10-22
+dateModified: 2026-11-23
 summary: "Pourquoi chercher une alternative à Keepsafe, quoi vérifier dans un coffre-fort photo, et comment migrer vos photos sans laisser de copies."
 competitor: "Keepsafe"
 lastChecked: "octobre 2026"
@@ -68,7 +68,7 @@ Un coffre-fort photo est une app qui stocke les photos et vidéos choisies à l�
 
 <!-- TODO verify -->
 
-**Velcrypt** garde tout sur l’iPhone, sans compte et sans serveur. Vous déverrouillez en traçant un motif sur une grille 5×5, et chaque motif ouvre son propre coffre ; un motif inconnu ouvre un coffre vide, ce qui vous offre un [déni plausible](id:plausible-deniability-explained). Les fichiers sont chiffrés en AES-256-GCM. Le compromis, en toute honnêteté : les données des coffres ne sont pas incluses dans les sauvegardes iCloud ou ordinateur ; seule une sauvegarde chiffrée que vous créez vous-même protège contre la perte du téléphone, et un motif oublié est irréversible. Le [comparatif direct avec Keepsafe](id:velcrypt-vs-keepsafe) met les deux côte à côte.
+**Velcrypt** garde tout sur l’iPhone, sans compte et sans cloud. Vous déverrouillez en traçant un motif sur une grille 5×5, et chaque motif ouvre son propre coffre ; un motif inconnu ouvre un coffre vide, ce qui vous offre un [déni plausible](id:plausible-deniability-explained). Les fichiers sont chiffrés en AES-256-GCM. Le compromis, en toute honnêteté : les données des coffres ne sont pas incluses dans les sauvegardes iCloud ou ordinateur ; seule une sauvegarde chiffrée que vous créez vous-même protège contre la perte du téléphone, et un motif oublié est irréversible. Le [comparatif direct avec Keepsafe](id:velcrypt-vs-keepsafe) met les deux côte à côte.
 
 **Les options intégrées d’Apple** ne coûtent rien. L’[album Masqués](id:velcrypt-vs-iphone-hidden-album) est simple et se synchronise, mais s’ouvre avec le code de votre appareil. Les [notes verrouillées](id:velcrypt-vs-apple-notes-locked-notes) conviennent à quelques images ou scans sensibles.
 

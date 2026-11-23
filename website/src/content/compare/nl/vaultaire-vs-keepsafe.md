@@ -4,7 +4,7 @@ title: "Vaultaire vs Keepsafe: welke fotokluis voor iPhone?"
 description: "Vaultaire vs Keepsafe vergeleken: account, ontgrendelen, lok- en dwangkluizen, back-up, herstel en prijs, plus waar Velcrypt past. Neutraal naast elkaar."
 h1: "Vaultaire vs Keepsafe"
 navTitle: "Vaultaire vs Keepsafe"
-answer: "Vaultaire en Keepsafe verbergen allebei foto’s op de iPhone, maar doen dat anders. Vaultaire gebruikt volgens de site een 5×5-patroon, geen account, meerdere verborgen kluizen en een versleutelde iCloud-back-up. Keepsafe gebruikt volgens de vermelding een account, een pincode met Face ID en een optionele Private Cloud. Velcrypt is een derde optie: met patronen zoals Vaultaire, maar zonder cloud of dataverzameling."
+answer: "Vaultaire en Keepsafe verbergen allebei foto’s op de iPhone, maar doen dat anders. Vaultaire gebruikt volgens de site een 5×5-patroon, geen account, meerdere verborgen kluizen en een versleutelde iCloud-back-up. Keepsafe gebruikt volgens de vermelding een account, een pincode met Face ID en een optionele Private Cloud. Velcrypt is een derde optie: met patronen zoals Vaultaire, maar zonder cloud of account."
 keyFacts:
   - "Vaultaire heeft geen account nodig; Keepsafe gebruikt volgens de vermelding een account dat aan een e-mailadres is gekoppeld."
   - "Vaultaire ontgrendelt met een patroon op een raster van 5×5 en heeft bewust geen Face ID; Keepsafe gebruikt een pincode en ondersteunt Face ID."
@@ -14,7 +14,7 @@ keyFacts:
 primaryKeyword: "vaultaire vs keepsafe"
 keywords: ["keepsafe vs vaultaire", "vaultaire review", "vaultaire alternatief", "keepsafe alternatief", "fotokluis vergelijken iphone", "beste fotokluis app iphone"]
 datePublished: 2026-10-31
-dateModified: 2026-10-31
+dateModified: 2026-11-23
 summary: "Twee populaire fotokluizen voor iPhone naast elkaar: account, ontgrendelen, lokkluizen, back-up, herstel en prijs. Plus waar Velcrypt past."
 competitor: "Vaultaire en Keepsafe"
 lastChecked: "oktober 2026"
@@ -41,7 +41,7 @@ Vaultaire en Keepsafe zijn twee van de apps die mensen het vaakst vergelijken al
 
 - **Kies Vaultaire** als je geen account wilt, een patroon in plaats van een pincode, verborgen kluizen, een dwangoptie en een versleutelde iCloud-back-up met herstelzin.
 - **Kies Keepsafe** als je een vertrouwde pincode met Face ID wilt, een cloud via een account, meldingen bij inbraakpogingen of een app die ook op Android werkt.
-- **Overweeg Velcrypt** als je het patroonmodel van Vaultaire prettig vindt, maar niets in de cloud en helemaal geen gegevensverzameling wilt, en je accepteert dat er geen automatische back-up of herstelzin is.
+- **Overweeg Velcrypt** als je het patroonmodel van Vaultaire prettig vindt, maar niets in de cloud en geen analytics op je kluis wilt, en je accepteert dat er geen automatische back-up of herstelzin is.
 
 ## Functies vergeleken
 
@@ -57,7 +57,7 @@ Vaultaire en Keepsafe zijn twee van de apps die mensen het vaakst vergelijken al
 | Synchronisatie tussen apparaten | iPhone en iPad, met Pro | Via account en cloud | Niet aangeboden |
 | Herstel als je het vergeet | Herstelzin van 9 woorden | Verschilt; herstel via het account is mogelijk beschikbaar | Geen |
 | Meldingen bij inbraakpogingen | Niet aangeboden | Aangeboden in premium | Niet aangeboden |
-| Analytics | Standaard aan, uit te zetten, volgens het privacybeleid | Hier niet vermeld; zie het privacylabel | Geen; 'Geen gegevens verzameld' |
+| Analytics | Standaard aan, uit te zetten, volgens het privacybeleid | Hier niet vermeld; zie het privacylabel | Geen op kluisinhoud; privacylabel 'Gegevens die niet aan jou zijn gekoppeld: Aankopen' <!-- TODO verify iOS label --> |
 | Gratis versie | Tot 3 kluizen, 100 foto’s en 10 video’s | Gratis versie met beperkingen | 1 kluis, tot 50 onderdelen |
 | Betaalde abonnementen (USD) | $ 1,99 per week, $ 5,99 per maand, $ 19,99 per jaar (7 dagen proef), $ 39,99 levenslang, gezinsabonnementen | Premiumabonnement | $ 1,99 per week, $ 19,99 per jaar (3 dagen proef), $ 39,99 levenslang (zie [prijzen](id:pricing)) |
 | Platforms | iPhone en iPad (iOS 17+) | iOS en Android | iPhone (iOS 17+) |
@@ -72,7 +72,7 @@ Keepsafe is rond een account gebouwd. Volgens de App Store-vermelding meld je je
 
 Vaultaire kiest bij accounts de andere kant: je hoeft je niet te registreren, en het patroon zelf is de sleutel. Toch biedt het wel een cloud. Volgens de website zit een versleutelde back-up naar je eigen iCloud in de gratis versie en staat die standaard aan, en met een herstelzin van 9 woorden kun je een kluis terugzetten als je het patroon vergeet. De bestanden worden op de telefoon versleuteld voordat ze die verlaten.
 
-Velcrypt gaat in dezelfde richting nog een stap verder. Er is geen account en geen enkele cloud, kluisgegevens zijn uitgesloten van iCloud- en computerback-ups, en de app doet geen netwerkverzoeken. De afweging is echt: verlies je de telefoon of vergeet je het patroon, dan kan niemand de kluis terugzetten, tenzij je zelf een versleuteld back-upbestand hebt gemaakt via Instellingen → Back-up. De details staan op [offline, zonder account](id:offline-no-account).
+Velcrypt gaat in dezelfde richting nog een stap verder. Er is geen account en geen enkele cloud, kluisgegevens zijn uitgesloten van iCloud- en computerback-ups, en kluisinhoud verlaat de telefoon nooit; de app gaat alleen online voor in-app-aankopen. De afweging is echt: verlies je de telefoon of vergeet je het patroon, dan kan niemand de kluis terugzetten, tenzij je zelf een versleuteld back-upbestand hebt gemaakt via Instellingen → Back-up. De details staan op [offline, zonder account](id:offline-no-account).
 
 ## Ontgrendelen: patroon tegenover pincode en Face ID
 
@@ -121,8 +121,8 @@ Vaultaire en Velcrypt kosten in de Amerikaanse App Store allebei $ 1,99 per week
 
 ## Wanneer Velcrypt misschien beter bij je past
 
-- **Je wilt dat niets de telefoon verlaat.** Geen cloud, geen synchronisatie, geen netwerkverzoeken en geen analytics.
-- **Je wilt een app die geen gegevens verzamelt.** Het privacylabel van Velcrypt in de App Store is 'Geen gegevens verzameld'.
+- **Je wilt dat je kluis op de telefoon blijft.** Geen cloud, geen synchronisatie en geen analytics op kluisinhoud; het enige netwerkverkeer is voor in-app-aankopen.
+- **Je wilt een app die bijna geen gegevens verzamelt.** Het privacylabel van Velcrypt in de App Store vermeldt alleen 'Gegevens die niet aan jou zijn gekoppeld: Aankopen'. <!-- TODO verify iOS label -->
 - **Je wilt een definitieve noodwissing.** Niemand kan de verwijderde kluizen terugzetten, ook jij niet, tenzij je een back-upbestand hebt bewaard.
 - **Je vindt het patroonmodel van Vaultaire prettig**, maar niet de cloud die erbij hoort.
 

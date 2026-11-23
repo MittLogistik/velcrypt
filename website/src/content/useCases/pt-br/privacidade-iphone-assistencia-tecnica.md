@@ -14,7 +14,7 @@ keyFacts:
 primaryKeyword: "assistência técnica pode ver minhas fotos"
 keywords: ["esconder fotos antes de mandar o celular para o conserto", "técnico pode ver minhas fotos", "dar a senha do iphone na assistência", "proteger dados no conserto do iphone", "privacidade no conserto do celular"]
 datePublished: 2026-10-21
-dateModified: 2026-10-22
+dateModified: 2026-11-23
 summary: "O que um técnico poderia acessar no seu iPhone, como se preparar e por que um plano de backup do cofre importa antes de entregar o aparelho."
 group: everyday
 schemaType: Article
@@ -65,7 +65,7 @@ As fotos importadas são cópias, então lembre-se de [apagar os originais](id:d
 
 ## A contrapartida honesta: backups
 
-Aqui está o que você precisa pesar com cuidado. Os dados do cofre do Velcrypt ficam **fora dos backups do iCloud e do computador**. Isso é intencional — nada sai do seu aparelho —, mas significa que:
+Aqui está o que você precisa pesar com cuidado. Os dados do cofre do Velcrypt ficam **fora dos backups do iCloud e do computador**. Isso é intencional — nada do cofre sai do seu aparelho —, mas significa que:
 
 - Se o conserto terminar com um iPhone apagado ou trocado, o seu cofre não pode ser restaurado, nem por você nem pelo Velcrypt.
 - A saída é o backup criptografado do Velcrypt: antes de entregar o celular, abra cada cofre, vá em Ajustes → Backup e salve o arquivo no iCloud Drive ou em um computador. Depois do reparo, restaure-o com a senha de backup.

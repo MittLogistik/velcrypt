@@ -13,7 +13,7 @@ keyFacts:
 primaryKeyword: "foto iphone compaiono su ipad"
 keywords: ["bloccare sincronizzazione foto ipad famiglia", "foto con id apple condiviso", "privacy libreria foto condivisa icloud", "separare foto icloud in famiglia", "foto che compaiono su un altro dispositivo"]
 datePublished: 2026-10-21
-dateModified: 2026-10-22
+dateModified: 2026-11-23
 summary: "Perché le foto dell'iPhone compaiono sull'iPad o sul Mac di famiglia, come sbrogliare account e librerie condivisi e dove tenere le foto private."
 group: everyday
 schemaType: Article
@@ -64,7 +64,7 @@ Foto di iCloud è cifrato, ma per impostazione predefinita le chiavi le ha Apple
 
 ## Come ti aiuta Velcrypt
 
-Velcrypt segue una strada diversa: conserva foto, video e documenti privati in una cassaforte cifrata solo sul tuo iPhone. Non ci sono [account, server né sincronizzazione](id:offline-no-account), quindi nulla di ciò che metti in una cassaforte può comparire sull'iPad di famiglia, sul Mac o in una Libreria condivisa.
+Velcrypt segue una strada diversa: conserva foto, video e documenti privati in una cassaforte cifrata solo sul tuo iPhone. Non ci sono [account, cloud né sincronizzazione](id:offline-no-account), quindi nulla di ciò che metti in una cassaforte può comparire sull'iPad di famiglia, sul Mac o in una Libreria condivisa.
 
 Importare copia una foto nella cassaforte. Per toglierla da tutti i dispositivi sincronizzati, [elimina l'originale](id:delete-original-photos-after-import) da Foto e svuota «Eliminati di recente»; con Foto di iCloud attivo, l'eliminazione si sincronizza anche sugli altri dispositivi. La cassaforte si apre con una sequenza su una griglia 5×5, non con il codice del dispositivo o Face ID.
 

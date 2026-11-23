@@ -4,7 +4,7 @@ title: "Vaultaire vs Keepsafe : quel coffre-fort photo sur iPhone ?"
 description: "Vaultaire vs Keepsafe : compte, déverrouillage, coffres leurres et de contrainte, sauvegarde, récupération et prix, et où se situe Velcrypt."
 h1: "Vaultaire vs Keepsafe"
 navTitle: "Vaultaire vs Keepsafe"
-answer: "Vaultaire et Keepsafe masquent des photos sur iPhone, avec des approches différentes. Vaultaire, d’après son site, utilise un schéma 5×5, sans compte, plusieurs coffres cachés et une sauvegarde iCloud chiffrée. Keepsafe, d’après sa fiche, utilise un compte, un code PIN avec Face ID et un Private Cloud facultatif. Velcrypt est une troisième voie : à schéma comme Vaultaire, mais sans cloud ni collecte de données."
+answer: "Vaultaire et Keepsafe masquent des photos sur iPhone, avec des approches différentes. Vaultaire, d’après son site, utilise un schéma 5×5, sans compte, plusieurs coffres cachés et une sauvegarde iCloud chiffrée. Keepsafe, d’après sa fiche, utilise un compte, un code PIN avec Face ID et un Private Cloud facultatif. Velcrypt est une troisième voie : à schéma comme Vaultaire, mais sans cloud ni compte."
 keyFacts:
   - "Vaultaire ne demande aucun compte ; Keepsafe utilise un compte lié à une adresse e-mail, d’après sa fiche."
   - "Vaultaire se déverrouille avec un schéma sur une grille 5×5 et n’a volontairement pas Face ID ; Keepsafe utilise un code PIN et prend en charge Face ID."
@@ -14,7 +14,7 @@ keyFacts:
 primaryKeyword: "vaultaire vs keepsafe"
 keywords: ["keepsafe vs vaultaire", "vaultaire avis", "alternative à vaultaire", "alternative à keepsafe", "comparatif coffre-fort photo iphone", "meilleure app pour cacher des photos iphone"]
 datePublished: 2026-10-31
-dateModified: 2026-10-31
+dateModified: 2026-11-23
 summary: "Deux coffres-forts photo populaires sur iPhone, côte à côte : compte, déverrouillage, leurres, sauvegarde, récupération et prix. Et la place de Velcrypt."
 competitor: "Vaultaire et Keepsafe"
 lastChecked: "octobre 2026"
@@ -41,7 +41,7 @@ Vaultaire et Keepsafe font partie des apps que l’on compare le plus quand on v
 
 - **Choisissez Vaultaire** si vous voulez vous passer de compte, utiliser un schéma plutôt qu’un code PIN, des coffres cachés, une option de contrainte et une sauvegarde iCloud chiffrée avec phrase de récupération.
 - **Choisissez Keepsafe** si vous voulez un code PIN classique avec Face ID, un cloud lié à un compte, des alertes d’intrusion ou une app qui fonctionne aussi sur Android.
-- **Envisagez Velcrypt** si vous aimez le modèle à schémas de Vaultaire mais ne voulez rien dans le cloud ni aucune collecte de données, et que vous acceptez l’absence de sauvegarde automatique et de phrase de récupération.
+- **Envisagez Velcrypt** si vous aimez le modèle à schémas de Vaultaire mais ne voulez rien dans le cloud ni aucune analyse de votre coffre, et que vous acceptez l’absence de sauvegarde automatique et de phrase de récupération.
 
 ## Comparatif des fonctionnalités
 
@@ -57,7 +57,7 @@ Vaultaire et Keepsafe font partie des apps que l’on compare le plus quand on v
 | Synchronisation entre appareils | iPhone et iPad, avec Pro | Via le compte et le cloud | Non proposée |
 | Récupération en cas d’oubli | Phrase de récupération de 9 mots | Variable ; une récupération via le compte peut exister | Aucune |
 | Alertes d’intrusion | Non proposées | Proposées en premium | Non proposées |
-| Analyse d’usage | Activée par défaut, désactivable, d’après sa politique de confidentialité | Non indiqué ici ; voir son étiquette de confidentialité | Aucune ; « Données non collectées » |
+| Analyse d’usage | Activée par défaut, désactivable, d’après sa politique de confidentialité | Non indiqué ici ; voir son étiquette de confidentialité | Aucune sur le contenu des coffres ; étiquette de confidentialité « Données non associées à votre identité : Achats » <!-- TODO verify iOS label --> |
 | Version gratuite | Jusqu’à 3 coffres, 100 photos et 10 vidéos | Offre gratuite limitée | 1 coffre, jusqu’à 50 éléments |
 | Offres payantes (USD) | $1.99/semaine, $5.99/mois, $19.99/an (essai de 7 jours), $39.99 à vie, offres familiales | Abonnement premium | $1.99/semaine, $19.99/an (essai de 3 jours), $39.99 à vie (voir [tarifs](id:pricing)) |
 | Plateformes | iPhone et iPad (iOS 17+) | iOS et Android | iPhone (iOS 17+) |
@@ -72,7 +72,7 @@ Keepsafe est bâti autour d’un compte. D’après sa fiche App Store, vous vou
 
 Vaultaire prend le chemin inverse côté compte : aucune inscription, le schéma lui-même sert de clé. Il propose tout de même un cloud. D’après son site, une sauvegarde chiffrée vers votre propre iCloud est incluse dans la version gratuite et activée par défaut, et une phrase de récupération de 9 mots permet de restaurer un coffre si vous oubliez le schéma. Les fichiers sont chiffrés sur le téléphone avant de le quitter.
 
-Velcrypt va encore un peu plus loin dans la même direction. Il n’a ni compte ni cloud d’aucune sorte, les données des coffres sont exclues des sauvegardes iCloud et ordinateur, et l’app n’effectue aucune requête réseau. Le compromis est réel : si vous perdez le téléphone ou oubliez le schéma, personne ne peut restaurer le coffre, sauf si vous avez créé vous-même un fichier de sauvegarde chiffré dans Réglages → Sauvegarde. Les détails se trouvent sur [hors ligne, sans compte](id:offline-no-account).
+Velcrypt va encore un peu plus loin dans la même direction. Il n’a ni compte ni cloud d’aucune sorte, les données des coffres sont exclues des sauvegardes iCloud et ordinateur, et le contenu des coffres ne quitte jamais le téléphone ; l’app ne se connecte que pour les achats intégrés. Le compromis est réel : si vous perdez le téléphone ou oubliez le schéma, personne ne peut restaurer le coffre, sauf si vous avez créé vous-même un fichier de sauvegarde chiffré dans Réglages → Sauvegarde. Les détails se trouvent sur [hors ligne, sans compte](id:offline-no-account).
 
 ## Déverrouillage : schéma contre code PIN et Face ID
 
@@ -121,8 +121,8 @@ Vaultaire et Velcrypt coûtent tous deux $1.99 par semaine, $19.99 par an ou $39
 
 ## Quand Velcrypt peut mieux vous convenir
 
-- **Vous voulez que rien ne quitte le téléphone.** Ni cloud, ni synchronisation, ni requête réseau, ni analyse d’usage.
-- **Vous voulez une app qui ne collecte aucune donnée.** L’étiquette de confidentialité de Velcrypt sur l’App Store indique « Données non collectées ».
+- **Vous voulez que votre coffre reste sur le téléphone.** Ni cloud, ni synchronisation, ni analyse du contenu des coffres ; le seul trafic réseau concerne les achats intégrés.
+- **Vous voulez une app qui ne collecte presque aucune donnée.** L’étiquette de confidentialité de Velcrypt sur l’App Store n’indique que « Données non associées à votre identité : Achats » <!-- TODO verify iOS label -->.
 - **Vous voulez un effacement sous contrainte définitif.** Personne ne peut restaurer les coffres supprimés, pas même vous, sauf si vous avez conservé un fichier de sauvegarde.
 - **Vous aimez le modèle à schémas de Vaultaire**, mais pas le cloud qui va avec.
 

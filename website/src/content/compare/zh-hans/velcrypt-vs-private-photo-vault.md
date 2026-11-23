@@ -14,7 +14,7 @@ keyFacts:
 primaryKeyword: "Velcrypt Private Photo Vault 对比"
 keywords: ["Private Photo Vault 替代", "Private Photo Vault 对比", "Private Photo Vault 怎么样", "照片保险箱 诱饵密码", "图案锁 私密相册"]
 datePublished: 2026-10-21
-dateModified: 2026-10-22
+dateModified: 2026-11-23
 summary: "带诱饵和入侵记录功能的 PIN 码保险箱，对比基于图案、无需账户的加密保险箱。客观逐项比较。"
 competitor: "Private Photo Vault"
 lastChecked: "2026 年 10 月"
@@ -91,7 +91,7 @@ Velcrypt 公开了它的设计，方便你自己判断。文件通过 Apple Cryp
 ## 什么情况下 Velcrypt 可能更适合你
 
 - **你希望保险箱之间互不暴露。** 没有保险箱列表，未知图案也不会报错。
-- **你不想要账户和服务器。** 请看[离线、无需账户](id:offline-no-account)。
+- **你不想要账户和云端。** 请看[离线、无需账户](id:offline-no-account)。
 - **你希望加密方式有据可查。** 算法和密钥处理方式都是公开的。
 - **你还想存文档。** Velcrypt 除了照片和视频，还能从“文件”App 导入文件。
 

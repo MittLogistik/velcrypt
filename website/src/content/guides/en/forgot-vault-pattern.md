@@ -14,14 +14,14 @@ keyFacts:
 primaryKeyword: "forgot photo vault password"
 keywords: ["forgot vault pattern", "recover photo vault", "photo vault app forgot pin", "reset vault pattern", "locked out of photo vault"]
 datePublished: 2026-10-21
-dateModified: 2026-10-22
+dateModified: 2026-11-23
 summary: "What to try first, why Velcrypt can’t reset a forgotten pattern, how other apps handle recovery, and habits that prevent lockouts."
 category: security
 order: 44
 related: [pattern-lock, pattern-strength-checker, pattern-lock-vs-pin-vs-face-id, photo-vault-without-account, offline-no-account, support]
 faq:
   - q: "Can Velcrypt support reset my pattern?"
-    a: "No. Velcrypt has no account and no server, and your keys are derived from the pattern on your iPhone. There is nothing the team could reset or look up, which is also why nobody else can get in."
+    a: "No. Velcrypt has no account and no cloud, and your keys are derived from the pattern on your iPhone. There is nothing the team could reset or look up, which is also why nobody else can get in."
   - q: "My vault suddenly looks empty. Is my data gone?"
     a: "Probably not. In Velcrypt, a pattern the app hasn’t seen opens a new, empty vault, so an empty vault usually means you drew a slightly different pattern. Close the app and try again carefully, and avoid adding anything to the empty vault."
   - q: "Will reinstalling Velcrypt let me start over and keep my photos?"
@@ -54,7 +54,7 @@ If none of that works, here is the honest answer: the content can’t be recover
 
 That isn’t a policy choice that could be overridden. It is how the encryption works:
 
-- Velcrypt has no account, no email and no server. See [offline, no account](id:offline-no-account).
+- Velcrypt has no account, no email and no cloud. See [offline, no account](id:offline-no-account).
 - Your vault keys are unlocked by a key derived from your pattern on the device, using PBKDF2 and a salt stored in the iOS Keychain. Without the pattern, that key can’t be produced.
 - The vault’s data is encrypted with AES-256-GCM, which can’t be brute-forced. The [AES-256 explainer](id:aes-256-encryption-explained) explains why.
 - Vault data is excluded from iCloud and Finder/iTunes backups, so there is no automatic older copy to restore from. The only exception is a Velcrypt backup file you created yourself, which you restore with its backup password.
@@ -110,4 +110,4 @@ The [guide to photo vaults without an account](id:photo-vault-without-account) e
 
 ## Where Velcrypt fits
 
-Velcrypt is a device-only vault by design: no account, no server, no recovery phrase, no copy of your keys anywhere else. The only copy is the one you choose to make: a free, encrypted backup file protected by your own backup password. If you are unsure, [support](id:support) can explain how the app behaves, but nobody there can open a vault for you.
+Velcrypt is a device-only vault by design: no account, no cloud, no recovery phrase, no copy of your keys anywhere else. The only copy is the one you choose to make: a free, encrypted backup file protected by your own backup password. If you are unsure, [support](id:support) can explain how the app behaves, but nobody there can open a vault for you.

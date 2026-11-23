@@ -14,7 +14,7 @@ keyFacts:
 primaryKeyword: "kit de prensa velcrypt"
 keywords: ["logo velcrypt", "dossier de prensa velcrypt", "ficha de datos velcrypt", "colores de marca velcrypt"]
 datePublished: 2026-10-21
-dateModified: 2026-10-22
+dateModified: 2026-11-23
 schemaType: WebPage
 order: 8
 related: [about, security, features, pricing]
@@ -37,7 +37,7 @@ Velcrypt es una app para iPhone para fotos, vídeos y documentos privados. Los a
 
 ### 100 palabras
 
-Velcrypt es una app nativa para iPhone que guarda fotos, vídeos y documentos privados en bóvedas cifradas en el dispositivo. En lugar de Face ID o un PIN, abres una bóveda dibujando un patrón en una cuadrícula de 5×5 puntos, un secreto que solo existe en tu memoria. Cada patrón es su propia bóveda, y un patrón que la app nunca ha visto abre una vacía, así que nada revela cuántas bóvedas existen. Los archivos se cifran con AES-256-GCM mediante Apple CryptoKit. No hay cuenta, ni servidor, ni rastreo del contenido de las bóvedas. Velcrypt tiene una versión gratuita y una mejora Premium opcional.
+Velcrypt es una app nativa para iPhone que guarda fotos, vídeos y documentos privados en bóvedas cifradas en el dispositivo. En lugar de Face ID o un PIN, abres una bóveda dibujando un patrón en una cuadrícula de 5×5 puntos, un secreto que solo existe en tu memoria. Cada patrón es su propia bóveda, y un patrón que la app nunca ha visto abre una vacía, así que nada revela cuántas bóvedas existen. Los archivos se cifran con AES-256-GCM mediante Apple CryptoKit. No hay cuenta, ni nube, ni rastreo del contenido de las bóvedas. Velcrypt tiene una versión gratuita y una mejora Premium opcional.
 
 ## Ficha de datos
 
@@ -54,7 +54,7 @@ Velcrypt es una app nativa para iPhone que guarda fotos, vídeos y documentos pr
 | Desbloqueo | Patrón en una cuadrícula de 5×5 puntos; sin Face ID ni Touch ID por diseño |
 | Bóvedas | Cada patrón es su propia bóveda; no hay lista de bóvedas |
 | Cifrado | AES-256-GCM (Apple CryptoKit); derivación de claves PBKDF2-HMAC-SHA512 |
-| Datos | 100 % en el dispositivo; sin cuenta, sin sincronización en la nube, sin anuncios |
+| Datos | Contenido de las bóvedas 100 % en el dispositivo; sin cuenta, sin sincronización en la nube, sin anuncios; conexión a internet solo para las compras dentro de la app (App Store, RevenueCat) |
 | Patrón de coacción | Sí (Premium): abre una bóveda señuelo y elimina para siempre las demás bóvedas |
 | Contacto de prensa | press@velcrypt.app |
 
@@ -86,7 +86,7 @@ Algunos puntos ayudan a que la cobertura sea precisa:
 
 - Velcrypt **no** ha sido auditada de forma independiente. Por favor, no la describas como auditada.
 - La copia de seguridad cifrada está disponible y es gratuita. El patrón de coacción está disponible con Premium; descríbelo como una función de seguridad personal, no como una forma de eludir controles policiales o fronterizos.
-- Velcrypt no puede recuperar patrones olvidados; es una consecuencia deliberada de no tener cuenta ni servidor.
+- Velcrypt no puede recuperar patrones olvidados; es una consecuencia deliberada de no tener cuenta ni nube.
 - Todavía no hay cobertura de prensa que citar, y no publicamos cifras de usuarios ni valoraciones.
 
 Lee [acerca de Velcrypt](id:about) para conocer los principios de la app, y [precios](id:pricing) para saber qué incluye Premium.

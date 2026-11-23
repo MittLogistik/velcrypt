@@ -4,7 +4,7 @@ title: "Vaultaire 和 Keepsafe 哪个好：iPhone 私密相册对比"
 description: "Vaultaire 与 Keepsafe 对比：账户、解锁方式、诱饵保险箱与胁迫保险箱、备份、恢复和价格，以及 Velcrypt 的定位。客观的逐项对比。"
 h1: "Vaultaire 与 Keepsafe 对比"
 navTitle: "Vaultaire vs Keepsafe"
-answer: "Vaultaire 和 Keepsafe 都能在 iPhone 上隐藏照片，但思路不同。根据其官网，Vaultaire 使用 5×5 图案锁，无需账户，支持多个隐藏保险箱和加密的 iCloud 备份。根据其商店页面，Keepsafe 使用账户、支持面容 ID 的 PIN 码以及可选的 Private Cloud。Velcrypt 是第三种选择：和 Vaultaire 一样基于图案，但完全没有云端，也不收集任何数据。"
+answer: "Vaultaire 和 Keepsafe 都能在 iPhone 上隐藏照片，但思路不同。根据其官网，Vaultaire 使用 5×5 图案锁，无需账户，支持多个隐藏保险箱和加密的 iCloud 备份。根据其商店页面，Keepsafe 使用账户、支持面容 ID 的 PIN 码以及可选的 Private Cloud。Velcrypt 是第三种选择：和 Vaultaire 一样基于图案，但完全没有云端、无需账户，保险箱内容从不离开手机。"
 keyFacts:
   - "Vaultaire 无需账户；根据 Keepsafe 的商店页面，它使用与邮箱地址关联的账户。"
   - "Vaultaire 通过 5×5 点阵上的图案解锁，刻意不提供面容 ID；Keepsafe 使用 PIN 码并支持面容 ID。"
@@ -14,7 +14,7 @@ keyFacts:
 primaryKeyword: "vaultaire vs keepsafe"
 keywords: ["Vaultaire 和 Keepsafe 哪个好", "Vaultaire 评测", "Vaultaire 替代", "Keepsafe 替代", "iPhone 私密相册 对比", "iPhone 私密相册 推荐"]
 datePublished: 2026-10-31
-dateModified: 2026-10-31
+dateModified: 2026-11-23
 summary: "两款热门 iPhone 私密相册逐项对比：账户、解锁、诱饵、备份、恢复和价格，并说明 Velcrypt 适合哪些人。"
 competitor: "Vaultaire and Keepsafe"
 lastChecked: "2026 年 10 月"
@@ -41,7 +41,7 @@ faq:
 
 - 如果你不想注册账户，想用图案代替 PIN 码，需要隐藏保险箱、胁迫选项，以及带恢复短语的加密 iCloud 备份，**选择 Vaultaire**。
 - 如果你想要熟悉的 PIN 码加面容 ID、基于账户的云端、入侵警报，或者一款在安卓上也能用的 App，**选择 Keepsafe**。
-- 如果你喜欢 Vaultaire 的图案机制，但不想让任何东西上云，也不希望有任何数据收集，并且能接受没有自动备份和恢复短语，**可以考虑 Velcrypt**。
+- 如果你喜欢 Vaultaire 的图案机制，但不想让任何东西上云，也不希望保险箱被分析，并且能接受没有自动备份和恢复短语，**可以考虑 Velcrypt**。
 
 ## 功能对比
 
@@ -57,7 +57,7 @@ faq:
 | 设备间同步 | iPhone 和 iPad，需 Pro | 通过账户和云端 | 不提供 |
 | 忘记后能否恢复 | 9 个单词的恢复短语 | 视情况而定；可能支持基于账户的恢复 | 不能 |
 | 入侵警报 | 不提供 | 高级版提供 | 不提供 |
-| 数据分析 | 默认开启，可关闭，据其隐私政策 | 此处未说明；见其隐私标签 | 无；“未收集数据” |
+| 数据分析 | 默认开启，可关闭，据其隐私政策 | 此处未说明；见其隐私标签 | 不分析保险箱内容；隐私标签为“未与你关联的数据：购买项目” |
 | 免费版 | 最多 3 个保险箱、100 张照片和 10 个视频 | 有限制的免费版 | 1 个保险箱，最多 50 个项目 |
 | 付费方案（美元） | 每周 $1.99，每月 $5.99，每年 $19.99（7 天试用），终身 $39.99，家庭方案 | 高级订阅 | 每周 $1.99，每年 $19.99（3 天试用），终身 $39.99（见[价格](id:pricing)） |
 | 平台 | iPhone 和 iPad（iOS 17+） | iOS 和安卓 | iPhone（iOS 17+） |
@@ -72,7 +72,7 @@ Keepsafe 围绕账户打造。根据其 App Store 页面，你需要用邮箱地
 
 Vaultaire 在账户上走的是相反的路线：无需注册，图案本身就是钥匙。不过它仍然提供云端。根据其官网，备份到你自己 iCloud 的加密备份包含在免费版中且默认开启，如果忘记图案，可以用 9 个单词的恢复短语恢复保险箱。文件在离开手机之前就已在手机上加密。
 
-Velcrypt 在同一方向上又多走了一步。它没有账户，也没有任何形式的云端，保险箱数据不包含在 iCloud 和电脑备份中，App 也不发出任何网络请求。代价是实实在在的：如果你丢了手机或忘了图案，除非你自己在“设置”→“备份”中创建过加密备份文件，否则没有人能恢复这个保险箱。详情见[离线、无需账户](id:offline-no-account)。
+Velcrypt 在同一方向上又多走了一步。它没有账户，也没有任何形式的云端，保险箱数据不包含在 iCloud 和电脑备份中，保险箱内容从不离开手机；App 只在 App 内购买时联网。代价是实实在在的：如果你丢了手机或忘了图案，除非你自己在“设置”→“备份”中创建过加密备份文件，否则没有人能恢复这个保险箱。详情见[离线、无需账户](id:offline-no-account)。
 
 ## 解锁：图案 vs PIN 码和面容 ID
 
@@ -121,8 +121,8 @@ Keepsafe 曾将打开无害诱饵保险箱的假 PIN 码作为高级功能提供
 
 ## 什么情况下 Velcrypt 可能更适合你
 
-- **你希望任何东西都不离开手机。** 没有云端，没有同步，没有网络请求，也没有数据分析。
-- **你想要一款不收集数据的 App。** Velcrypt 在 App Store 上的隐私标签是“未收集数据”。
+- **你希望保险箱留在手机上。** 没有云端，没有同步，也不分析保险箱内容；唯一的网络通信是 App 内购买。
+- **你想要一款几乎不收集数据的 App。** Velcrypt 在 App Store 上的隐私标签只列出“未与你关联的数据：购买项目”。<!-- TODO verify iOS label -->
 - **你想要永久的胁迫清除。** 被删除的保险箱没有人能恢复，连你自己也不能，除非你保留了备份文件。
 - **你喜欢 Vaultaire 的图案机制**，但不想要随之而来的云端。
 

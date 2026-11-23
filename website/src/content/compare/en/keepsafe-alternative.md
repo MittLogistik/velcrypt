@@ -14,7 +14,7 @@ keyFacts:
 primaryKeyword: "keepsafe alternative"
 keywords: ["keepsafe alternative iphone", "apps like keepsafe", "switch from keepsafe", "keepsafe replacement", "photo vault without account"]
 datePublished: 2026-10-21
-dateModified: 2026-10-31
+dateModified: 2026-11-23
 summary: "Why people look for a Keepsafe alternative, what to check in any photo vault, and how to move your photos without leaving copies behind."
 competitor: "Keepsafe"
 lastChecked: "October 2026"
@@ -68,7 +68,7 @@ A photo vault is an app that stores selected photos and videos separately from y
 
 <!-- TODO verify -->
 
-**Velcrypt** keeps everything on the iPhone, with no account and no servers. You unlock by drawing a pattern on a 5×5 grid, and every pattern opens its own vault; an unknown pattern opens an empty one, which gives you [plausible deniability](id:plausible-deniability-explained). Files are encrypted with AES-256-GCM. The honest trade-off: vault data isn’t included in iCloud or computer backups and a forgotten pattern can’t be undone; to survive a lost phone, you create an encrypted backup file yourself in Settings → Backup. The [direct comparison with Keepsafe](id:velcrypt-vs-keepsafe) sets the two side by side.
+**Velcrypt** keeps everything on the iPhone, with no account and no cloud. You unlock by drawing a pattern on a 5×5 grid, and every pattern opens its own vault; an unknown pattern opens an empty one, which gives you [plausible deniability](id:plausible-deniability-explained). Files are encrypted with AES-256-GCM. The honest trade-off: vault data isn’t included in iCloud or computer backups and a forgotten pattern can’t be undone; to survive a lost phone, you create an encrypted backup file yourself in Settings → Backup. The [direct comparison with Keepsafe](id:velcrypt-vs-keepsafe) sets the two side by side.
 
 **Apple’s built-ins** cost nothing. The [Hidden album](id:velcrypt-vs-iphone-hidden-album) is easy and syncs, but opens with your device passcode. [Locked notes](id:velcrypt-vs-apple-notes-locked-notes) suit a few sensitive images or scans.
 

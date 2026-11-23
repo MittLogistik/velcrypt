@@ -14,7 +14,7 @@ keyFacts:
 primaryKeyword: "spara id-handlingar säkert iphone"
 keywords: ["bild på passet i iphone säkert", "dölja medicinska bilder iphone", "spara försäkringskort iphone", "privata dokument iphone", "integritet bilder på recept"]
 datePublished: 2026-10-21
-dateModified: 2026-10-22
+dateModified: 2026-11-23
 summary: "Pass, försäkringskort och medicinska bilder förtjänar bättre än kamerarullen. Var de läcker i iPhone och hur du håller dem privata."
 group: sensitive
 schemaType: Article
@@ -59,7 +59,7 @@ Albumet Gömda hjälper till att hålla dokument borta från huvudrutnätet, och
 
 Velcrypt är ett valv för iPhone för bilder, videor och [privata dokument](id:private-documents). Du kan importera PDF:er och andra filer från appen Filer och bilder från ditt bibliotek, och sedan ordna dem i album, till exempel ”Id”, ”Försäkring” och ”Hälsa”.
 
-Varje valv skyddas med [AES-256-GCM-kryptering](id:encryption), med nycklar som härleds ur ett mönster du ritar på ett 5×5-rutnät. Inget laddas upp: inget konto, ingen server, ingen analys av valvinnehåll. Dokument i ett valv syns inte i sökningen i Bilder, i Minnen, i widgetar eller i andra appars bildväljare.
+Varje valv skyddas med [AES-256-GCM-kryptering](id:encryption), med nycklar som härleds ur ett mönster du ritar på ett 5×5-rutnät. Inget laddas upp: inget konto, inget moln, ingen analys av valvinnehåll. Dokument i ett valv syns inte i sökningen i Bilder, i Minnen, i widgetar eller i andra appars bildväljare.
 
 När du behöver skicka ett dokument, till en läkare eller ett visumkontor, kan du använda säker export för att dela just den filen och sedan radera den exporterade kopian.
 

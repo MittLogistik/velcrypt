@@ -14,7 +14,7 @@ keyFacts:
 primaryKeyword: "private documents app iphone"
 keywords: ["encrypt pdf iphone", "store id documents iphone securely", "secure document vault iphone", "hide documents iphone", "encrypted passport scan iphone"]
 datePublished: 2026-10-21
-dateModified: 2026-10-22
+dateModified: 2026-11-23
 summary: "Import PDFs, scans and ID copies from Files into an encrypted vault, view them offline and export only when needed."
 status: available
 schemaType: WebPage
@@ -28,7 +28,7 @@ faq:
   - q: "Can I send a document from my vault to someone?"
     a: "Yes, by exporting it. Export places a decrypted copy outside the vault, for example in Files or a share sheet destination. That copy is no longer protected by Velcrypt, so delete it once you are done."
   - q: "Are my documents uploaded or synced?"
-    a: "No. Velcrypt has no servers, no account and no cloud sync. Documents stay encrypted on your iPhone and are excluded from iCloud and computer backups. You can make an encrypted backup file yourself in Settings → Backup."
+    a: "No. Velcrypt has no account and no cloud sync, and never uploads vault content. Documents stay encrypted on your iPhone and are excluded from iCloud and computer backups. You can make an encrypted backup file yourself in Settings → Backup."
 ---
 
 Passports, insurance cards, medical letters and signed contracts tend to end up as loose files in Downloads or as photos in the camera roll. Velcrypt gives them a dedicated, encrypted place on your iPhone, separate from everything you browse every day.

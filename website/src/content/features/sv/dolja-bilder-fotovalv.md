@@ -14,7 +14,7 @@ keyFacts:
 primaryKeyword: "dölja bilder iphone app"
 keywords: ["fotovalv iphone", "krypterat fotovalv", "privat fotoalbum app", "dölja foton iphone", "låsa bilder app", "hemligt fotovalv"]
 datePublished: 2026-10-21
-dateModified: 2026-10-22
+dateModified: 2026-11-23
 summary: "Importera bilder som krypterade kopior, rensa originalen och Nyligen raderade, och bläddra sedan i album med zoom och svep."
 status: available
 schemaType: WebPage
@@ -28,7 +28,7 @@ faq:
   - q: "Är en bild i Velcrypt något annat än en bild i albumet Gömda?"
     a: "Ja. Albumet Gömda är fortfarande en del av ditt bildbibliotek och kan synkas via iCloud-bilder. En bild i Velcrypt krypteras med nycklar som härleds ur ditt mönster och ingår inte i iCloud- eller datorsäkerhetskopior."
   - q: "Laddar Velcrypt upp mina bilder någonstans när jag döljer dem?"
-    a: "Nej. Velcrypt har inga servrar och inget konto. Importerade bilder krypteras och sparas bara i din iPhone."
+    a: "Nej. Velcrypt har inget moln och inget konto. Importerade bilder krypteras och sparas bara i din iPhone."
 ---
 
 Kamerarullen är den mest besökta platsen i din telefon. Den som lånar telefonen för att titta på en bild kan scrolla förbi den till allt annat. Flyttar du privata bilder till Velcrypt försvinner de ur det flödet och hamnar bakom ett mönster och kryptering.

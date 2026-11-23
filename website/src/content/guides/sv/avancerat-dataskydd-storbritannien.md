@@ -20,7 +20,7 @@ keywords:
   - "icloud kryptering storbritannien"
   - "apple bakdörr brittiska regeringen"
 datePublished: 2026-10-31
-dateModified: 2026-10-31
+dateModified: 2026-11-23
 summary: "Varför ADP försvann i Storbritannien, vad som fortfarande är totalsträckskrypterat, hur rättsprocessen går och hur du håller bilder borta från iCloud."
 category: apple
 order: 63
@@ -119,7 +119,7 @@ ADP kan du inte få, men du bestämmer själv vad som hamnar i iCloud. Från min
 
 Utan ADP är det säkraste sättet att hålla en bild borta från Apples servrar att inte lägga den där. Ett valv på enheten krypterar filer på iPhonen, med nycklar som aldrig lämnar den.
 
-Så fungerar Velcrypt. Bilder, videor och dokument du importerar krypteras med AES-256-GCM, med nycklar som härleds från ett 5×5-mönster du ritar ([så fungerar krypteringen](id:encryption)). Det finns inget konto och ingen server, och valvets innehåll är undantaget från iCloud- och datorsäkerhetskopior ([på enheten, utan konto](id:offline-no-account)). Varje mönster öppnar sitt eget valv, så du kan ha ett lockvalv för när någon insisterar på att du ska öppna appen.
+Så fungerar Velcrypt. Bilder, videor och dokument du importerar krypteras med AES-256-GCM, med nycklar som härleds från ett 5×5-mönster du ritar ([så fungerar krypteringen](id:encryption)). Det finns inget konto och inget moln, och valvets innehåll är undantaget från iCloud- och datorsäkerhetskopior ([på enheten, utan konto](id:offline-no-account)). Varje mönster öppnar sitt eget valv, så du kan ha ett lockvalv för när någon insisterar på att du ska öppna appen.
 
 Radera originalen ur bildbiblioteket och Nyligen raderade efter importen, annars fortsätter de att synkas; se [radera originalbilder efter import](id:delete-original-photos-after-import). Vill du ha ett skyddsnät kan Velcrypt skapa en krypterad säkerhetskopiefil, skyddad med ett säkerhetskopielösenord du väljer. Filen krypteras innan den lämnar appen, så även om du sparar den i iCloud Drive med standardskydd lagrar Apple bara chiffertext.
 

@@ -14,7 +14,7 @@ keyFacts:
 primaryKeyword: "guardar documentos privados iphone"
 keywords: ["cifrar pdf iphone", "guardar dni en el iphone de forma segura", "bóveda de documentos iphone", "ocultar documentos iphone", "escaneo de pasaporte cifrado iphone"]
 datePublished: 2026-10-21
-dateModified: 2026-10-22
+dateModified: 2026-11-23
 summary: "Importa PDF, escaneos y copias del DNI desde Archivos a una bóveda cifrada, míralos sin conexión y exporta solo cuando haga falta."
 status: available
 schemaType: WebPage
@@ -28,7 +28,7 @@ faq:
   - q: "¿Puedo enviar a alguien un documento de mi bóveda?"
     a: "Sí, exportándolo. Exportar deja una copia descifrada fuera de la bóveda, por ejemplo en Archivos o en el destino que elijas del menú Compartir. Esa copia ya no está protegida por Velcrypt, así que bórrala cuando termines."
   - q: "¿Se suben o sincronizan mis documentos?"
-    a: "No. Velcrypt no tiene servidores, ni cuenta, ni sincronización en la nube. Los documentos se quedan cifrados en tu iPhone y quedan fuera de las copias de iCloud y del ordenador, salvo que crees una copia de seguridad cifrada de Velcrypt."
+    a: "No. Velcrypt no tiene cuenta ni sincronización en la nube, y nunca sube el contenido de las bóvedas. Los documentos se quedan cifrados en tu iPhone y quedan fuera de las copias de iCloud y del ordenador, salvo que crees una copia de seguridad cifrada de Velcrypt."
 ---
 
 Pasaportes, tarjetas sanitarias, informes médicos y contratos firmados suelen acabar como archivos sueltos en Descargas o como fotos en el carrete. Velcrypt les da un sitio propio y cifrado en tu iPhone, separado de todo lo que consultas a diario.

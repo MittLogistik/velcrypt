@@ -20,7 +20,7 @@ keywords:
   - "Keepsafe 대안"
   - "아이폰 사진 숨김 앱"
 datePublished: 2026-10-21
-dateModified: 2026-10-22
+dateModified: 2026-11-23
 summary: "사진 금고를 고르는 7가지 기준과 Apple 기본 기능, Keepsafe, Private Photo Vault, 계산기 금고, Velcrypt에 대한 솔직한 비교."
 category: choosing
 order: 20
@@ -115,7 +115,7 @@ iOS App Store에서 널리 쓰이고 활발히 관리되며 자신 있게 추천
 
 ## Velcrypt
 
-Velcrypt는 사진, 동영상, 문서를 기기 내 암호화 금고에 보관하는 네이티브 아이폰 앱입니다. 5×5 격자에 패턴을 그려 금고를 엽니다([패턴 잠금](id:pattern-lock)). 패턴마다 각자의 금고가 열리고 처음 보는 패턴은 그냥 빈 금고를 열기 때문에, 앱은 금고가 몇 개인지 절대 드러내지 않습니다([숨겨진 금고](id:hidden-vaults)). 파일은 패턴에서 파생된 키로 AES-256-GCM 암호화됩니다([암호화](id:encryption)). 계정도, 서버도, 업로드도 없습니다([오프라인, 계정 없음](id:offline-no-account)). 무료 버전(금고 1개, 항목 50개)과 선택형 Premium(주 1.99달러, 연 19.99달러, 평생 39.99달러, USD 기준)으로 제공됩니다([가격](id:pricing)).
+Velcrypt는 사진, 동영상, 문서를 기기 내 암호화 금고에 보관하는 네이티브 아이폰 앱입니다. 5×5 격자에 패턴을 그려 금고를 엽니다([패턴 잠금](id:pattern-lock)). 패턴마다 각자의 금고가 열리고 처음 보는 패턴은 그냥 빈 금고를 열기 때문에, 앱은 금고가 몇 개인지 절대 드러내지 않습니다([숨겨진 금고](id:hidden-vaults)). 파일은 패턴에서 파생된 키로 AES-256-GCM 암호화됩니다([암호화](id:encryption)). 계정도, 클라우드도, 업로드도 없습니다([오프라인, 계정 없음](id:offline-no-account)). 무료 버전(금고 1개, 항목 50개)과 선택형 Premium(주 1.99달러, 연 19.99달러, 평생 39.99달러, USD 기준)으로 제공됩니다([가격](id:pricing)).
 
 한계는 의도된 것이지만 실제로 존재합니다.
 

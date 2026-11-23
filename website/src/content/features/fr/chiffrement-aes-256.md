@@ -14,7 +14,7 @@ keyFacts:
 primaryKeyword: "coffre-fort photo chiffré iphone"
 keywords: ["chiffrement coffre-fort photo", "coffre-fort photo aes-256-gcm", "chiffrer ses photos iphone", "app coffre pbkdf2", "comment mon coffre est-il chiffré", "chiffrement authentifié expliqué"]
 datePublished: 2026-10-21
-dateModified: 2026-10-22
+dateModified: 2026-11-23
 summary: "AES-256-GCM pour chaque fichier, clés dérivées de votre schéma via PBKDF2-HMAC-SHA512 et HKDF, plus la protection des données d’iOS."
 status: available
 schemaType: WebPage
@@ -26,7 +26,7 @@ faq:
   - q: "Mon schéma est-il stocké sur le téléphone ?"
     a: "Votre schéma n’est pas utilisé directement comme clé. Il est renforcé par PBKDF2-HMAC-SHA512 avec au moins 600 000 itérations et un sel propre à l’appareil, et le résultat sert à déverrouiller la clé maîtresse du coffre."
   - q: "Velcrypt peut-il déchiffrer mes photos ?"
-    a: "Non. Velcrypt n’a pas de serveurs et ne détient aucune copie de vos clés. Les clés ne peuvent être reconstituées que sur votre téléphone, à partir de votre schéma : c’est aussi pour cela qu’un schéma oublié ne peut pas être réinitialisé."
+    a: "Non. Velcrypt n’a aucun serveur qui stocke votre coffre et ne détient aucune copie de vos clés. Les clés ne peuvent être reconstituées que sur votre téléphone, à partir de votre schéma : c’est aussi pour cela qu’un schéma oublié ne peut pas être réinitialisé."
   - q: "Pourquoi utiliser aussi la protection des données d’iOS ?"
     a: "Elle ajoute une couche indépendante. Les fichiers relèvent de la classe de protection complète : tant que le téléphone est verrouillé, iOS les garde chiffrés avec des clés liées au code de votre appareil, en plus du chiffrement propre à Velcrypt."
 ---
@@ -70,7 +70,7 @@ Les deux couches sont indépendantes. Même si l’une était contournée, l’a
 
 ## Pourquoi les clés n’existent nulle part ailleurs
 
-Velcrypt fonctionne [entièrement hors ligne, sans compte](id:offline-no-account). Pas de serveurs, pas d’envoi de fichiers, aucune copie de vos clés en dehors de votre téléphone. Cette conception supprime toute une catégorie de risques : il n’y a aucune base de données à pirater ni aucun employé capable de déchiffrer vos fichiers.
+Le coffre Velcrypt fonctionne [hors ligne, sans compte](id:offline-no-account). Pas de cloud, pas d’envoi de fichiers, aucune copie de vos clés en dehors de votre téléphone. Cette conception supprime toute une catégorie de risques : il n’y a aucune base de données à pirater ni aucun employé capable de déchiffrer vos fichiers.
 
 Cela a aussi un prix. Comme les clés n’existent que sur l’appareil et uniquement grâce à votre schéma, personne ne peut récupérer un coffre si le schéma est oublié. Pour ne pas perdre un coffre avec le téléphone, créez une sauvegarde chiffrée dans Réglages → Sauvegarde : un fichier protégé par un mot de passe de sauvegarde que vous choisissez, et que Velcrypt ne reçoit jamais.
 

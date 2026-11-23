@@ -10,18 +10,18 @@ keyFacts:
   - "Ogni cassaforte ha una propria chiave master casuale a 256 bit; le chiavi per file sono derivate con HKDF."
   - "I file sono cifrati con AES-256-GCM tramite Apple CryptoKit, più la Protezione dati di iOS (classe di protezione completa)."
   - "Una sequenza sconosciuta apre una cassaforte vuota: nessun elenco di casseforti, nessun messaggio di “sequenza errata”."
-  - "Nessuna rete, nessun account, nessuna analisi dei contenuti; i dati sono esclusi dai backup iCloud e sul computer; il backup cifrato è un file manuale."
+  - "I contenuti delle casseforti non lasciano mai l’iPhone; nessun account, nessuna analisi dei contenuti; i dati sono esclusi dai backup iCloud e sul computer; il backup cifrato è un file manuale."
   - "Velcrypt non è ancora stato sottoposto a un audit di sicurezza indipendente."
 primaryKeyword: "velcrypt sicurezza"
 keywords: ["cifratura cassaforte foto iphone", "come funziona la cifratura di velcrypt", "cassaforte foto aes-256-gcm", "sblocco a sequenza pbkdf2", "modello di minaccia app cassaforte", "negabilità plausibile app cassaforte"]
 datePublished: 2026-10-21
-dateModified: 2026-10-22
+dateModified: 2026-11-23
 schemaType: WebPage
 order: 1
 related: [encryption, pattern-lock, hidden-vaults, aes-256-encryption-explained, plausible-deniability-explained, forgot-vault-pattern]
 faq:
   - q: "Velcrypt può vedere o recuperare le mie foto?"
-    a: "No. Velcrypt non ha server, sistemi di account né copie delle tue chiavi. La tua sequenza non viene mai salvata, quindi nessuno in Velcrypt può aprire, reimpostare o recuperare una cassaforte."
+    a: "No. I contenuti delle casseforti non vengono mai caricati, non c’è un sistema di account e non esiste alcuna copia delle tue chiavi fuori dal tuo iPhone. La tua sequenza non viene mai salvata, quindi nessuno in Velcrypt può aprire, reimpostare o recuperare una cassaforte."
   - q: "Cosa succede se qualcuno disegna la sequenza sbagliata in Velcrypt?"
     a: "Una sequenza che Velcrypt non ha mai visto apre semplicemente una cassaforte nuova e vuota. Non c’è alcun messaggio di errore e nulla che dica a quella persona se esistono altre casseforti."
   - q: "La cifratura di Velcrypt è la stessa dell’iPhone?"
@@ -38,7 +38,7 @@ Questa pagina spiega, in parole semplici, cosa succede a foto, video e documenti
 
 Velcrypt è un’app per iPhone che conserva file privati in casseforti cifrate sul dispositivo. Apri una cassaforte disegnando una sequenza su una griglia di 5×5 punti. Quella sequenza non viene mai salvata da nessuna parte: passa invece attraverso una funzione di derivazione lenta che produce una chiave, ed è quella chiave a proteggere il contenuto della cassaforte.
 
-Tutto avviene sull’iPhone stesso. Velcrypt non ha account, server né caricamenti, quindi non esiste altrove una copia della tua cassaforte o delle tue chiavi. È la sua forza e anche il suo limite principale: se la sequenza viene dimenticata, la cassaforte non si può recuperare, e se il telefono va perso la recuperi solo da un backup cifrato creato da te.
+Tutto avviene sull’iPhone stesso. Velcrypt non ha account, archiviazione cloud né caricamenti, quindi non esiste altrove una copia della tua cassaforte o delle tue chiavi. È la sua forza e anche il suo limite principale: se la sequenza viene dimenticata, la cassaforte non si può recuperare, e se il telefono va perso la recuperi solo da un backup cifrato creato da te.
 
 ## Dalla sequenza alla chiave
 
@@ -88,9 +88,9 @@ Velcrypt si blocca automaticamente quando passa in background, dopo un ritardo c
 
 Non c’è sblocco con Face ID o Touch ID, per scelta. Un volto o un dito possono essere usati senza il tuo consenso, mentre dormi o sotto pressione. Una sequenza esiste solo nella tua memoria.
 
-## Nessuna rete, nessun account, backup solo se lo crei tu
+## Cassaforte offline, nessun account, backup solo se lo crei tu
 
-Velcrypt funziona completamente offline. Non c’è registrazione, indirizzo email, server né caricamento dei contenuti, e non vengono raccolte statistiche su ciò che conservi. La pagina [offline, senza account](id:offline-no-account) spiega cosa significa in pratica.
+La cassaforte funziona completamente offline. Non c’è registrazione, indirizzo email, archiviazione cloud né caricamento dei contenuti, e non vengono raccolte statistiche su ciò che conservi. L’app va online solo per gli acquisti in-app facoltativi, che gestisce tramite l’App Store di Apple e RevenueCat; quel traffico non contiene mai contenuti delle casseforti, sequenze o chiavi. La pagina [offline, senza account](id:offline-no-account) spiega cosa significa in pratica, e l’[informativa sulla privacy](id:privacy) elenca esattamente quali dati sugli acquisti vengono trattati.
 
 I dati delle casseforti sono anche **esclusi dai backup iCloud e sul computer (Finder)**. Così i tuoi file cifrati restano fuori dai server di Apple e da qualsiasi computer con cui sincronizzi, ma con una conseguenza concreta: se il tuo iPhone viene perso, si rompe o viene inizializzato, le casseforti se ne vanno con lui, a meno che tu non abbia un backup.
 

@@ -14,7 +14,7 @@ keyFacts:
 primaryKeyword: "velcrypt vs keepsafe"
 keywords: ["keepsafe vs velcrypt", "keepsafe confronto", "alternativa a keepsafe", "cassaforte foto senza account", "keepsafe backup cloud"]
 datePublished: 2026-10-21
-dateModified: 2026-10-22
+dateModified: 2026-11-23
 summary: "Cassaforte solo locale e senza account contro una cassaforte con account e backup cloud. Dove si colloca ciascuna, fianco a fianco."
 competitor: "Keepsafe"
 lastChecked: "ottobre 2026"
@@ -65,7 +65,7 @@ Nessuno dei due approcci è migliore in assoluto. Uno rinuncia a un po’ di com
 
 Un account è una comodità. Permette a un’app di ripristinare la cassaforte su un nuovo telefono e di sincronizzarla tra dispositivi. Significa però anche che un’azienda conserva un tuo identificativo e che, se usi il backup cloud, una copia dei tuoi file si trova su server che non controlli, protetta dalla cifratura e dalle regole di accesso di quel servizio.
 
-Velcrypt prende la posizione opposta. Non c’è registrazione, né email, né server, come spiegato in [offline, senza account](id:offline-no-account). I dati delle casseforti sono esclusi dai backup iCloud e del Finder. La conseguenza, detta onestamente, è che nessuno può ripristinarli per te, né Apple né Velcrypt: puoi farlo solo tu, da un backup cifrato che hai creato e salvato. Se questo ti preoccupa, leggi [hai dimenticato la sequenza?](id:forgot-vault-pattern) prima di decidere.
+Velcrypt prende la posizione opposta. Non c’è registrazione, né email, né cloud, come spiegato in [offline, senza account](id:offline-no-account). I dati delle casseforti sono esclusi dai backup iCloud e del Finder. La conseguenza, detta onestamente, è che nessuno può ripristinarli per te, né Apple né Velcrypt: puoi farlo solo tu, da un backup cifrato che hai creato e salvato. Se questo ti preoccupa, leggi [hai dimenticato la sequenza?](id:forgot-vault-pattern) prima di decidere.
 
 ## Sblocco: sequenza contro PIN e biometria
 
@@ -95,7 +95,7 @@ Il modello di Velcrypt è strutturale, non un componente aggiuntivo. Ogni sequen
 ## Quando Velcrypt potrebbe fare più al caso tuo
 
 - **Non vuoi un account.** Nulla collega la tua cassaforte a un indirizzo email o a un’identità.
-- **Vuoi che nulla lasci il telefono.** Nessun caricamento, nessun server, nessuna analisi dei contenuti.
+- **Vuoi che la cassaforte resti sul telefono.** Nessun caricamento, nessun cloud, nessuna analisi dei contenuti.
 - **Vuoi la negabilità.** Casseforti separate e non elencate, dove una sequenza sconosciuta non rivela nulla.
 - **Vuoi dettagli crittografici pubblici.** Velcrypt documenta i propri algoritmi nella [pagina sulla sicurezza](id:security).
 

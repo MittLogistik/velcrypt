@@ -14,7 +14,7 @@ keyFacts:
 primaryKeyword: "documenten beveiligen iphone"
 keywords: ["pdf versleutelen iphone", "identiteitsbewijs veilig bewaren iphone", "documentenkluis iphone", "documenten verbergen iphone", "paspoort scan versleutelen"]
 datePublished: 2026-10-21
-dateModified: 2026-10-22
+dateModified: 2026-11-23
 summary: "Importeer pdf's, scans en ID-kopieën uit Bestanden in een versleutelde kluis, bekijk ze offline en exporteer alleen als het nodig is."
 status: available
 schemaType: WebPage
@@ -28,7 +28,7 @@ faq:
   - q: "Kan ik een document uit mijn kluis naar iemand sturen?"
     a: "Ja, door het te exporteren. Exporteren zet een ontsleutelde kopie buiten de kluis, bijvoorbeeld in Bestanden of via het deelmenu. Die kopie wordt niet meer door Velcrypt beschermd, dus verwijder hem als je klaar bent."
   - q: "Worden mijn beveiligde documenten geüpload of gesynchroniseerd?"
-    a: "Nee. Velcrypt heeft geen servers, geen account en geen cloudsynchronisatie. Documenten blijven versleuteld op je iPhone en zitten niet in iCloud- en computerback-ups, tenzij je zelf een versleuteld back-upbestand bewaart."
+    a: "Nee. Velcrypt heeft geen account en geen cloudsynchronisatie, en uploadt nooit kluisinhoud. Documenten blijven versleuteld op je iPhone en zitten niet in iCloud- en computerback-ups, tenzij je zelf een versleuteld back-upbestand bewaart."
 ---
 
 Paspoorten, zorgpassen, medische brieven en ondertekende contracten belanden vaak als losse bestanden in Downloads of als foto's in je filmrol. Velcrypt geeft ze een eigen, versleutelde plek op je iPhone, los van alles waar je dagelijks doorheen bladert.

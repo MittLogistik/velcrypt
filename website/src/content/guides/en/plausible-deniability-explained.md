@@ -14,7 +14,7 @@ keyFacts:
 primaryKeyword: "plausible deniability encryption"
 keywords: ["what is plausible deniability", "deniable encryption", "hidden volume explained", "plausible deniability photo vault", "deniable vault iphone"]
 datePublished: 2026-10-21
-dateModified: 2026-10-22
+dateModified: 2026-11-23
 summary: "The concept behind hidden volumes and decoy vaults, how Velcrypt’s unknown-pattern design uses it, and what it honestly can’t do."
 category: security
 order: 42
@@ -110,4 +110,4 @@ Technology supplies the possibility; your behaviour supplies the plausibility.
 
 ## Where Velcrypt fits
 
-Velcrypt combines deniable structure with strong encryption: AES-256-GCM via Apple CryptoKit, keys derived from your pattern with PBKDF2-HMAC-SHA512 (at least 600,000 iterations), and per-file keys derived with HKDF. Everything stays on the device, with no account and no server that could reveal how many vaults you have. The [encryption page](id:encryption) has the details, and the [security overview](id:security) lists the threats it is not designed to stop.
+Velcrypt combines deniable structure with strong encryption: AES-256-GCM via Apple CryptoKit, keys derived from your pattern with PBKDF2-HMAC-SHA512 (at least 600,000 iterations), and per-file keys derived with HKDF. Everything stays on the device, with no account and no cloud copy that could reveal how many vaults you have. The [encryption page](id:encryption) has the details, and the [security overview](id:security) lists the threats it is not designed to stop.

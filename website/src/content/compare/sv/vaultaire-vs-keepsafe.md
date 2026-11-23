@@ -4,7 +4,7 @@ title: "Vaultaire vs Keepsafe: vilket fotovalv för iPhone?"
 description: "Vaultaire och Keepsafe jämförda: konto, upplåsning, lockvalv och nödvalv, backup, återställning och pris – plus var Velcrypt passar in. Neutralt."
 h1: "Vaultaire vs Keepsafe"
 navTitle: "Vaultaire vs Keepsafe"
-answer: "Vaultaire och Keepsafe döljer båda bilder på iPhone men på olika sätt. Vaultaire har enligt sin webbplats mönsterlås på 5×5-rutnät, inget konto, flera dolda valv och krypterad iCloud-backup. Keepsafe har enligt sin App Store-sida konto, PIN-kod med Face ID och valfritt Private Cloud. Velcrypt är ett tredje alternativ: mönsterbaserat som Vaultaire, men helt utan moln och utan datainsamling."
+answer: "Vaultaire och Keepsafe döljer båda bilder på iPhone men på olika sätt. Vaultaire har enligt sin webbplats mönsterlås på 5×5-rutnät, inget konto, flera dolda valv och krypterad iCloud-backup. Keepsafe har enligt sin App Store-sida konto, PIN-kod med Face ID och valfritt Private Cloud. Velcrypt är ett tredje alternativ: mönsterbaserat som Vaultaire, men utan moln och konto, och valvinnehållet lämnar aldrig telefonen."
 keyFacts:
   - "Vaultaire kräver inget konto; Keepsafe använder ett konto kopplat till en e-postadress, enligt sin App Store-sida."
   - "Vaultaire låses upp med ett mönster på ett 5×5-rutnät och saknar medvetet Face ID; Keepsafe använder PIN-kod och stöder Face ID."
@@ -14,7 +14,7 @@ keyFacts:
 primaryKeyword: "vaultaire vs keepsafe"
 keywords: ["keepsafe vs vaultaire", "vaultaire recension", "alternativ till vaultaire", "alternativ till keepsafe", "jämförelse fotovalv iphone", "bästa fotovalv iphone"]
 datePublished: 2026-10-31
-dateModified: 2026-10-31
+dateModified: 2026-11-23
 summary: "Två populära fotovalv för iPhone sida vid sida: konto, upplåsning, lockvalv, backup, återställning och pris. Plus var Velcrypt passar in."
 competitor: "Vaultaire och Keepsafe"
 lastChecked: "oktober 2026"
@@ -41,7 +41,7 @@ Vaultaire och Keepsafe hör till de appar som oftast jämförs när man vill dö
 
 - **Välj Vaultaire** om du vill slippa konto, använda ett mönster i stället för PIN-kod, ha dolda valv, ett nödalternativ och en krypterad iCloud-backup med återställningsfras.
 - **Välj Keepsafe** om du vill ha en välbekant PIN-kod med Face ID, ett kontobaserat moln, intrångsvarningar eller en app som även finns för Android.
-- **Överväg Velcrypt** om du gillar Vaultaires mönstermodell men inte vill ha något i molnet och ingen datainsamling alls, och accepterar att det inte finns någon automatisk backup eller återställningsfras.
+- **Överväg Velcrypt** om du gillar Vaultaires mönstermodell men inte vill ha något i molnet och ingen analys av ditt valv, och accepterar att det inte finns någon automatisk backup eller återställningsfras.
 
 ## Jämförelse av funktioner
 
@@ -57,7 +57,7 @@ Vaultaire och Keepsafe hör till de appar som oftast jämförs när man vill dö
 | Synk mellan enheter | iPhone och iPad, med Pro | Via konto och moln | Erbjuds inte |
 | Återställning om du glömmer | Återställningsfras på 9 ord | Varierar; kontobaserad återställning kan finnas | Ingen |
 | Intrångsvarningar | Erbjuds inte | Erbjuds i premium | Erbjuds inte |
-| Analys | På som standard, kan stängas av, enligt integritetspolicyn | Inte angivet här; se integritetsetiketten | Ingen; ”Data samlas inte in” |
+| Analys | På som standard, kan stängas av, enligt integritetspolicyn | Inte angivet här; se integritetsetiketten | Ingen av valvinnehållet; integritetsetikett ”Data som inte länkas till dig: Köp” <!-- TODO verify iOS label --> |
 | Gratisversion | Upp till 3 valv, 100 bilder och 10 videor | Gratisnivå med begränsningar | 1 valv, upp till 50 objekt |
 | Betalplaner (USD) | $1.99/vecka, $5.99/månad, $19.99/år (7 dagars provperiod), $39.99 livstid, familjeplaner | Premiumabonnemang | $1.99/vecka, $19.99/år (3 dagars provperiod), $39.99 livstid (se [priser](id:pricing)) |
 | Plattformar | iPhone och iPad (iOS 17+) | iOS och Android | iPhone (iOS 17+) |
@@ -72,7 +72,7 @@ Keepsafe är byggt kring ett konto. Enligt sin App Store-sida registrerar du dig
 
 Vaultaire går motsatt väg när det gäller konton: det finns ingen registrering, och mönstret är självt nyckeln. Ett moln finns ändå. Enligt Vaultaires webbplats ingår en krypterad backup till din egen iCloud i gratisversionen och är påslagen som standard, och en återställningsfras på 9 ord låter dig återställa ett valv om du glömmer mönstret. Filerna krypteras på telefonen innan de lämnar den.
 
-Velcrypt tar ytterligare ett steg i samma riktning. Det finns inget konto och inget moln av något slag, valvdata undantas från iCloud- och datorsäkerhetskopior, och appen gör inga nätverksanrop. Avvägningen är verklig: om du tappar bort telefonen eller glömmer mönstret kan ingen återställa valvet, om du inte själv har skapat en krypterad säkerhetskopia under Inställningar → Säkerhetskopiering. Detaljerna finns på [offline utan konto](id:offline-no-account).
+Velcrypt tar ytterligare ett steg i samma riktning. Det finns inget konto och inget moln av något slag, valvdata undantas från iCloud- och datorsäkerhetskopior, och valvinnehållet lämnar aldrig telefonen; appen går bara ut på nätet för köp i appen. Avvägningen är verklig: om du tappar bort telefonen eller glömmer mönstret kan ingen återställa valvet, om du inte själv har skapat en krypterad säkerhetskopia under Inställningar → Säkerhetskopiering. Detaljerna finns på [offline utan konto](id:offline-no-account).
 
 ## Upplåsning: mönster mot PIN-kod och Face ID
 
@@ -121,8 +121,8 @@ Både Vaultaire och Velcrypt kostar $1.99 i veckan, $19.99 om året eller $39.99
 
 ## När Velcrypt kan passa dig bättre
 
-- **Du vill att ingenting lämnar telefonen.** Inget moln, ingen synk, inga nätverksanrop och ingen analys.
-- **Du vill ha en app som inte samlar in några data.** Velcrypts integritetsetikett i App Store är ”Data samlas inte in”.
+- **Du vill att valvet stannar i telefonen.** Inget moln, ingen synk och ingen analys av valvinnehållet; den enda nätverkstrafiken gäller köp i appen.
+- **Du vill ha en app som samlar in nästan inga data.** Velcrypts integritetsetikett i App Store anger bara ”Data som inte länkas till dig: Köp”.
 - **Du vill ha en permanent nödradering.** Ingen kan återställa de raderade valven, inte ens du, om du inte har sparat en säkerhetskopia.
 - **Du gillar Vaultaires mönstermodell** men inte molnet som följer med.
 

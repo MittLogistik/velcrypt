@@ -14,7 +14,7 @@ keyFacts:
 primaryKeyword: "déni plausible chiffrement"
 keywords: ["qu’est-ce que le déni plausible", "chiffrement niable", "volume caché expliqué", "déni plausible coffre-fort photo", "coffre niable iphone"]
 datePublished: 2026-10-21
-dateModified: 2026-10-31
+dateModified: 2026-11-23
 summary: "Le concept derrière les volumes cachés et les coffres leurres, comment Velcrypt l’utilise avec les schémas inconnus, et ce qu’il ne peut pas faire."
 category: security
 order: 42
@@ -110,4 +110,4 @@ La technologie fournit la possibilité ; votre comportement fournit la plausibil
 
 ## La place de Velcrypt
 
-Velcrypt associe une structure niable à un chiffrement solide : AES-256-GCM via Apple CryptoKit, clés dérivées de votre schéma par PBKDF2-HMAC-SHA512 (au moins 600 000 itérations) et clés par fichier dérivées avec HKDF. Tout reste sur l’appareil, sans compte ni serveur susceptible de révéler combien de coffres vous avez. La [page sur le chiffrement](id:encryption) donne les détails, et la [présentation de la sécurité](id:security) liste les menaces qu’il n’est pas conçu pour arrêter.
+Velcrypt associe une structure niable à un chiffrement solide : AES-256-GCM via Apple CryptoKit, clés dérivées de votre schéma par PBKDF2-HMAC-SHA512 (au moins 600 000 itérations) et clés par fichier dérivées avec HKDF. Tout reste sur l’appareil, sans compte ni copie dans le cloud susceptible de révéler combien de coffres vous avez. La [page sur le chiffrement](id:encryption) donne les détails, et la [présentation de la sécurité](id:security) liste les menaces qu’il n’est pas conçu pour arrêter.

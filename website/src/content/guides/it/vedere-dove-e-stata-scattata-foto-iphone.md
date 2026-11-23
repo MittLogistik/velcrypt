@@ -14,7 +14,7 @@ keyFacts:
 primaryKeyword: "vedere dove è stata scattata una foto iphone"
 keywords: ["posizione foto iphone", "scoprire dove è stata fatta una foto", "vedere metadati foto iphone", "mappa foto iphone", "rimuovere posizione foto iphone", "disattivare posizione fotocamera iphone"]
 datePublished: 2026-10-31
-dateModified: 2026-10-31
+dateModified: 2026-11-23
 summary: "Trova la posizione e gli altri metadati di una foto nell’app Foto, guarda la libreria su una mappa e controlla quale posizione condividi."
 category: practical
 order: 61
@@ -145,4 +145,4 @@ Qualsiasi app a cui dai accesso completo alle foto può leggere i metadati di tu
 
 ## Dove si inserisce Velcrypt
 
-Velcrypt non modifica né rimuove i metadati: protegge le foto. Le foto che importi in una cassaforte vengono cifrate sull’iPhone con AES-256-GCM, quindi né il contenuto né le posizioni incorporate possono essere letti da altre app o da chi sfoglia la tua libreria. Quando [elimini gli originali da Foto](id:delete-original-photos-after-import), quelle immagini spariscono anche dalla mappa di Foto. Ogni sequenza 5×5 apre la propria cassaforte, senza account, e tutto resta offline sull’iPhone. Vedi [come nascondere le foto su iPhone](id:hide-photos-iphone) per capire come funziona.
+Velcrypt non modifica né rimuove i metadati: protegge le foto. Le foto che importi in una cassaforte vengono cifrate sull’iPhone con AES-256-GCM, quindi né il contenuto né le posizioni incorporate possono essere letti da altre app o da chi sfoglia la tua libreria. Quando [elimini gli originali da Foto](id:delete-original-photos-after-import), quelle immagini spariscono anche dalla mappa di Foto. Ogni sequenza 5×5 apre la propria cassaforte, senza account, e tutto ciò che contiene resta sull’iPhone. Vedi [come nascondere le foto su iPhone](id:hide-photos-iphone) per capire come funziona.

@@ -14,7 +14,7 @@ keyFacts:
 primaryKeyword: "riparazione iphone privacy foto"
 keywords: ["nascondere foto prima della riparazione", "il centro riparazioni vede le mie foto", "codice iphone in riparazione", "proteggere i dati iphone in riparazione", "consigli privacy riparazione telefono"]
 datePublished: 2026-10-21
-dateModified: 2026-10-22
+dateModified: 2026-11-23
 summary: "Cosa potrebbe vedere un tecnico sul tuo iPhone, come prepararti e perché serve un piano di backup prima di consegnarlo."
 group: everyday
 schemaType: Article
@@ -65,7 +65,7 @@ Le foto importate sono copie, quindi ricordati di [eliminare gli originali](id:d
 
 ## Il compromesso, detto con onestà: i backup
 
-Ecco cosa devi valutare con attenzione. I dati delle casseforti Velcrypt sono **esclusi dai backup di iCloud e del computer**. È voluto, perché nulla lascia il dispositivo, ma significa che:
+Ecco cosa devi valutare con attenzione. I dati delle casseforti Velcrypt sono **esclusi dai backup di iCloud e del computer**. È voluto, perché i contenuti delle casseforti non lasciano il dispositivo, ma significa che:
 
 - Se la riparazione termina con un iPhone inizializzato o sostituito, la cassaforte non può essere ripristinata da Velcrypt né da un backup di iCloud.
 - Prima di consegnare il telefono, crea un backup cifrato di ogni cassaforte in Impostazioni → Backup e salva i file fuori dall'iPhone, per esempio su un computer. Dopo la riparazione li ripristini con la password del backup.

@@ -14,7 +14,7 @@ keyFacts:
 primaryKeyword: "wo wurde das foto aufgenommen iphone"
 keywords: ["aufnahmeort foto iphone", "foto standort anzeigen iphone", "foto metadaten anzeigen iphone", "fotos auf karte anzeigen iphone", "standort aus foto entfernen iphone", "kamera standort deaktivieren iphone"]
 datePublished: 2026-10-31
-dateModified: 2026-10-31
+dateModified: 2026-11-23
 summary: "Standort und weitere Metadaten eines Fotos in der App „Fotos“ finden, die Mediathek auf einer Karte sehen und steuern, welchen Ort du teilst."
 category: practical
 order: 61
@@ -143,4 +143,4 @@ Jede App, der du vollen Zugriff auf deine Fotos gibst, kann die Metadaten aller 
 
 ## Wo Velcrypt ins Spiel kommt
 
-Velcrypt bearbeitet keine Metadaten und entfernt sie nicht – es schützt die Fotos. Fotos, die du in einen Tresor importierst, werden auf deinem iPhone mit AES-256-GCM verschlüsselt. Weder ihr Inhalt noch die eingebetteten Standorte lassen sich von anderen Apps oder von jemandem lesen, der durch deine Mediathek blättert. Sobald du [die Originale aus Fotos löschst](id:delete-original-photos-after-import), verschwinden diese Bilder auch von der Karte in Fotos. Jedes 5×5-Muster öffnet seinen eigenen Tresor, ohne Konto, und alles bleibt offline auf deinem iPhone. Wie das funktioniert, erfährst du unter [Fotos auf dem iPhone verstecken](id:hide-photos-iphone).
+Velcrypt bearbeitet keine Metadaten und entfernt sie nicht – es schützt die Fotos. Fotos, die du in einen Tresor importierst, werden auf deinem iPhone mit AES-256-GCM verschlüsselt. Weder ihr Inhalt noch die eingebetteten Standorte lassen sich von anderen Apps oder von jemandem lesen, der durch deine Mediathek blättert. Sobald du [die Originale aus Fotos löschst](id:delete-original-photos-after-import), verschwinden diese Bilder auch von der Karte in Fotos. Jedes 5×5-Muster öffnet seinen eigenen Tresor, ohne Konto, und alles darin bleibt auf deinem iPhone. Wie das funktioniert, erfährst du unter [Fotos auf dem iPhone verstecken](id:hide-photos-iphone).

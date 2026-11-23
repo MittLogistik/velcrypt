@@ -14,7 +14,7 @@ keyFacts:
 primaryKeyword: "stocker ses papiers d’identité sur iphone"
 keywords: ["photo de passeport sur iphone sécurisée", "cacher des photos médicales iphone", "carte vitale sur iphone", "documents privés iphone", "ordonnance photo confidentialité", "protéger ses papiers d’identité iphone"]
 datePublished: 2026-10-21
-dateModified: 2026-10-22
+dateModified: 2026-11-23
 summary: "Passeports, cartes d’assurance et photos médicales méritent mieux que la pellicule. Où ils fuient sur iPhone et comment les protéger."
 group: sensitive
 schemaType: Article
@@ -59,7 +59,7 @@ L’album « Masqués » aide à sortir les documents de la grille principale, e
 
 Velcrypt est un coffre pour iPhone dédié aux photos, aux vidéos et aux [documents privés](id:private-documents). Vous pouvez importer des PDF et d’autres fichiers depuis l’app Fichiers ainsi que des photos de votre photothèque, puis les classer en albums — par exemple « Identité », « Assurance » et « Santé ».
 
-Chaque coffre est protégé par un [chiffrement AES-256-GCM](id:encryption), avec des clés dérivées d’un schéma tracé sur une grille 5×5. Rien n’est envoyé : pas de compte, pas de serveur, aucune statistique sur le contenu des coffres. Les documents d’un coffre n’apparaissent ni dans la recherche de Photos, ni dans les Souvenirs, les widgets ou les sélecteurs de photos des autres apps.
+Chaque coffre est protégé par un [chiffrement AES-256-GCM](id:encryption), avec des clés dérivées d’un schéma tracé sur une grille 5×5. Rien n’est envoyé : pas de compte, pas de cloud, aucune statistique sur le contenu des coffres. Les documents d’un coffre n’apparaissent ni dans la recherche de Photos, ni dans les Souvenirs, les widgets ou les sélecteurs de photos des autres apps.
 
 Quand vous devez envoyer un document — à un médecin ou à un service des visas — vous pouvez utiliser l’export sécurisé pour partager uniquement ce fichier, puis supprimer la copie exportée.
 

@@ -14,7 +14,7 @@ keyFacts:
 primaryKeyword: "velcrypt kit de imprensa"
 keywords: ["logo velcrypt", "kit de mídia velcrypt", "ficha técnica velcrypt", "cores da marca velcrypt"]
 datePublished: 2026-10-21
-dateModified: 2026-10-22
+dateModified: 2026-11-23
 schemaType: WebPage
 order: 8
 related: [about, security, features, pricing]
@@ -37,7 +37,7 @@ O Velcrypt é um app para iPhone para fotos, vídeos e documentos privados. Os a
 
 ### 100 palavras
 
-O Velcrypt é um app nativo para iPhone que guarda fotos, vídeos e documentos privados em cofres criptografados no aparelho. Em vez de Face ID ou PIN, você abre um cofre desenhando um padrão em uma grade de 5×5 pontos — um segredo que existe apenas na sua memória. Cada padrão é um cofre próprio, e um padrão que o app nunca viu abre um cofre vazio, então nada revela quantos cofres existem. Os arquivos são criptografados com AES-256-GCM pelo Apple CryptoKit. Não há conta, servidor nem rastreamento do conteúdo dos cofres. O Velcrypt tem uma versão grátis, backup criptografado grátis e um upgrade Premium opcional.
+O Velcrypt é um app nativo para iPhone que guarda fotos, vídeos e documentos privados em cofres criptografados no aparelho. Em vez de Face ID ou PIN, você abre um cofre desenhando um padrão em uma grade de 5×5 pontos — um segredo que existe apenas na sua memória. Cada padrão é um cofre próprio, e um padrão que o app nunca viu abre um cofre vazio, então nada revela quantos cofres existem. Os arquivos são criptografados com AES-256-GCM pelo Apple CryptoKit. Não há conta, nuvem nem rastreamento do conteúdo dos cofres. O Velcrypt tem uma versão grátis, backup criptografado grátis e um upgrade Premium opcional.
 
 ## Ficha técnica
 
@@ -53,7 +53,7 @@ O Velcrypt é um app nativo para iPhone que guarda fotos, vídeos e documentos p
 | Desbloqueio | Padrão em uma grade de 5×5 pontos; sem Face ID nem Touch ID por design |
 | Cofres | Cada padrão é um cofre próprio; sem lista de cofres |
 | Criptografia | AES-256-GCM (Apple CryptoKit); derivação de chave PBKDF2-HMAC-SHA512 |
-| Dados | 100% no aparelho; sem conta, sem sincronização na nuvem, sem anúncios |
+| Dados | Conteúdo dos cofres 100% no aparelho; sem conta, sem sincronização na nuvem, sem anúncios; rede só para compras no app (App Store, RevenueCat) |
 | Backup | Arquivo .velcrypt criptografado e protegido por senha, criado manualmente; grátis |
 | Padrão de coação | Sim (Premium): abre um cofre de fachada e apaga de forma permanente os outros cofres |
 | Contato para imprensa | press@velcrypt.app |
@@ -86,7 +86,7 @@ Alguns pontos ajudam a manter a cobertura precisa:
 
 - O Velcrypt **não** passou por auditoria independente. Por favor, não o descreva como auditado.
 - O backup criptografado está disponível e é grátis. O padrão de coação está disponível com o Premium; descreva-o como um recurso de segurança pessoal, não como um jeito de driblar a polícia ou o controle de fronteira.
-- O Velcrypt não consegue recuperar padrões esquecidos; isso é uma consequência deliberada de não haver conta nem servidor.
+- O Velcrypt não consegue recuperar padrões esquecidos; isso é uma consequência deliberada de não haver conta nem nuvem.
 - Ainda não há cobertura de imprensa para citar, e não divulgamos número de usuários nem avaliações.
 
 Leia [sobre o Velcrypt](id:about) para conhecer os princípios por trás do app e [preços](id:pricing) para saber o que o Premium inclui.

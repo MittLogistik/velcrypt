@@ -14,7 +14,7 @@ keyFacts:
 primaryKeyword: "velcrypt vs private photo vault"
 keywords: ["private photo vault alternative", "private photo vault vergleich", "private photo vault vs", "foto tresor köder passwort", "foto tresor mit mustersperre"]
 datePublished: 2026-10-21
-dateModified: 2026-10-22
+dateModified: 2026-11-23
 summary: "PIN-Tresor mit Köder- und Einbruchsfunktionen gegen einen kontofreien, verschlüsselten Tresor mit Mustersperre. Neutral nebeneinander."
 competitor: "Private Photo Vault"
 lastChecked: "Oktober 2026"
@@ -91,7 +91,7 @@ Für Private Photo Vault haben wir zum Zeitpunkt des Schreibens keine vergleichb
 ## Wann Velcrypt besser passen kann
 
 - **Du willst Tresore, die sich nicht gegenseitig verraten.** Keine Tresorliste, keine Fehlermeldung bei unbekannten Mustern.
-- **Du willst kein Konto und keine Server.** Siehe [offline, ohne Konto](id:offline-no-account).
+- **Du willst kein Konto und keine Cloud.** Siehe [offline, ohne Konto](id:offline-no-account).
 - **Du willst dokumentierte Verschlüsselung.** Algorithmen und Schlüsselverwaltung sind öffentlich.
 - **Du willst auch Dokumente speichern.** Velcrypt importiert neben Fotos und Videos auch Dateien aus der App „Dateien“.
 

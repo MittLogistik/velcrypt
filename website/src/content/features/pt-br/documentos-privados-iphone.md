@@ -14,7 +14,7 @@ keyFacts:
 primaryKeyword: "guardar documentos no iphone com segurança"
 keywords: ["proteger pdf com senha iphone", "cofre de documentos iphone", "esconder documentos iphone", "guardar rg e cnh no celular", "passaporte digitalizado seguro iphone"]
 datePublished: 2026-10-21
-dateModified: 2026-10-22
+dateModified: 2026-11-23
 summary: "Importe PDFs, digitalizações e cópias de documentos do Arquivos para um cofre criptografado, veja offline e exporte só quando precisar."
 status: available
 schemaType: WebPage
@@ -28,7 +28,7 @@ faq:
   - q: "Posso enviar um documento do meu cofre para alguém?"
     a: "Sim, exportando-o. A exportação coloca uma cópia descriptografada fora do cofre, por exemplo no Arquivos ou em um destino do menu Compartilhar. Essa cópia não é mais protegida pelo Velcrypt, então apague-a quando terminar."
   - q: "É seguro guardar documentos no iPhone com o Velcrypt? Eles são enviados ou sincronizados?"
-    a: "Não são enviados nem sincronizados. O Velcrypt não tem servidores, conta nem sincronização na nuvem. Os documentos ficam criptografados no seu iPhone, fora dos backups do iCloud e do computador. Para ter uma cópia, crie um backup criptografado em Ajustes → Backup."
+    a: "Não são enviados nem sincronizados. O Velcrypt não tem conta nem sincronização na nuvem e nunca envia o conteúdo do cofre. Os documentos ficam criptografados no seu iPhone, fora dos backups do iCloud e do computador. Para ter uma cópia, crie um backup criptografado em Ajustes → Backup."
 ---
 
 Passaportes, carteirinhas do plano de saúde, laudos médicos e contratos assinados costumam acabar como arquivos soltos em Downloads ou como fotos no rolo da câmera. O Velcrypt dá a eles um lugar próprio e criptografado no seu iPhone, separado de tudo o que você navega no dia a dia.

@@ -14,7 +14,7 @@ keyFacts:
 primaryKeyword: "velcrypt vs private photo vault"
 keywords: ["alternativa ao private photo vault", "private photo vault é seguro", "private photo vault comparação", "cofre de fotos com senha falsa", "cofre de fotos com padrão"]
 datePublished: 2026-10-21
-dateModified: 2026-10-22
+dateModified: 2026-11-23
 summary: "Cofre com PIN, senha de fachada e alerta de invasão versus cofre criptografado por padrão e sem conta. Comparação neutra, lado a lado."
 competitor: "Private Photo Vault"
 lastChecked: "outubro de 2026"
@@ -91,7 +91,7 @@ Para o Private Photo Vault, não encontramos uma descrição técnica pública e
 ## Quando o Velcrypt pode ser melhor para você
 
 - **Você quer cofres que não revelam uns aos outros.** Sem lista de cofres, sem erro para padrões desconhecidos.
-- **Você não quer conta nem servidores.** Veja [offline e sem conta](id:offline-no-account).
+- **Você não quer conta nem nuvem.** Veja [offline e sem conta](id:offline-no-account).
 - **Você quer criptografia documentada.** Os algoritmos e o tratamento das chaves são públicos.
 - **Você também quer guardar documentos.** O Velcrypt importa arquivos do app Arquivos, junto com fotos e vídeos.
 

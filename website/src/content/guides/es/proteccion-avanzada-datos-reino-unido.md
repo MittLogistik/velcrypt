@@ -20,7 +20,7 @@ keywords:
   - "apple puerta trasera reino unido"
   - "protección de datos avanzada no disponible"
 datePublished: 2026-10-31
-dateModified: 2026-10-31
+dateModified: 2026-11-23
 summary: "Por qué desapareció ADP en Reino Unido, qué sigue cifrado de extremo a extremo, cómo va el litigio y cómo mantener tus fotos fuera de iCloud."
 category: apple
 order: 63
@@ -119,7 +119,7 @@ No puedes tener ADP, pero sí decidir qué llega a iCloud. De menos a más esfue
 
 Sin ADP, la forma más fiable de mantener una foto lejos de los servidores de Apple es no subirla. Una bóveda en el dispositivo cifra los archivos en el iPhone, con claves que nunca salen de él.
 
-Velcrypt funciona así. Las fotos, los videos y los documentos que importas se cifran con AES-256-GCM, con claves derivadas de un patrón de 5×5 que dibujas ([cómo funciona el cifrado](id:encryption)). No hay cuenta ni servidor, y el contenido de la bóveda queda excluido de las copias de iCloud y del ordenador ([en el dispositivo, sin cuenta](id:offline-no-account)). Cada patrón abre su propia bóveda, así que puedes tener una bóveda señuelo por si alguien insiste en que abras la app.
+Velcrypt funciona así. Las fotos, los videos y los documentos que importas se cifran con AES-256-GCM, con claves derivadas de un patrón de 5×5 que dibujas ([cómo funciona el cifrado](id:encryption)). No hay cuenta ni nube, y el contenido de la bóveda queda excluido de las copias de iCloud y del ordenador ([en el dispositivo, sin cuenta](id:offline-no-account)). Cada patrón abre su propia bóveda, así que puedes tener una bóveda señuelo por si alguien insiste en que abras la app.
 
 Después de importar, borra los originales de la fototeca y de Eliminado, o seguirán sincronizándose; consulta [borrar las fotos originales tras importarlas](id:delete-original-photos-after-import). Si quieres una red de seguridad, Velcrypt puede crear un archivo de copia cifrado, protegido con una contraseña de copia que tú eliges. El archivo se cifra antes de salir de la app, así que aunque lo guardes en iCloud Drive con protección estándar, Apple solo almacena texto cifrado.
 

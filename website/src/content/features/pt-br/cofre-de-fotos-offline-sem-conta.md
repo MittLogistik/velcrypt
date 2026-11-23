@@ -1,22 +1,23 @@
 ---
 pageId: offline-no-account
-title: "Cofre de fotos offline, sem conta, sem nuvem e sem servidor"
-description: "O Velcrypt funciona inteiro no seu iPhone: sem conta, sem e-mail, sem servidores, sem uploads e sem análise do conteúdo do cofre. Veja o que isso muda."
-h1: "Totalmente offline, sem conta"
+title: "Cofre de fotos offline, sem conta e sem nuvem"
+description: "O Velcrypt mantém seu cofre no seu iPhone: sem conta, sem e-mail, sem nuvem, sem uploads e sem análise do conteúdo do cofre. Veja o que isso muda."
+h1: "Cofre offline, sem conta"
 navTitle: "Offline, sem conta"
-answer: "O Velcrypt roda inteiramente no seu iPhone. Não há conta, cadastro, e-mail, servidor nem upload, e nenhuma análise do que você guarda. Os dados do cofre também ficam fora dos backups do iCloud e do computador. Um padrão esquecido não tem recuperação, e um celular perdido só tem se você tiver criado um backup criptografado."
+answer: "O cofre do Velcrypt roda inteiramente no seu iPhone e funciona offline. Não há conta, cadastro, e-mail, nuvem nem upload, e nenhuma análise do que você guarda. Só as compras opcionais no app usam a internet. Os dados do cofre também ficam fora dos backups do iCloud e do computador. Um padrão esquecido não tem recuperação, e um celular perdido só tem se você tiver criado um backup criptografado."
 keyFacts:
   - "Sem conta, cadastro ou endereço de e-mail."
-  - "Sem servidores e sem uploads; os arquivos do cofre só saem do celular se você exportar ou fizer backup."
+  - "Sem nuvem e sem uploads; os arquivos do cofre só saem do celular se você exportar ou fizer backup."
   - "Nenhuma análise do conteúdo do cofre."
+  - "O único tráfego de rede é para compras no app, pela App Store da Apple e pela RevenueCat."
   - "Os dados do cofre ficam fora dos backups do iCloud e do Finder/iTunes."
   - "Backup criptografado grátis: um arquivo .velcrypt que você cria e guarda onde quiser."
   - "A contrapartida: um padrão ou uma senha de backup esquecidos não podem ser recuperados."
 primaryKeyword: "cofre de fotos sem conta"
 keywords: ["cofre de fotos offline", "app de fotos privadas sem nuvem", "cofre de fotos sem cadastro", "cofre offline iphone", "cofre de fotos só no celular"]
 datePublished: 2026-10-21
-dateModified: 2026-10-22
-summary: "Sem conta, sem servidores, sem uploads, sem análise de conteúdo. Tudo fica no seu iPhone, com uma contrapartida honesta na recuperação."
+dateModified: 2026-11-23
+summary: "Sem conta, sem nuvem, sem uploads, sem análise de conteúdo. Seu cofre fica no seu iPhone, com uma contrapartida honesta na recuperação."
 status: available
 schemaType: WebPage
 order: 5
@@ -26,13 +27,15 @@ faq:
     a: "Não. Não há cadastro, login nem e-mail. Você abre o app e desenha um padrão; é só isso."
   - q: "Os arquivos do meu cofre vão para o backup do iCloud?"
     a: "Não. Os dados do cofre ficam fora do iCloud e dos backups do computador feitos com o Finder ou o iTunes. Seus arquivos existem apenas no seu iPhone, a não ser que você mesmo crie um backup criptografado."
+  - q: "O Velcrypt precisa de conexão com a internet?"
+    a: "Não para o cofre. Desbloquear, importar, visualizar e fazer backup funcionam offline. O app só se conecta à internet para compras opcionais no app, pela App Store da Apple e pela RevenueCat, e esse tráfego nunca contém conteúdo do cofre."
   - q: "O que acontece com o meu cofre se eu perder o celular?"
     a: "Se você não tiver um backup, o cofre se perde junto: nada fica guardado em servidor, e nem você nem o Velcrypt conseguem restaurá-lo. Se você criou um backup criptografado e o salvou fora do celular, pode restaurá-lo em um novo iPhone com a senha de backup."
   - q: "Um cofre de fotos sem conta pode ter backup?"
     a: "Sim. O Velcrypt tem um backup criptografado grátis em Ajustes → Backup. Ele cria um arquivo .velcrypt do cofre aberto, protegido por uma senha que você escolhe. Você salva o arquivo no app Arquivos, no iCloud Drive ou em um computador, e o Velcrypt nunca o recebe."
 ---
 
-Muitos apps de cofre começam pedindo o seu e-mail. O Velcrypt não pede nada. Não há onde se cadastrar, onde fazer login nem nada em um servidor que possa vazar, porque não existe servidor. Esta página explica o que isso significa na prática, incluindo o lado negativo.
+Muitos apps de cofre começam pedindo o seu e-mail. O Velcrypt não pede nada. Não há onde se cadastrar, onde fazer login nem arquivos seus em um servidor que possam vazar, porque o seu cofre nunca sai do celular. Esta página explica o que isso significa na prática, incluindo o lado negativo.
 
 ## O que “offline” significa no Velcrypt
 
@@ -40,9 +43,11 @@ Um cofre offline é aquele que armazena e criptografa tudo no próprio aparelho,
 
 - **Sem conta.** Sem nome de usuário, redefinição de senha ou perfil.
 - **Sem e-mail ou número de telefone.** O Velcrypt nunca pergunta quem você é.
-- **Sem servidores.** Não existe uma nuvem do Velcrypt guardando seus arquivos ou chaves.
+- **Sem nuvem.** Não existe uma nuvem nem um servidor do Velcrypt guardando seus arquivos ou chaves.
 - **Sem uploads.** As fotos, os vídeos e os documentos que você importa ficam no seu iPhone.
 - **Sem análise do conteúdo do cofre.** Nada sobre o que você guarda, quantos itens tem ou o que eles mostram é coletado.
+
+A única exceção ao “offline” é a compra do Premium. Para mostrar a oferta Premium e para concluir, verificar ou restaurar uma compra, o app se conecta à App Store da Apple e à RevenueCat, nossa provedora de compras. Elas recebem seu histórico de compras do Velcrypt e um ID anônimo, nunca o conteúdo do cofre, seus padrões ou chaves. A [política de privacidade](id:privacy) lista exatamente o que é tratado.
 
 Seus arquivos são criptografados no celular com chaves derivadas do seu [padrão](id:pattern-lock), como descrito na página de [criptografia](id:encryption). As chaves nunca existem em nenhum outro lugar.
 

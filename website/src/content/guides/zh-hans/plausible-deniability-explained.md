@@ -14,7 +14,7 @@ keyFacts:
 primaryKeyword: "合理否认 加密"
 keywords: ["合理否认是什么", "可否认加密", "隐藏卷是什么", "私密相册 合理否认", "iPhone 可否认保险箱"]
 datePublished: 2026-10-21
-dateModified: 2026-10-22
+dateModified: 2026-11-23
 summary: "隐藏卷和诱饵保险箱背后的概念、Velcrypt“未知图案”设计如何运用它，以及它坦白说做不到的事。"
 category: security
 order: 42
@@ -110,4 +110,4 @@ Velcrypt 并不声称能隐藏设备上存有加密数据这一事实。加密�
 
 ## Velcrypt 的定位
 
-Velcrypt 把可否认的结构和强加密结合在一起：通过 Apple CryptoKit 使用 AES-256-GCM，用 PBKDF2-HMAC-SHA512（至少 600,000 次迭代）从你的图案派生密钥，并用 HKDF 派生每个文件的密钥。一切都留在设备上，没有账户，也没有可能透露你有多少个保险箱的服务器。[加密页面](id:encryption) 有详细介绍，[安全概览](id:security) 则列出了它在设计上无法阻止的威胁。
+Velcrypt 把可否认的结构和强加密结合在一起：通过 Apple CryptoKit 使用 AES-256-GCM，用 PBKDF2-HMAC-SHA512（至少 600,000 次迭代）从你的图案派生密钥，并用 HKDF 派生每个文件的密钥。一切都留在设备上，没有账户，也没有可能透露你有多少个保险箱的云端副本。[加密页面](id:encryption) 有详细介绍，[安全概览](id:security) 则列出了它在设计上无法阻止的威胁。

@@ -1,29 +1,32 @@
 ---
 pageId: privacy
 title: "Política de privacidad de Velcrypt"
-description: "Privacidad en Velcrypt: la app no recopila datos personales, el contenido de las bóvedas no sale de tu iPhone y la web no usa cookies ni rastreo."
+description: "Privacidad en Velcrypt: tus bóvedas no salen de tu iPhone, no hay cuenta, las compras pasan por Apple y RevenueCat y la web no usa cookies."
 h1: "Política de privacidad"
 navTitle: "Política de privacidad"
-answer: "La app Velcrypt no recopila datos personales: no hay cuenta, el contenido de las bóvedas nunca se nos envía (ni siquiera las copias de seguridad que crees) y no hay anuncios ni analítica sobre lo que guardas. La web no instala cookies ni ejecuta scripts de rastreo."
+answer: "El contenido de las bóvedas nunca sale de tu iPhone, no hay cuenta y no hay anuncios ni analítica sobre lo que guardas. La app solo se conecta a internet para las compras opcionales: Apple y nuestro proveedor de compras RevenueCat reciben tu historial de compras de Velcrypt y un identificador anónimo, nunca tu nombre, tu email ni el contenido de tus bóvedas. La web no instala cookies ni rastrea."
 keyFacts:
-  - "La app no recopila datos personales y no requiere cuenta."
-  - "El contenido de las bóvedas se cifra en tu iPhone y nunca se nos envía."
-  - "Las copias de seguridad se quedan donde tú las guardes; Velcrypt nunca las recibe."
-  - "Las compras las gestiona Apple; no recibimos datos de pago."
+  - "El contenido de las bóvedas se cifra en tu iPhone y nunca se nos envía, ni a nadie más."
+  - "No hace falta cuenta, y la bóveda funciona por completo sin conexión."
+  - "Las compras pasan por Apple y RevenueCat; ven el historial de compras y un identificador anónimo, no tu nombre, tu email ni tu bóveda."
+  - "Sin identificador de publicidad, sin anuncios y sin rastreo entre apps."
   - "La web no usa cookies ni scripts de analítica o rastreo."
-  - "Fecha de entrada en vigor: 22 de octubre de 2026 (borrador pendiente de revisión legal)."
+  - "Las copias de seguridad se quedan donde tú las guardes; Velcrypt nunca las recibe."
+  - "Fecha de entrada en vigor: 23 de noviembre de 2026 (borrador pendiente de revisión legal)."
 primaryKeyword: "política de privacidad velcrypt"
 keywords: ["privacidad velcrypt", "datos que recopila velcrypt", "velcrypt recopila datos", "política de privacidad bóveda de fotos"]
 datePublished: 2026-10-21
-dateModified: 2026-10-22
+dateModified: 2026-11-23
 schemaType: WebPage
 order: 6
 related: [terms, security, offline-no-account, support, about]
 faq:
   - q: "¿Velcrypt recopila algún dato sobre mí?"
-    a: "La app no recopila datos personales y no tiene cuenta. Si en los ajustes de iOS has elegido compartir análisis con los desarrolladores de apps, Apple puede compartir con nosotros datos de fallos y diagnóstico; nunca incluyen el contenido de tus bóvedas."
+    a: "Muy pocos, y nunca el contenido de tus bóvedas. No hay cuenta. Para las compras dentro de la app, nuestro proveedor de compras RevenueCat recibe tu historial de compras de Velcrypt en el App Store, un identificador de usuario anónimo y datos técnicos básicos, como la versión de la app y de iOS; nada de esto está vinculado a tu identidad. Si en los ajustes de iOS has elegido compartir análisis con los desarrolladores de apps, Apple también puede compartir con nosotros datos de fallos y diagnóstico."
   - q: "¿Puede Velcrypt entregar mis fotos a alguien?"
-    a: "No. El contenido de tus bóvedas se cifra en tu iPhone y nunca se nos envía, así que no tenemos nada que revelar."
+    a: "No. El contenido de tus bóvedas se cifra en tu iPhone y nunca se nos envía, ni a nadie más, así que no tenemos nada que revelar."
+  - q: "¿Por qué la app Velcrypt se conecta a internet?"
+    a: "Solo para las compras opcionales dentro de la app. La app se comunica con el App Store de Apple y con RevenueCat para mostrar la oferta Premium, completar o restaurar una compra y desbloquear Premium. La bóveda funciona por completo sin conexión, y el contenido de las bóvedas nunca se envía a ningún sitio."
   - q: "¿La web de Velcrypt usa cookies?"
     a: "No. La web no instala cookies ni ejecuta scripts de analítica o rastreo. Nuestro proveedor de alojamiento trata datos estándar de las solicitudes, como las direcciones IP, para servir y proteger el sitio."
 ---
@@ -32,19 +35,19 @@ faq:
 
 **Borrador pendiente de revisión legal.** Esta política describe con exactitud nuestras prácticas actuales, pero su redacción todavía no ha sido revisada por un abogado y puede cambiar antes del lanzamiento.
 
-**Fecha de entrada en vigor:** 22 de octubre de 2026
+**Fecha de entrada en vigor:** 23 de noviembre de 2026
 
-Esta Política de privacidad explica qué información trata Swedish Treats AB, con sede en Suecia y editora de Velcrypt («nosotros»), cuando usas la app Velcrypt para iPhone y el sitio web velcrypt.app. En resumen: la app está diseñada para que nunca recibamos tu contenido, y en todo lo demás recopilamos lo mínimo posible.
+Esta Política de privacidad explica qué información trata Swedish Treats AB, con sede en Suecia y editora de Velcrypt («nosotros»), cuando usas la app Velcrypt para iPhone y el sitio web velcrypt.app. En resumen: la app está diseñada para que el contenido de tus bóvedas nunca salga de tu iPhone, y en todo lo demás recopilamos lo mínimo posible. Los únicos datos que la app envía son los que necesitan las compras opcionales dentro de la app.
 
 ## La app Velcrypt
 
-### No se recopilan datos personales
+### Sin cuenta y con muy pocos datos
 
-La app Velcrypt no recopila datos personales. No hay cuenta, ni registro, ni dirección de email, ni inicio de sesión. No sabemos quién usa la app.
+No hay cuenta, ni registro, ni dirección de email, ni inicio de sesión. No sabemos quién usa la app. La bóveda funciona por completo sin conexión. La app solo se conecta a internet para las compras dentro de la app: se comunica con el App Store de Apple y con RevenueCat, nuestro proveedor de compras, como se explica más abajo en «Compras». Aparte de esos datos de compra, y de los datos de diagnóstico que Apple puede compartir si lo has aceptado, la app no recopila ningún dato sobre ti.
 
 ### El contenido de las bóvedas se queda en tu dispositivo
 
-Las fotos, vídeos y documentos que añades a Velcrypt se cifran en tu iPhone y se guardan allí. Nunca se nos suben a nosotros ni a ningún servidor que gestionemos, y no tenemos forma de verlos, descifrarlos ni recuperarlos. Los datos de las bóvedas también se excluyen de las copias de seguridad de iCloud y del ordenador. El funcionamiento del cifrado se describe en la página del [modelo de seguridad](id:security).
+Las fotos, vídeos y documentos que añades a Velcrypt se cifran en tu iPhone y se guardan allí. Nunca se suben a nosotros, ni a RevenueCat, ni a ningún otro servidor, y no tenemos forma de verlos, descifrarlos ni recuperarlos. Lo mismo vale para tus patrones y tus claves. Los datos de las bóvedas también se excluyen de las copias de seguridad de iCloud y del ordenador. El funcionamiento del cifrado se describe en la página del [modelo de seguridad](id:security).
 
 ### Copias de seguridad cifradas
 
@@ -52,11 +55,36 @@ Si creas una copia de seguridad en Ajustes → Copia de seguridad, Velcrypt gene
 
 ### Sin analítica sobre el contenido, sin anuncios
 
-La app no contiene publicidad y no recopila analítica sobre el contenido de tus bóvedas. No vendemos, alquilamos ni compartimos datos personales, porque no los recopilamos.
+La app no contiene publicidad y no recopila analítica sobre el contenido de tus bóvedas. No recopila el identificador de publicidad (IDFA) y no te rastrea en apps ni sitios web de otras empresas. No vendemos ni alquilamos datos personales, y solo los compartimos con los proveedores de servicios que se describen en esta política.
 
 ### Compras
 
-Cualquier compra, como la mejora Premium opcional, la procesa Apple a través del App Store. Apple gestiona tu pago, las renovaciones de suscripciones y los reembolsos; nosotros no recibimos tu nombre, número de tarjeta ni dirección de facturación. El App Store confirma la compra a la app en tu dispositivo para que pueda desbloquear las funciones correspondientes. El tratamiento que hace Apple de tus datos se describe en [apple.com/privacy](https://www.apple.com/privacy/).
+Cualquier compra, como la mejora Premium opcional, la procesa Apple a través del App Store. Apple gestiona tu pago, las renovaciones de suscripciones y los reembolsos; nosotros no recibimos tu nombre, número de tarjeta ni dirección de facturación. El tratamiento que hace Apple de tus datos se describe en [apple.com/privacy](https://www.apple.com/privacy/).
+
+### RevenueCat, nuestro proveedor de compras
+
+Para gestionar las compras opcionales dentro de la app y mostrar la oferta Premium, la app usa el servicio RevenueCat de RevenueCat, Inc. (EE. UU.). Aparte del App Store de Apple, RevenueCat es el único servicio con el que se conecta la app.
+
+**Qué recibe RevenueCat:**
+
+- tu historial de compras de Velcrypt en el App Store (transacciones y recibos);
+- un identificador de usuario de la app aleatorio y anónimo, generado en tu iPhone; no lo vinculamos con tu nombre, tu email ni tu identidad;
+- datos técnicos básicos necesarios para las solicitudes: versión de la app, versión de iOS, modelo del dispositivo, idioma y país del App Store, moneda, y la dirección IP que lleva cualquier solicitud de red.
+
+RevenueCat no recibe tu nombre, tu dirección de email, tu tarjeta de pago ni ningún contenido de tus bóvedas. La app no recopila el identificador de publicidad (IDFA), la recopilación automática de identificadores del dispositivo de RevenueCat está desactivada, y no hay anuncios ni rastreo entre apps.
+
+**Para qué se usa:**
+
+- validar las compras y desbloquear Premium;
+- restaurar compras;
+- estadísticas de ventas y suscripciones;
+- probar distintos diseños y precios de la oferta Premium (pruebas A/B). El diseño y los textos de la pantalla de la oferta pueden descargarse de RevenueCat.
+
+En el App Store, la etiqueta de privacidad de Velcrypt lo muestra como «Datos no vinculados a ti: Compras» <!-- TODO verify iOS label -->: historial de compras, usado para la funcionalidad de la app y para analítica, no vinculado a tu identidad y no usado para rastrearte.
+
+**Transferencia a EE. UU.** <!-- TODO: legal review --> RevenueCat tiene su sede en Estados Unidos, por lo que estos datos se tratan allí. La transferencia se realiza con las garantías previstas en las condiciones de tratamiento de datos de RevenueCat, como las cláusulas contractuales tipo de la UE.
+
+El tratamiento que hace RevenueCat de los datos se describe en su propia [política de privacidad](https://www.revenuecat.com/privacy).
 
 ### Información que Apple puede compartir con nosotros
 
@@ -82,13 +110,13 @@ Si nos escribes, por ejemplo a support@velcrypt.app, recibimos tu dirección de 
 
 ## Menores
 
-Velcrypt no está dirigida a menores y no recopilamos a sabiendas datos personales de nadie, tampoco de menores. Como la app no recopila datos personales, no hay datos de menores que tratar. Si crees que un menor nos ha enviado información personal por email, contacta con nosotros y la eliminaremos.
+Velcrypt no está dirigida a menores y no recopilamos a sabiendas datos personales de menores. La app no tiene cuenta y nunca pregunta quién eres; los únicos datos de compra que trata son los datos anónimos descritos más arriba. Si crees que un menor nos ha enviado información personal por email, contacta con nosotros y la eliminaremos.
 
 ## Tus derechos
 
 Según dónde vivas, normas como el Reglamento General de Protección de Datos (RGPD) de la UE y del Reino Unido o la California Consumer Privacy Act (CCPA) pueden darte derecho a acceder a tus datos personales, rectificarlos, suprimirlos o limitar su uso, a oponerte a su tratamiento y a recibir una copia de ellos. También tienes derecho a presentar una reclamación ante tu autoridad local de protección de datos.
 
-En la práctica, los únicos datos personales que podemos tener sobre ti son el contenido de los emails que nos hayas enviado y los datos de diagnóstico que Apple comparta si lo has aceptado. Para ejercer cualquiera de tus derechos, escribe a privacy@velcrypt.app. No vendemos datos personales ni los usamos para publicidad segmentada.
+En la práctica, los únicos datos personales que podemos tener sobre ti son el contenido de los emails que nos hayas enviado, los datos de diagnóstico que Apple comparta si lo has aceptado y los datos de compra anónimos que RevenueCat trata por encargo nuestro. Para ejercer cualquiera de tus derechos, escribe a privacy@velcrypt.app. No vendemos datos personales ni los usamos para publicidad segmentada.
 
 ## Seguridad
 
@@ -96,7 +124,7 @@ Protegemos la escasa información que tenemos con medidas técnicas y organizati
 
 ## Cambios en esta política
 
-Si nuestras prácticas cambian, actualizaremos esta página y la fecha de entrada en vigor que figura arriba. Los cambios importantes, como añadir analítica al sitio web, se publicarán aquí antes de que entren en vigor.
+Si nuestras prácticas cambian, actualizaremos esta página y la fecha de entrada en vigor que figura arriba. Los cambios importantes, como añadir analítica al sitio web o un nuevo proveedor de servicios a la app, se publicarán aquí antes de que entren en vigor.
 
 ## Contacto
 

@@ -14,7 +14,7 @@ keyFacts:
 primaryKeyword: "velcrypt vs private photo vault"
 keywords: ["private photo vault alternative", "private photo vault comparison", "private photo vault vs", "photo vault decoy password", "pattern lock photo vault"]
 datePublished: 2026-10-21
-dateModified: 2026-10-22
+dateModified: 2026-11-23
 summary: "PIN-based vault with decoy and break-in features versus a pattern-based, account-free encrypted vault. Neutral side-by-side."
 competitor: "Private Photo Vault"
 lastChecked: "October 2026"
@@ -90,7 +90,7 @@ For Private Photo Vault, we could not find an equivalent public technical descri
 ## When Velcrypt may suit you better
 
 - **You want vaults that don’t reveal each other.** No vault list, no error on unknown patterns.
-- **You want no account and no servers.** See [offline, no account](id:offline-no-account).
+- **You want no account and no cloud.** See [offline, no account](id:offline-no-account).
 - **You want documented encryption.** The algorithms and key handling are public.
 - **You want documents too.** Velcrypt imports files from the Files app alongside photos and videos.
 

@@ -20,7 +20,7 @@ keywords:
   - "apple backdoor reino unido"
   - "proteção avançada de dados indisponível"
 datePublished: 2026-10-31
-dateModified: 2026-10-31
+dateModified: 2026-11-23
 summary: "Por que a ADP sumiu no Reino Unido, o que continua com criptografia de ponta a ponta, como está a disputa judicial e como manter fotos fora do iCloud."
 category: apple
 order: 63
@@ -119,7 +119,7 @@ Você não pode ter a ADP, mas pode decidir o que vai para o iCloud. Do menor ao
 
 Sem a ADP, o jeito mais confiável de manter uma foto longe dos servidores da Apple é não enviá-la. Um cofre no aparelho criptografa os arquivos no iPhone, com chaves que nunca saem dele.
 
-O Velcrypt funciona assim. Fotos, vídeos e documentos importados são criptografados com AES-256-GCM, com chaves derivadas de um padrão 5×5 que você desenha ([como funciona a criptografia](id:encryption)). Não há conta nem servidor, e o conteúdo do cofre fica fora dos backups do iCloud e do computador ([no aparelho, sem conta](id:offline-no-account)). Cada padrão abre o próprio cofre, então você pode manter um cofre isca para quando alguém insistir que você abra o app.
+O Velcrypt funciona assim. Fotos, vídeos e documentos importados são criptografados com AES-256-GCM, com chaves derivadas de um padrão 5×5 que você desenha ([como funciona a criptografia](id:encryption)). Não há conta nem nuvem, e o conteúdo do cofre fica fora dos backups do iCloud e do computador ([no aparelho, sem conta](id:offline-no-account)). Cada padrão abre o próprio cofre, então você pode manter um cofre isca para quando alguém insistir que você abra o app.
 
 Depois de importar, apague os originais da fototeca e de Apagados, senão eles continuam sincronizando; veja [apagar as fotos originais após importar](id:delete-original-photos-after-import). Se quiser uma rede de segurança, o Velcrypt pode criar um arquivo de backup criptografado, protegido por uma senha de backup que você escolhe. O arquivo é criptografado antes de sair do app, então, mesmo salvo no iCloud Drive com proteção padrão, a Apple só armazena texto cifrado.
 

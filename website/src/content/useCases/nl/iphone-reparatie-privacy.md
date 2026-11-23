@@ -14,7 +14,7 @@ keyFacts:
 primaryKeyword: "iphone reparatie privacy foto's"
 keywords: ["foto's verbergen voor reparatie", "kan reparateur mijn foto's zien", "toegangscode iphone reparatie", "gegevens beschermen iphone reparatie", "privacytips telefoon reparatie"]
 datePublished: 2026-10-21
-dateModified: 2026-10-22
+dateModified: 2026-11-23
 summary: "Wat een monteur op je iPhone zou kunnen zien, hoe je je voorbereidt en waarom een back-upplan voor je kluis belangrijk is voordat je hem afgeeft."
 group: everyday
 schemaType: Article
@@ -65,7 +65,7 @@ Geïmporteerde foto's zijn kopieën, dus vergeet niet [de originelen te verwijde
 
 ## De eerlijke afweging: back-ups
 
-Dit moet je goed afwegen. Velcrypt-kluisgegevens zitten **niet in iCloud- en computerback-ups**. Dat is bewust, want er verlaat niets je toestel, maar het betekent:
+Dit moet je goed afwegen. Velcrypt-kluisgegevens zitten **niet in iCloud- en computerback-ups**. Dat is bewust, want je kluisinhoud verlaat je toestel niet, maar het betekent:
 
 - Eindigt de reparatie met een gewiste of vervangen iPhone, dan kan je kluis niet worden teruggezet, niet door jou en niet door Velcrypt.
 - Maak daarom vóór de reparatie via Instellingen → Back-up een versleuteld back-upbestand van elke kluis, en bewaar het ergens anders dan op de telefoon, bijvoorbeeld op een computer.

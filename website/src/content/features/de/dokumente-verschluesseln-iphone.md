@@ -14,7 +14,7 @@ keyFacts:
 primaryKeyword: "dokumente verschlüsseln iphone"
 keywords: ["pdf verschlüsseln iphone", "ausweis sicher speichern iphone", "dokumenten tresor iphone", "dokumente verstecken iphone", "reisepass scan verschlüsselt iphone"]
 datePublished: 2026-10-21
-dateModified: 2026-10-22
+dateModified: 2026-11-23
 summary: "PDFs, Scans und Ausweiskopien aus „Dateien“ in einen verschlüsselten Tresor importieren, offline ansehen und nur bei Bedarf exportieren."
 status: available
 schemaType: WebPage
@@ -28,7 +28,7 @@ faq:
   - q: "Kann ich ein Dokument aus meinem Tresor an jemanden schicken?"
     a: "Ja, per Export. Der Export legt eine entschlüsselte Kopie außerhalb des Tresors ab, zum Beispiel in „Dateien“ oder bei einem Ziel im Teilen-Menü. Diese Kopie schützt Velcrypt nicht mehr, lösch sie also, wenn du fertig bist."
   - q: "Werden meine Dokumente hochgeladen oder synchronisiert?"
-    a: "Nein. Velcrypt hat keine Server, kein Konto und keine Cloud-Synchronisierung. Dokumente bleiben verschlüsselt auf deinem iPhone und sind von iCloud- und Computer-Backups ausgeschlossen. Eine Sicherung erstellst du nur selbst, als verschlüsseltes Backup unter Einstellungen → Backup."
+    a: "Nein. Velcrypt hat kein Konto und keine Cloud-Synchronisierung und lädt nie Tresorinhalte hoch. Dokumente bleiben verschlüsselt auf deinem iPhone und sind von iCloud- und Computer-Backups ausgeschlossen. Eine Sicherung erstellst du nur selbst, als verschlüsseltes Backup unter Einstellungen → Backup."
 ---
 
 Reisepässe, Versichertenkarten, Arztbriefe und unterschriebene Verträge landen gern als lose Dateien in „Downloads“ oder als Fotos in der Mediathek. Velcrypt gibt ihnen einen eigenen, verschlüsselten Platz auf deinem iPhone, getrennt von allem, was du täglich durchblätterst.
