@@ -9,7 +9,7 @@ keyFacts:
   - "Private Photo Vault is made by Legendary Software and uses a PIN or passcode lock, according to its listing."
   - "Velcrypt unlocks with a pattern on a 5×5 grid; each pattern is a separate vault."
   - "Velcrypt publishes its encryption design: AES-256-GCM with PBKDF2-HMAC-SHA512 key derivation."
-  - "Velcrypt has no break-in photos and no Face ID, by design."
+  - "Velcrypt has no break-in photos by design; Face ID is optional per vault and off by default."
   - "A forgotten Velcrypt pattern can’t be recovered; a lost phone needs an encrypted backup."
 primaryKeyword: "velcrypt vs private photo vault"
 keywords: ["private photo vault alternative", "private photo vault comparison", "private photo vault vs", "photo vault decoy password", "pattern lock photo vault"]
@@ -28,7 +28,7 @@ faq:
   - q: "Which app publishes more about its encryption?"
     a: "Velcrypt documents its design: AES-256-GCM, PBKDF2-HMAC-SHA512 with at least 600,000 iterations, per-vault master keys and per-file keys. For Private Photo Vault, check the developer’s own documentation, as we could not confirm equivalent detail."
   - q: "Can I use Face ID with Velcrypt?"
-    a: "No. Velcrypt deliberately avoids Face ID and Touch ID because biometrics can be used without your consent. You unlock by drawing a pattern that only you know."
+    a: "Yes, if you turn it on. Face ID is off by default because biometrics can be used without your consent. You can turn it on for individual vaults in Settings; the pattern you draw keeps working for every vault."
 ---
 
 *Last checked: October 2026. Product details change; check each app's App Store listing for the current version.*
@@ -51,7 +51,7 @@ Velcrypt is a pattern-locked, on-device vault. A pattern is a continuous line dr
 | Account required | No | Not stated publicly |
 | Cloud backup | No cloud; optional encrypted backup file you store yourself (free) | Varies; check current listing |
 | Unlock method | Pattern on a 5×5 grid | PIN / passcode |
-| Biometrics (Face ID / Touch ID) | Not offered, by design | Varies |
+| Biometrics (Face ID / Touch ID) | Optional per vault, off by default | Varies |
 | Decoy / multiple vaults | Every pattern is its own vault (a second vault needs Premium) | Decoy password |
 | Duress pattern | Yes, with Premium (opens a decoy, deletes the other vaults) | Not stated publicly |
 | Break-in reports | Not offered | Offered, according to its listing |

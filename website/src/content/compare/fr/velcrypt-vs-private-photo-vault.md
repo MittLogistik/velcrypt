@@ -9,7 +9,7 @@ keyFacts:
   - "Private Photo Vault est édité par Legendary Software et utilise un verrou par code PIN ou code d’accès, d’après sa fiche."
   - "Velcrypt se déverrouille avec un motif sur une grille 5×5 ; chaque motif est un coffre distinct."
   - "Velcrypt publie la conception de son chiffrement : AES-256-GCM avec dérivation de clé PBKDF2-HMAC-SHA512."
-  - "Velcrypt n’a ni photos d’intrus ni Face ID, par choix."
+  - "Velcrypt n’a pas de photos d’intrus, par choix ; Face ID est facultatif par coffre et désactivé par défaut."
   - "Velcrypt n’a pas de sauvegarde cloud, mais une sauvegarde chiffrée manuelle et gratuite ; un motif oublié reste irrécupérable."
 primaryKeyword: "velcrypt vs private photo vault"
 keywords: ["alternative à private photo vault", "comparatif private photo vault", "private photo vault avis", "coffre-fort photo mot de passe leurre", "coffre-fort photo verrouillage par motif"]
@@ -28,7 +28,7 @@ faq:
   - q: "Quelle app en dit le plus sur son chiffrement ?"
     a: "Velcrypt documente sa conception : AES-256-GCM, PBKDF2-HMAC-SHA512 avec au moins 600 000 itérations, une clé maîtresse par coffre et une clé par fichier. Pour Private Photo Vault, consultez la documentation du développeur : nous n’avons pas pu confirmer un niveau de détail équivalent."
   - q: "Puis-je utiliser Face ID avec Velcrypt ?"
-    a: "Non. Velcrypt évite volontairement Face ID et Touch ID, car la biométrie peut être utilisée sans votre consentement. Vous déverrouillez en traçant un motif que vous seul connaissez."
+    a: "Oui, si vous l’activez. Face ID est désactivé par défaut, car la biométrie peut être utilisée sans votre consentement. Vous pouvez l’activer pour certains coffres dans Réglages ; le motif que vous tracez continue de fonctionner pour chaque coffre."
 ---
 
 *Dernière vérification : octobre 2026. Les produits évoluent ; consultez la fiche App Store de chaque app pour la version actuelle.*
@@ -51,7 +51,7 @@ Velcrypt est un coffre sur l’appareil verrouillé par motif. Un motif est une 
 | Compte requis | Non | Non indiqué publiquement |
 | Sauvegarde cloud | Non ; sauvegarde chiffrée manuelle et gratuite (fichier protégé par mot de passe) | Variable ; vérifiez la fiche actuelle |
 | Méthode de déverrouillage | Motif sur une grille 5×5 | Code PIN / code d’accès |
-| Biométrie (Face ID / Touch ID) | Non proposée, par choix | Variable |
+| Biométrie (Face ID / Touch ID) | Facultative par coffre, désactivée par défaut | Variable |
 | Leurre / plusieurs coffres | Chaque motif est son propre coffre | Mot de passe leurre |
 | Schéma de contrainte | Oui, avec Premium (ouvre un leurre, supprime les autres coffres) | Non indiqué publiquement |
 | Rapports d’intrusion | Non proposés | Proposés, d’après sa fiche |

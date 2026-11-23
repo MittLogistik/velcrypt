@@ -14,7 +14,7 @@ keyFacts:
 primaryKeyword: "app calculadora secreta"
 keywords: ["calculadora secreta para esconder fotos", "app calculadora que esconde fotos", "calculadora falsa cofre iphone", "alternativa ao cofre calculadora", "cofre calculadora é seguro"]
 datePublished: 2026-10-21
-dateModified: 2026-10-22
+dateModified: 2026-11-23
 summary: "Disfarce versus criptografia: como os apps de cofre no estilo calculadora se comparam aos cofres ocultos por padrão do Velcrypt."
 competitor: "Apps de cofre calculadora"
 lastChecked: "outubro de 2026"
@@ -51,7 +51,7 @@ Os dois podem ser úteis. A questão é contra o que você está se protegendo. 
 | Exige conta | Não | Varia |
 | Backup na nuvem | Não; backup criptografado manual em arquivo (grátis) | Varia; alguns oferecem recursos na nuvem |
 | Forma de desbloqueio | Padrão em uma grade 5×5 | Código numérico digitado como conta |
-| Biometria (Face ID / Touch ID) | Não oferecida, por design | Varia |
+| Biometria (Face ID / Touch ID) | Opcional por cofre, desativada por padrão | Varia |
 | Disfarce | Ícones alternativos no Premium (calculadora, timer, régua e outros); sem calculadora funcional | Parece uma calculadora funcional |
 | Fachada / vários cofres | Cada padrão é um cofre próprio (mais de um cofre exige o Premium) | Varia; alguns oferecem código de fachada |
 | Padrão de coação | Sim, com o Premium (abre um cofre de fachada e apaga os outros cofres) | Varia |

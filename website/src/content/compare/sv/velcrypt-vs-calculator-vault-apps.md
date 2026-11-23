@@ -14,7 +14,7 @@ keyFacts:
 primaryKeyword: "kalkylator app dölja bilder"
 keywords: ["kalkylatorvalv", "miniräknare app dölja bilder", "falsk miniräknare fotovalv iphone", "alternativ till kalkylatorvalv", "hemlig kalkylator app"]
 datePublished: 2026-10-21
-dateModified: 2026-10-22
+dateModified: 2026-11-23
 summary: "Förklädnad mot kryptering: så står sig kalkylatorappar som döljer bilder mot Velcrypts mönsterbaserade dolda valv."
 competitor: "Kalkylatorvalv"
 lastChecked: "oktober 2026"
@@ -51,7 +51,7 @@ Båda kan vara användbara. Frågan är vad du skyddar dig mot. En förklädnad 
 | Kräver konto | Nej | Varierar |
 | Molnbackup | Nej; manuell krypterad säkerhetskopia (gratis) | Varierar; vissa har molnfunktioner |
 | Upplåsning | Mönster på ett 5×5-rutnät | Sifferkod som skrivs in som en uträkning |
-| Biometri (Face ID / Touch ID) | Erbjuds inte, med avsikt | Varierar |
+| Biometri (Face ID / Touch ID) | Valfritt per valv, avstängt som standard | Varierar |
 | Förklädnad | Ingen fungerande förklädnad; alternativa appikoner med Premium | Ser ut som en fungerande miniräknare |
 | Lockvalv / flera valv | Varje mönster är ett eget valv | Varierar; vissa har en lockkod |
 | Nödmönster | Ja, med Premium (öppnar ett lockbete, raderar de andra valven) | Varierar |

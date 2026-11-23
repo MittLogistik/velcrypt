@@ -107,6 +107,6 @@ A privacidade na fronteira é uma preocupação legítima. A maioria das pessoas
 
 ## Onde o Velcrypt se encaixa
 
-O Velcrypt é uma parte sensata de uma preparação de viagem para o conteúdo pessoal que você quer manter no iPhone. Os cofres são criptografados no aparelho com AES-256-GCM, não há conta nem nuvem, e não existe Face ID que possa ser usado para abrir um cofre sem a sua participação. Cada padrão abre o próprio [cofre oculto](id:hidden-vaults), então você pode manter um cofre falso com cara de usado para a bisbilhotice do dia a dia.
+O Velcrypt é uma parte sensata de uma preparação de viagem para o conteúdo pessoal que você quer manter no iPhone. Os cofres são criptografados no aparelho com AES-256-GCM, não há conta nem nuvem, e o Face ID vem desativado, então um cofre em que você não o ativou não pode ser aberto apontando o celular para o seu rosto. Cada padrão abre o próprio [cofre oculto](id:hidden-vaults), então você pode manter um cofre falso com cara de usado para a bisbilhotice do dia a dia.
 
 Ele não protege contra alguém que vê você desenhar o padrão, contra cópias deixadas no Fotos, no iCloud ou em conversas, nem contra obrigações legais do país em que você está entrando. Use-o junto com o checklist acima, não no lugar dele.

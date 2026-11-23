@@ -10,11 +10,11 @@ keyFacts:
   - "Le sequenze scelte dalle persone sono molto più deboli del massimo teorico: si preferiscono angoli, lettere e forme corte."
   - "I dati biometrici sono comodi e difficili da spiare, ma un volto o un dito possono essere usati mentre dormi, sei trattenuto o costretto."
   - "Le ditate sullo schermo possono tradire una sequenza più facilmente di un PIN."
-  - "Velcrypt usa una sequenza su una griglia 5×5 (almeno 6 punti) e per scelta non ha Face ID né Touch ID."
+  - "Velcrypt usa una sequenza su una griglia 5×5 (almeno 6 punti); Face ID è facoltativo per ogni cassaforte e disattivato per impostazione predefinita."
 primaryKeyword: "sequenza di sblocco vs pin"
 keywords: ["pin o face id sicurezza", "la sequenza di sblocco è sicura", "sequenza o password", "face id o codice", "blocco telefono più sicuro", "sblocco biometrico forzato"]
 datePublished: 2026-10-21
-dateModified: 2026-10-31
+dateModified: 2026-11-23
 summary: "Calcolo delle combinazioni, sguardi indiscreti, ditate e biometria forzata: un confronto onesto tra i quattro modi più comuni di bloccare i dati privati."
 category: security
 order: 40
@@ -28,8 +28,8 @@ faq:
     a: "Un PIN a 6 cifre ha 1.000.000 di combinazioni possibili (da 000000 a 999999), contro le 10.000 di un PIN a 4 cifre. Scelte comuni come 123456 o le date di nascita riducono drasticamente il numero reale."
   - q: "Qualcuno può indovinare la mia sequenza dalle ditate sullo schermo?"
     a: "A volte. Con la luce giusta, le tracce delle dita su uno schermo di vetro possono rivelare il percorso di una sequenza. Pulire lo schermo, usare una pellicola opaca e scegliere una sequenza che si incrocia rendono più difficili questi attacchi."
-  - q: "Perché Velcrypt non offre Face ID?"
-    a: "Per scelta. Un volto o un’impronta possono essere usati per sbloccare un dispositivo senza il tuo consenso, mentre una sequenza esiste solo nella tua memoria. Velcrypt ha scelto una sequenza perché aprire una cassaforte richieda sempre una tua decisione."
+  - q: "Velcrypt offre Face ID?"
+    a: "Sì, come opzione disattivata per impostazione predefinita. Un volto o un’impronta possono essere usati per sbloccare un dispositivo senza il tuo consenso, mentre una sequenza esiste solo nella tua memoria. Per questo la sequenza è il modo principale per entrare, e decidi tu, cassaforte per cassaforte, se anche Face ID può aprirla."
 ---
 
 Ogni blocco è un compromesso tra quanto è difficile da indovinare, quanto è facile da spiare e quanto è facile costringerti ad aprirlo. La maggior parte dei confronti guarda solo al primo aspetto. Questa guida li considera tutti e tre, con numeri reali dove esistono e avvertenze oneste dove mancano.
@@ -116,6 +116,6 @@ Non devi scegliere un unico blocco per tutto. Una configurazione sensata per la 
 
 ## Dove si inserisce Velcrypt
 
-Velcrypt fa una scelta precisa: l’unico modo per entrare in una cassaforte è una sequenza su una griglia 5×5 di punti, una linea continua che passa per almeno 6 punti con almeno un cambio di direzione. Sono consigliate sequenze più lunghe, da 8 a 12 punti. Non c’è Face ID né Touch ID, perché una sequenza non si può prendere dal tuo corpo.
+Velcrypt fa una scelta precisa: il modo principale per entrare in una cassaforte è una sequenza su una griglia 5×5 di punti, una linea continua che passa per almeno 6 punti con almeno un cambio di direzione. Sono consigliate sequenze più lunghe, da 8 a 12 punti. Face ID (o Touch ID) è disattivato per impostazione predefinita, perché una sequenza non si può prendere dal tuo corpo. Puoi attivarlo per singole casseforti in Impostazioni; le casseforti senza Face ID non compaiono mai nell’elenco Face ID, e la sequenza continua a funzionare per tutte.
 
 Questo design cambia anche il significato di «indovinare». Ogni sequenza è una cassaforte a sé, e una sequenza che Velcrypt non ha mai visto apre semplicemente una cassaforte vuota, senza messaggi di errore. Quindi un tentativo sbagliato non si rivela come sbagliato, e puoi tenere una [cassaforte esca](id:what-is-a-decoy-vault) sotto una seconda sequenza. La pagina sulle [casseforti nascoste](id:hidden-vaults) spiega il modello, e la [panoramica sulla sicurezza](id:security) elenca ciò da cui non può proteggerti, compreso qualcuno che ti guarda mentre disegni.

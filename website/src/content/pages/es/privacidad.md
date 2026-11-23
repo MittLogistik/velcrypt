@@ -80,7 +80,7 @@ RevenueCat no recibe tu nombre, tu dirección de email, tu tarjeta de pago ni ni
 - estadísticas de ventas y suscripciones;
 - probar distintos diseños y precios de la oferta Premium (pruebas A/B). El diseño y los textos de la pantalla de la oferta pueden descargarse de RevenueCat.
 
-En el App Store, la etiqueta de privacidad de Velcrypt lo muestra como «Datos no vinculados a ti: Compras» <!-- TODO verify iOS label -->: historial de compras, usado para la funcionalidad de la app y para analítica, no vinculado a tu identidad y no usado para rastrearte.
+La etiqueta de privacidad de Velcrypt en el App Store lo refleja: el único dato que figura es el historial de compras, usado para la funcionalidad de la app y para analítica, no vinculado a tu identidad y no usado para rastrearte.
 
 **Transferencia a EE. UU.** <!-- TODO: legal review --> RevenueCat tiene su sede en Estados Unidos, por lo que estos datos se tratan allí. La transferencia se realiza con las garantías previstas en las condiciones de tratamiento de datos de RevenueCat, como las cláusulas contractuales tipo de la UE.
 

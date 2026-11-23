@@ -80,7 +80,7 @@ RevenueCat 不会收到你的姓名、邮箱地址、支付卡或任何保险箱
 - 销售和订阅统计；
 - 测试 Premium 方案的不同设计和价格（A/B 测试）。方案页面的设计和文字可能会从 RevenueCat 下载。
 
-在 App Store 上，Velcrypt 的隐私标签将其显示为“未与你关联的数据：购买项目”<!-- TODO verify iOS label -->：即购买记录，用于 App 功能和分析，不与你的身份关联，也不用于追踪。
+Velcrypt 在 App Store 上的隐私标签也反映了这一点：其中列出的唯一数据是购买记录，用于 App 功能和分析，不与你的身份关联，也不用于追踪。
 
 **向美国传输。** <!-- TODO: legal review --> RevenueCat 位于美国，因此这些数据会在美国处理。传输依据 RevenueCat 数据处理条款中的保障措施进行，例如欧盟标准合同条款。
 

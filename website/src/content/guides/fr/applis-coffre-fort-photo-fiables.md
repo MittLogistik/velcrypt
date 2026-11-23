@@ -115,9 +115,9 @@ Même un coffre bien conçu a ses limites, et une app honnête le dira. Il ne pe
 Par souci de transparence, voici comment notre propre app se situe :
 
 - **Chiffrement :** AES-256-GCM via Apple CryptoKit. Les clés sont dérivées de votre schéma par PBKDF2-HMAC-SHA512 avec au moins 600 000 itérations, chaque coffre a sa propre clé maîtresse aléatoire, et la Protection des données d’iOS s’applique en plus. Détails sur notre [page sécurité](id:security) et sur la [page de la fonction de chiffrement](id:encryption).
-- **Secret :** un schéma sur une grille de 5×5 points, distinct du code de l’appareil ; pas de Face ID, volontairement.
+- **Secret :** un schéma sur une grille de 5×5 points, distinct du code de l’appareil. Face ID est facultatif, coffre par coffre, et désactivé par défaut.
 - **Compte et cloud :** aucun. Pas d’inscription, pas de cloud, aucun envoi ([hors ligne, sans compte](id:offline-no-account)).
-- **Étiquette de confidentialité :** « Données non associées à votre identité : Achats » <!-- TODO verify iOS label -->, car les achats intégrés facultatifs sont gérés via l’App Store d’Apple et RevenueCat. Ni suivi, ni publicité, et aucun contenu de coffre ne quitte jamais le téléphone ([politique de confidentialité](id:privacy)).
+- **Étiquette de confidentialité :** uniquement un historique d’achats et un identifiant anonyme, non associés à votre identité et non utilisés pour vous suivre, car les achats intégrés facultatifs sont gérés via l’App Store d’Apple et RevenueCat. Ni suivi, ni publicité, et aucun contenu de coffre ne quitte jamais le téléphone ([politique de confidentialité](id:privacy)).
 - **Récupération :** par une sauvegarde chiffrée que vous créez vous-même. Le contenu du coffre est exclu des sauvegardes iCloud et sur ordinateur ; Réglages → Sauvegarde crée un fichier protégé par un mot de passe de sauvegarde, à restaurer sur n’importe quel iPhone. Un schéma ou un mot de passe de sauvegarde oublié reste irrécupérable.
 - **Originaux :** l’import copie un élément ; vous supprimez vous-même l’original.
 

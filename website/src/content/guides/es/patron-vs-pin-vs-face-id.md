@@ -10,11 +10,11 @@ keyFacts:
   - "Los patrones que elegimos las personas son mucho más débiles que el máximo teórico: preferimos esquinas, letras y formas cortas."
   - "La biometría es cómoda y difícil de espiar, pero alguien puede usar tu cara o tu dedo mientras duermes, si te sujetan o bajo coacción."
   - "Las marcas de grasa en la pantalla delatan los patrones con más facilidad que los PIN."
-  - "Velcrypt usa un patrón en una cuadrícula de 5×5 (al menos 6 puntos) y, a propósito, no tiene Face ID ni Touch ID."
+  - "Velcrypt usa un patrón en una cuadrícula de 5×5 (al menos 6 puntos); Face ID es opcional en cada bóveda y viene desactivado."
 primaryKeyword: "patrón vs pin"
 keywords: ["pin vs face id seguridad", "es seguro el bloqueo por patrón", "patrón o contraseña", "face id o código", "bloqueo de móvil más seguro", "biometría bajo coacción"]
 datePublished: 2026-10-21
-dateModified: 2026-10-21
+dateModified: 2026-11-23
 summary: "Cálculo de combinaciones, miradas ajenas, marcas de dedos y biometría forzada: una comparación honesta de las cuatro formas habituales de bloquear datos."
 category: security
 order: 40
@@ -28,8 +28,8 @@ faq:
     a: "Un PIN de 6 dígitos tiene 1.000.000 de combinaciones posibles (de 000000 a 999999), frente a las 10.000 de un PIN de 4 dígitos. Las elecciones habituales como 123456 o las fechas de nacimiento reducen drásticamente el número real."
   - q: "¿Alguien puede adivinar mi patrón por las marcas de la pantalla?"
     a: "A veces. Con la luz adecuada, el rastro de los dedos sobre una pantalla de cristal puede revelar el recorrido de un patrón. Limpiar la pantalla, usar un protector mate y elegir un patrón que se cruce consigo mismo dificultan estos ataques."
-  - q: "¿Por qué Velcrypt no ofrece Face ID?"
-    a: "A propósito. Alguien puede usar una cara o una huella para desbloquear un dispositivo sin tu acuerdo, mientras que un patrón solo existe en tu memoria. Velcrypt eligió un patrón para que abrir una bóveda siempre requiera que tú decidas abrirla."
+  - q: "¿Velcrypt ofrece Face ID?"
+    a: "Sí, como opción que viene desactivada. Alguien puede usar una cara o una huella para desbloquear un dispositivo sin tu acuerdo, mientras que un patrón solo existe en tu memoria. Por eso el patrón es la forma principal de entrar, y tú decides en cada bóveda si Face ID también puede abrirla."
 ---
 
 Todo bloqueo es un equilibrio entre lo difícil que es adivinarlo, lo fácil que es observarlo y lo fácil que es que alguien te obligue a abrirlo. La mayoría de las comparaciones solo miran lo primero. Esta guía analiza las tres cosas, con cifras reales donde las hay y salvedades honestas donde no.
@@ -116,6 +116,6 @@ No tienes que elegir un único bloqueo para todo. Una configuración sensata par
 
 ## Dónde encaja Velcrypt
 
-Velcrypt toma una decisión deliberada: la única forma de entrar en una bóveda es un patrón en una cuadrícula de 5×5 puntos, una línea continua que pasa por al menos 6 puntos con al menos un cambio de dirección. Se recomiendan patrones más largos, de 8 a 12 puntos. No hay Face ID ni Touch ID, porque un patrón no se puede sacar de tu cuerpo.
+Velcrypt toma una decisión deliberada: la única forma de entrar en una bóveda es un patrón en una cuadrícula de 5×5 puntos, una línea continua que pasa por al menos 6 puntos con al menos un cambio de dirección. Se recomiendan patrones más largos, de 8 a 12 puntos. Face ID (o Touch ID) viene desactivado, porque un patrón no se puede sacar de tu cuerpo. Puedes activarlo en bóvedas concretas desde Ajustes; las bóvedas sin Face ID nunca aparecen en la lista de Face ID, y el patrón sigue funcionando en todas.
 
 El diseño también cambia lo que significa «adivinar». Cada patrón es su propia bóveda, y un patrón que Velcrypt nunca ha visto simplemente abre una bóveda vacía, sin ningún mensaje de error. Eso significa que un intento equivocado no se anuncia como equivocado, y puedes tener una [bóveda señuelo](id:what-is-a-decoy-vault) con un segundo patrón. La página de [bóvedas ocultas](id:hidden-vaults) explica el modelo, y el [resumen de seguridad](id:security) enumera lo que no puede proteger, incluido que alguien te vea dibujar.

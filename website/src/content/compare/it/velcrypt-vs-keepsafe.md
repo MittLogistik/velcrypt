@@ -8,7 +8,7 @@ answer: "Velcrypt tiene tutto sul tuo iPhone, senza account, e si sblocca con un
 keyFacts:
   - "Velcrypt non richiede account, email né registrazione; Keepsafe usa un account, secondo la sua scheda."
   - "Keepsafe offre un backup cloud facoltativo; Velcrypt conserva le casseforti solo sul tuo iPhone, con un backup cifrato manuale."
-  - "Velcrypt si sblocca con una sequenza su una griglia 5×5 e, per scelta, non ha Face ID né Touch ID."
+  - "Velcrypt si sblocca con una sequenza su una griglia 5×5; Face ID è facoltativo per ogni cassaforte e disattivato per impostazione predefinita."
   - "In Velcrypt ogni sequenza apre la propria cassaforte e le sequenze sconosciute ne aprono una vuota."
   - "Se dimentichi la sequenza di Velcrypt o perdi il telefono, la cassaforte non si può recuperare."
 primaryKeyword: "velcrypt vs keepsafe"
@@ -51,7 +51,7 @@ Nessuno dei due approcci è migliore in assoluto. Uno rinuncia a un po’ di com
 | Account richiesto | Nessun account, nessuna email | Sì, secondo la sua scheda |
 | Backup cloud | Nessuna sincronizzazione; backup cifrato manuale gratuito in un file | “Private Cloud” facoltativo con premium |
 | Metodo di sblocco | Sequenza su griglia 5×5 | PIN o codice |
-| Biometria (Face ID / Touch ID) | Non offerta, per scelta | Supportata, secondo la sua scheda |
+| Biometria (Face ID / Touch ID) | Facoltativa per ogni cassaforte, disattivata di default | Supportata, secondo la sua scheda |
 | Esca / più casseforti | Ogni sequenza è una cassaforte a sé (più casseforti con Premium) | PIN falso/esca nel premium |
 | Sequenza di emergenza | Sì, con il Premium (apre un’esca, elimina le altre casseforti) | Non dichiarato pubblicamente |
 | Avvisi di intrusione | Non offerti | Offerti nel premium |
@@ -73,7 +73,7 @@ Keepsafe usa un codice tipo PIN e, secondo la sua scheda, può usare Face ID o T
 
 <!-- TODO verify -->
 
-Velcrypt usa una sequenza disegnata su una griglia 5×5: una linea continua che passa per almeno sei punti con almeno un cambio di direzione. Esclude volutamente Face ID e Touch ID, perché un volto o un dito possono essere usati senza il tuo consenso, mentre una sequenza esiste solo nella tua memoria. Il confronto [sequenza, PIN o Face ID](id:pattern-lock-vs-pin-vs-face-id) approfondisce i pro e i contro.
+Velcrypt usa una sequenza disegnata su una griglia 5×5: una linea continua che passa per almeno sei punti con almeno un cambio di direzione. Face ID è disattivato per impostazione predefinita, perché un volto o un dito possono essere usati senza il tuo consenso, mentre una sequenza esiste solo nella tua memoria. Puoi attivare Face ID per singole casseforti in Impostazioni; la sequenza continua a funzionare e le casseforti senza Face ID non compaiono mai nell’elenco Face ID. Il confronto [sequenza, PIN o Face ID](id:pattern-lock-vs-pin-vs-face-id) approfondisce i pro e i contro.
 
 ## Esche e negabilità
 
@@ -87,7 +87,7 @@ Il modello di Velcrypt è strutturale, non un componente aggiuntivo. Ogni sequen
 
 - **Vuoi backup e sincronizzazione.** Se perdere il telefono non deve significare perdere le foto, oggi un backup cloud automatico legato a un account è la risposta più semplice. Velcrypt offre solo un backup cifrato manuale.
 - **Usi anche Android.** Secondo le sue schede negli store, Keepsafe è disponibile su più piattaforme; Velcrypt è solo per iPhone.
-- **Preferisci Face ID.** Se la comodità della biometria conta più del rischio di sblocco forzato, Velcrypt per scelta non la offrirà.
+- **Vuoi Face ID per tutto, già attivo.** Velcrypt tiene Face ID disattivato finché non lo attivi per una cassaforte, e la sequenza resta il modo principale per entrare.
 - **Vuoi gli avvisi di intrusione.** Velcrypt non scatta foto agli intrusi.
 
 <!-- TODO verify -->

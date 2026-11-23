@@ -9,7 +9,7 @@ keyFacts:
   - "O Private Photo Vault é da Legendary Software e usa bloqueio por PIN ou código, segundo sua página na loja."
   - "O Velcrypt desbloqueia com um padrão em uma grade 5×5; cada padrão é um cofre separado."
   - "O Velcrypt publica o design da sua criptografia: AES-256-GCM com derivação de chave PBKDF2-HMAC-SHA512."
-  - "O Velcrypt não tira fotos de intrusos e não tem Face ID, por design."
+  - "O Velcrypt não tira fotos de intrusos, por design; o Face ID é opcional por cofre e vem desativado."
   - "O Velcrypt não tem nuvem; o backup é um arquivo criptografado manual, e um padrão esquecido não pode ser recuperado."
 primaryKeyword: "velcrypt vs private photo vault"
 keywords: ["alternativa ao private photo vault", "private photo vault é seguro", "private photo vault comparação", "cofre de fotos com senha falsa", "cofre de fotos com padrão"]
@@ -28,7 +28,7 @@ faq:
   - q: "Qual dos apps divulga mais sobre a criptografia?"
     a: "O Velcrypt documenta seu design: AES-256-GCM, PBKDF2-HMAC-SHA512 com no mínimo 600.000 iterações, chaves mestras por cofre e chaves por arquivo. Para o Private Photo Vault, consulte a documentação do próprio desenvolvedor, pois não conseguimos confirmar um nível de detalhe equivalente."
   - q: "Posso usar Face ID com o Velcrypt?"
-    a: "Não. O Velcrypt evita o Face ID e o Touch ID de propósito, porque a biometria pode ser usada sem o seu consentimento. Você desbloqueia desenhando um padrão que só você conhece."
+    a: "Sim, se você ativar. O Face ID vem desativado porque a biometria pode ser usada sem o seu consentimento. Você pode ativá-lo em cofres específicos nos Ajustes; o padrão que você desenha continua funcionando em todos os cofres."
 ---
 
 *Última verificação: outubro de 2026. Os detalhes dos produtos mudam; confira a página de cada app na App Store para ver a versão atual.*
@@ -51,7 +51,7 @@ O Velcrypt é um cofre no aparelho bloqueado por padrão. Um padrão é uma linh
 | Exige conta | Não | Não informado publicamente |
 | Backup na nuvem | Não; backup criptografado manual em arquivo (grátis) | Varia; confira a página atual |
 | Forma de desbloqueio | Padrão em uma grade 5×5 | PIN / código |
-| Biometria (Face ID / Touch ID) | Não oferecida, por design | Varia |
+| Biometria (Face ID / Touch ID) | Opcional por cofre, desativada por padrão | Varia |
 | Fachada / vários cofres | Cada padrão é um cofre próprio (mais de um cofre exige o Premium) | Senha de fachada |
 | Padrão de coação | Sim, com o Premium (abre um cofre de fachada e apaga os outros cofres) | Não informado publicamente |
 | Relatórios de invasão | Não oferecidos | Oferecidos, segundo sua página na loja |

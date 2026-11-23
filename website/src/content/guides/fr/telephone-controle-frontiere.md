@@ -107,6 +107,6 @@ La confidentialité à la frontière est une préoccupation légitime. La plupar
 
 ## La place de Velcrypt
 
-Velcrypt a toute sa place dans une configuration de voyage pour le contenu personnel que vous voulez garder sur votre iPhone. Les coffres sont chiffrés sur l’appareil en AES-256-GCM, il n’y a ni compte ni cloud, et pas de Face ID qui permettrait d’ouvrir un coffre sans votre participation. Chaque schéma ouvre son propre [coffre caché](id:hidden-vaults) : vous pouvez donc garder un leurre bien vivant contre la curiosité du quotidien.
+Velcrypt a toute sa place dans une configuration de voyage pour le contenu personnel que vous voulez garder sur votre iPhone. Les coffres sont chiffrés sur l’appareil en AES-256-GCM, il n’y a ni compte ni cloud, et Face ID est désactivé par défaut : un coffre pour lequel vous ne l’avez pas activé ne peut pas être ouvert en tenant le téléphone devant votre visage. Chaque schéma ouvre son propre [coffre caché](id:hidden-vaults) : vous pouvez donc garder un leurre bien vivant contre la curiosité du quotidien.
 
 Il ne peut rien contre quelqu’un qui vous regarde tracer votre schéma, contre les copies laissées dans Photos, iCloud ou les conversations, ni contre les obligations légales du pays où vous entrez. Utilisez-le en complément de la liste ci-dessus, pas à sa place.

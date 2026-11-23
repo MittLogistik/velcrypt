@@ -14,7 +14,7 @@ keyFacts:
 primaryKeyword: "cassaforte esca"
 keywords: ["cos’è una cassaforte esca", "password esca app foto", "cassaforte finta app", "sequenza esca", "seconda cassaforte iphone"]
 datePublished: 2026-10-21
-dateModified: 2026-10-22
+dateModified: 2026-11-23
 summary: "Cos’è una cassaforte esca, come costruirne una credibile con una seconda sequenza in Velcrypt e i limiti da conoscere."
 category: security
 order: 41
@@ -59,7 +59,7 @@ A far funzionare un’esca non è la tecnologia ma la storia. Un’esca riesce q
 
 La maggior parte delle app tratta l’esca come un’impostazione speciale: un PIN vero, un PIN finto. Velcrypt segue un approccio più semplice. Ogni sequenza è una cassaforte a sé:
 
-- Nell’app non esiste alcun elenco di casseforti.
+- Nell’app non esiste alcun elenco di casseforti, a parte l’elenco Face ID, che mostra solo le casseforti che hai aggiunto tu.
 - Una sequenza che Velcrypt non ha mai visto apre una nuova cassaforte vuota.
 - Non c’è nessun messaggio di «sequenza errata», e nulla dimostra che esistano altre casseforti.
 
@@ -97,4 +97,4 @@ Un’esca apre un’altra cassaforte e lascia tutto il resto intatto. Una **sequ
 
 ## Dove si inserisce Velcrypt
 
-Velcrypt è stata progettata perché le esche siano naturali, non aggiunte a posteriori: ogni sequenza è una cassaforte a sé, non esiste un elenco delle casseforti, una sequenza sconosciuta non mostra errori, e non c’è un Face ID che qualcuno possa usare per saltare del tutto la domanda. Ogni cassaforte è cifrata sull’iPhone con AES-256-GCM con una chiave propria, quindi l’esca e la cassaforte vera sono protette allo stesso modo; l’unica differenza è ciò che ci metti dentro. Approfondisci nella [panoramica sulla sicurezza](id:security).
+Velcrypt è stata progettata perché le esche siano naturali, non aggiunte a posteriori: ogni sequenza è una cassaforte a sé, non esiste un elenco delle casseforti, una sequenza sconosciuta non mostra errori, e Face ID è disattivato per impostazione predefinita, quindi nessuno può saltare la domanda avvicinando il telefono al tuo viso. Se attivi Face ID per alcune casseforti, tieni la tua cassaforte vera fuori da quell’elenco. Ogni cassaforte è cifrata sull’iPhone con AES-256-GCM con una chiave propria, quindi l’esca e la cassaforte vera sono protette allo stesso modo; l’unica differenza è ciò che ci metti dentro. Approfondisci nella [panoramica sulla sicurezza](id:security).

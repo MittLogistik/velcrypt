@@ -15,7 +15,7 @@ keyFacts:
 primaryKeyword: "costretto a sbloccare il telefono"
 keywords: ["il mio partner mi obbliga a sbloccare il telefono", "qualcuno mi costringe a sbloccare l'iphone", "sblocco forzato telefono", "rapina telefono sblocco", "partner controlla il telefono"]
 datePublished: 2026-10-22
-dateModified: 2026-10-22
+dateModified: 2026-11-23
 summary: "Passi pratici quando un partner, un ladro o un ficcanaso pretende il tuo telefono sbloccato, e il ruolo di cassaforte esca e sequenza di emergenza."
 category: practical
 order: 35
@@ -76,7 +76,7 @@ L'esposizione più comune non è un attacco informatico, ma qualcuno che scorre 
 
 - **Usa un codice del dispositivo robusto** di almeno sei cifre e non condividerlo.
 - **Impara a bloccare in fretta Face ID.** Su iPhone 8 e modelli successivi tieni premuti il tasto laterale e uno dei tasti del volume finché compare la schermata di spegnimento/SOS, poi tocca Annulla. Face ID e Touch ID restano disattivati finché non viene inserito il codice. A seconda delle impostazioni, premere più volte il tasto laterale può chiamare i servizi di emergenza, quindi esercitati prima con il gesto esatto.
-- **Velcrypt non ha lo sblocco con Face ID, per scelta**, quindi nessuno può aprire una cassaforte avvicinando il telefono al tuo viso. Una sequenza esiste solo nella tua memoria. [Sequenza, PIN o Face ID](id:pattern-lock-vs-pin-vs-face-id) spiega il compromesso.
+- **In Velcrypt Face ID è disattivato per impostazione predefinita**, quindi nessuno può aprire una cassaforte avvicinando il telefono al tuo viso, a meno che tu non abbia attivato Face ID per quella cassaforte. Lascia la tua cassaforte più privata protetta solo dalla sequenza. Una sequenza esiste solo nella tua memoria. [Sequenza, PIN o Face ID](id:pattern-lock-vs-pin-vs-face-id) spiega il compromesso.
 
 ### Configura una cassaforte esca
 

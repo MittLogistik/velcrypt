@@ -7,7 +7,7 @@ navTitle: "Vaultaire vs Keepsafe"
 answer: "Vaultaire en Keepsafe verbergen allebei foto’s op de iPhone, maar doen dat anders. Vaultaire gebruikt volgens de site een 5×5-patroon, geen account, meerdere verborgen kluizen en een versleutelde iCloud-back-up. Keepsafe gebruikt volgens de vermelding een account, een pincode met Face ID en een optionele Private Cloud. Velcrypt is een derde optie: met patronen zoals Vaultaire, maar zonder cloud of account."
 keyFacts:
   - "Vaultaire heeft geen account nodig; Keepsafe gebruikt volgens de vermelding een account dat aan een e-mailadres is gekoppeld."
-  - "Vaultaire ontgrendelt met een patroon op een raster van 5×5 en heeft bewust geen Face ID; Keepsafe gebruikt een pincode en ondersteunt Face ID."
+  - "Vaultaire ontgrendelt met een patroon op een raster van 5×5 en heeft bewust geen Face ID; Keepsafe gebruikt een pincode en ondersteunt Face ID; bij Velcrypt is Face ID optioneel per kluis."
   - "Beide bieden een lokkluis; het Pro-abonnement van Vaultaire voegt een dwangkluis toe die de toegang tot de andere kluizen weghaalt."
   - "Vaultaire heeft een versleutelde iCloud-back-up en een herstelzin; Keepsafe biedt een Private Cloud met premium."
   - "Velcrypt werkt met patronen zoals Vaultaire, maar houdt alles op de iPhone: geen cloud, geen analytics en geen account."
@@ -24,7 +24,7 @@ faq:
   - q: "Is Vaultaire beter dan Keepsafe?"
     a: "Dat hangt af van wat je belangrijk vindt. Vaultaire heeft volgens de website geen account nodig, ontgrendelt met een patroon, ondersteunt meerdere verborgen kluizen en heeft een versleutelde iCloud-back-up. Keepsafe gebruikt een account, een pincode met optioneel Face ID en een premiumcloud, en is ook beschikbaar op Android. Geen van beide is voor iedereen beter."
   - q: "Heeft Vaultaire Face ID?"
-    a: "Nee. Volgens de website heeft Vaultaire bewust geen Face ID, Touch ID of pincode, omdat biometrie zonder je toestemming kan worden gebruikt. Je ontgrendelt door een patroon te tekenen. Velcrypt maakt dezelfde keuze. Keepsafe ondersteunt volgens de vermelding wel Face ID."
+    a: "Volgens de website heeft Vaultaire bewust geen Face ID, Touch ID of pincode, omdat biometrie zonder je toestemming kan worden gebruikt. Je ontgrendelt door een patroon te tekenen. Velcrypt ontgrendelt ook met een patroon, maar biedt Face ID als optie: het staat standaard uit en je zet het alleen aan voor de kluizen die jij kiest. Keepsafe ondersteunt volgens de vermelding wel Face ID."
   - q: "Welke app heeft een dwang- of paniekmodus?"
     a: "Vaultaire biedt met het Pro-abonnement een dwangkluis: teken je dat patroon, dan opent de lokkluis en verdwijnt de toegang tot de andere kluizen op het apparaat. Velcrypt biedt met Premium een dwangpatroon dat een lokkluis opent en de andere kluizen definitief verwijdert. Keepsafe biedt een neppincode, maar we vonden geen openbare beschrijving van een noodwissing."
   - q: "Wat gebeurt er als ik mijn patroon of pincode vergeet?"
@@ -49,7 +49,7 @@ Vaultaire en Keepsafe zijn twee van de apps die mensen het vaakst vergelijken al
 |---|---|---|---|
 | Account nodig | Nee | Ja, volgens de vermelding | Nee |
 | Ontgrendelen | Patroon op een raster van 5×5 | Pincode of toegangscode | Patroon op een raster van 5×5 |
-| Face ID / Touch ID | Bewust niet aangeboden | Ondersteund, volgens de vermelding | Bewust niet aangeboden |
+| Face ID / Touch ID | Bewust niet aangeboden | Ondersteund, volgens de vermelding | Optioneel per kluis, standaard uit |
 | Verborgen kluizen of lokkluizen | Elk patroon opent een eigen kluis; tot 3 kluizen gratis | Nep-/lokpincode in premium | Elk patroon opent een eigen kluis; meer dan één kluis vraagt om Premium |
 | Dwangmodus | Dwangkluis met Pro | Niet openbaar vermeld | Dwangpatroon met Premium |
 | Details over versleuteling gepubliceerd | Ja: AES-256-GCM, PBKDF2-HMAC-SHA512 | Niet in detail openbaar | Ja: AES-256-GCM, PBKDF2-HMAC-SHA512 (zie [versleuteling](id:encryption)) |
@@ -57,7 +57,7 @@ Vaultaire en Keepsafe zijn twee van de apps die mensen het vaakst vergelijken al
 | Synchronisatie tussen apparaten | iPhone en iPad, met Pro | Via account en cloud | Niet aangeboden |
 | Herstel als je het vergeet | Herstelzin van 9 woorden | Verschilt; herstel via het account is mogelijk beschikbaar | Geen |
 | Meldingen bij inbraakpogingen | Niet aangeboden | Aangeboden in premium | Niet aangeboden |
-| Analytics | Standaard aan, uit te zetten, volgens het privacybeleid | Hier niet vermeld; zie het privacylabel | Geen op kluisinhoud; privacylabel 'Gegevens die niet aan jou zijn gekoppeld: Aankopen' <!-- TODO verify iOS label --> |
+| Analytics | Standaard aan, uit te zetten, volgens het privacybeleid | Hier niet vermeld; zie het privacylabel | Geen op kluisinhoud; het privacylabel vermeldt alleen aankoopgeschiedenis en een anonieme ID, niet gekoppeld aan je identiteit |
 | Gratis versie | Tot 3 kluizen, 100 foto’s en 10 video’s | Gratis versie met beperkingen | 1 kluis, tot 50 onderdelen |
 | Betaalde abonnementen (USD) | $ 1,99 per week, $ 5,99 per maand, $ 19,99 per jaar (7 dagen proef), $ 39,99 levenslang, gezinsabonnementen | Premiumabonnement | $ 1,99 per week, $ 19,99 per jaar (3 dagen proef), $ 39,99 levenslang (zie [prijzen](id:pricing)) |
 | Platforms | iPhone en iPad (iOS 17+) | iOS en Android | iPhone (iOS 17+) |
@@ -80,7 +80,7 @@ Keepsafe gebruikt een code in de stijl van een pincode en volgens de vermelding 
 
 <!-- TODO verify -->
 
-Vaultaire en Velcrypt gebruiken allebei een patroon dat je door de stippen van een raster van 5×5 tekent, en laten Face ID allebei bewust weg. De redenering is dezelfde: een gezicht of vinger kan zonder je toestemming worden gebruikt, terwijl een patroon alleen in je geheugen bestaat. Een raster van 5×5 heeft bovendien veel meer mogelijke routes dan het raster van 3×3 op Android-telefoons. De afwegingen worden uitgelegd in [patroon vs pincode vs Face ID](id:pattern-lock-vs-pin-vs-face-id).
+Vaultaire en Velcrypt gebruiken allebei een patroon dat je door de stippen van een raster van 5×5 tekent, De redenering is dezelfde: een gezicht of vinger kan zonder je toestemming worden gebruikt, terwijl een patroon alleen in je geheugen bestaat. Vaultaire laat Face ID weg; Velcrypt laat het standaard uit en laat je het per kluis aanzetten, terwijl je meest privékluis alleen op het patroon kan blijven. Een raster van 5×5 heeft bovendien veel meer mogelijke routes dan het raster van 3×3 op Android-telefoons. De afwegingen worden uitgelegd in [patroon vs pincode vs Face ID](id:pattern-lock-vs-pin-vs-face-id).
 
 ## Lokkluizen en dwang
 
@@ -122,7 +122,7 @@ Vaultaire en Velcrypt kosten in de Amerikaanse App Store allebei $ 1,99 per week
 ## Wanneer Velcrypt misschien beter bij je past
 
 - **Je wilt dat je kluis op de telefoon blijft.** Geen cloud, geen synchronisatie en geen analytics op kluisinhoud; het enige netwerkverkeer is voor in-app-aankopen.
-- **Je wilt een app die bijna geen gegevens verzamelt.** Het privacylabel van Velcrypt in de App Store vermeldt alleen 'Gegevens die niet aan jou zijn gekoppeld: Aankopen'. <!-- TODO verify iOS label -->
+- **Je wilt een app die bijna geen gegevens verzamelt.** Het privacylabel van Velcrypt in de App Store vermeldt alleen aankoopgeschiedenis, niet gekoppeld aan je identiteit en niet gebruikt voor tracking.
 - **Je wilt een definitieve noodwissing.** Niemand kan de verwijderde kluizen terugzetten, ook jij niet, tenzij je een back-upbestand hebt bewaard.
 - **Je vindt het patroonmodel van Vaultaire prettig**, maar niet de cloud die erbij hoort.
 

@@ -77,7 +77,7 @@ Bovenop de eigen versleuteling van Velcrypt worden kluisbestanden weggeschreven 
 
 De meeste apps vergelijken je wachtwoord met iets wat is opgeslagen — een hash, een verificatiewaarde, een ‘goed antwoord’ — en melden dan *verkeerd wachtwoord*. Velcrypt doet dat bewust niet.
 
-Er is geen lijst van kluizen en geen opgeslagen waarde die bevestigt of een patroon ‘klopt’. Als je een patroon tekent, leidt Velcrypt een sleutel af en probeert het de kluis te openen die erbij hoort. Past er geen kluis bij, dan opent de app gewoon een nieuwe, lege kluis voor dat patroon. Voor wie de telefoon vasthoudt, zien een nooit gebruikt patroon en een echte maar lege kluis er hetzelfde uit.
+Er is geen lijst van kluizen (behalve de optionele Face ID-lijst, die alleen kluizen toont die je er zelf aan hebt toegevoegd) en geen opgeslagen waarde die bevestigt of een patroon ‘klopt’. Als je een patroon tekent, leidt Velcrypt een sleutel af en probeert het de kluis te openen die erbij hoort. Past er geen kluis bij, dan opent de app gewoon een nieuwe, lege kluis voor dat patroon. Voor wie de telefoon vasthoudt, zien een nooit gebruikt patroon en een echte maar lege kluis er hetzelfde uit.
 
 Dat geeft je **plausibele ontkenning**: je kunt geloofwaardig zeggen dat er niets meer te zien is, omdat niets in de app het tegendeel bewijst. Je kunt een lokkluis met gewone foto’s aanhouden en een aparte kluis voor wat echt privé is. De pagina over [verborgen kluizen](id:hidden-vaults) en onze gidsen over [lokkluizen](id:what-is-a-decoy-vault) en [plausibele ontkenning](id:plausible-deniability-explained) gaan er dieper op in.
 
@@ -87,7 +87,7 @@ Een praktisch gevolg: als je je patroon één stip verkeerd onthoudt, kom je in 
 
 Velcrypt vergrendelt automatisch wanneer het naar de achtergrond gaat, na een vertraging die je zelf instelt. Bij het vergrendelen worden de kluissleutels uit het geheugen gewist en moet je het patroon opnieuw tekenen. Kluisinhoud is ook verborgen in de appkiezer van iOS, dus een blik op je recente apps toont geen miniatuur van een privéfoto. Zie [automatisch vergrendelen](id:auto-lock) voor de instellingen.
 
-Ontgrendelen met Face ID of Touch ID kan bewust niet. Een gezicht of vinger kan zonder je toestemming worden gebruikt — terwijl je slaapt of onder druk. Een patroon bestaat alleen in je geheugen.
+Face ID (of Touch ID) is optioneel en staat standaard uit. Een gezicht of vinger kan zonder je toestemming worden gebruikt — terwijl je slaapt of onder druk — terwijl een patroon alleen in je geheugen bestaat. Zet je Face ID voor een kluis aan in Instellingen, dan wordt een kopie van de hoofdsleutel van die kluis bewaard in de iOS-sleutelhanger, alleen op deze iPhone, achter Face ID zonder terugval op de toegangscode; als je een nieuw gezicht of een nieuwe vingerafdruk registreert, wordt die kopie ongeldig. Alleen kluizen waarvoor je het aanzet, verschijnen in de Face ID-lijst, onder een naam die jij kiest, en het patroon blijft voor elke kluis werken. Houd je meest privékluis alleen op het patroon.
 
 ## Kluis offline, geen account, geen automatische back-ups
 

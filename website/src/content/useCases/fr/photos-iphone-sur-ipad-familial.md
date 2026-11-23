@@ -64,7 +64,7 @@ Photos iCloud est chiffré, mais par défaut c’est Apple qui détient les clé
 
 Velcrypt emprunte une autre voie : il conserve vos photos, vidéos et documents privés dans un coffre chiffré, uniquement sur votre iPhone. [Pas de compte, pas de cloud, pas de synchronisation](id:offline-no-account) : rien de ce que vous placez dans un coffre ne peut apparaître sur l’iPad familial, le Mac ou une photothèque partagée.
 
-L’import copie une photo dans le coffre. Pour la retirer de tous les appareils synchronisés, [supprimez l’original](id:delete-original-photos-after-import) dans Photos et videz « Suppressions récentes » ; avec Photos iCloud activé, cette suppression se propage aussi à vos autres appareils. Le coffre s’ouvre avec un schéma tracé sur une grille 5×5, pas avec le code de l’appareil ni Face ID.
+L’import copie une photo dans le coffre. Pour la retirer de tous les appareils synchronisés, [supprimez l’original](id:delete-original-photos-after-import) dans Photos et videz « Suppressions récentes » ; avec Photos iCloud activé, cette suppression se propage aussi à vos autres appareils. Le coffre s’ouvre avec un schéma tracé sur une grille 5×5, pas avec le code de l’appareil (Face ID est facultatif et désactivé par défaut).
 
 ## Des limites honnêtes
 

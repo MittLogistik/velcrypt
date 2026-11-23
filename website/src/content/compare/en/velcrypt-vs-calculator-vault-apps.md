@@ -14,7 +14,7 @@ keyFacts:
 primaryKeyword: "calculator vault app vs velcrypt"
 keywords: ["calculator vault app", "calculator hide photos app", "fake calculator vault iphone", "calculator vault alternative", "secret calculator app"]
 datePublished: 2026-10-21
-dateModified: 2026-10-22
+dateModified: 2026-11-23
 summary: "Disguise versus encryption: how calculator-style vault apps compare with Velcrypt’s pattern-based hidden vaults."
 competitor: "Calculator vault apps"
 lastChecked: "October 2026"
@@ -51,7 +51,7 @@ Both can be useful. The question is what you’re protecting against. A disguise
 | Account required | No | Varies |
 | Cloud backup | No cloud; optional encrypted backup file you store yourself (free) | Varies; some offer cloud features |
 | Unlock method | Pattern on a 5×5 grid | Numeric code typed as a calculation |
-| Biometrics (Face ID / Touch ID) | Not offered, by design | Varies |
+| Biometrics (Face ID / Touch ID) | Optional per vault, off by default | Varies |
 | Disguise | None; visible as Velcrypt | Looks like a working calculator |
 | Decoy / multiple vaults | Every pattern is its own vault (a second vault needs Premium) | Varies; some offer a decoy code |
 | Duress pattern | Yes, with Premium (opens a decoy, deletes the other vaults) | Varies |

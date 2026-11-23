@@ -15,7 +15,7 @@ keyFacts:
 primaryKeyword: "what to do if someone forces you to unlock your phone"
 keywords: ["forced to unlock phone", "partner makes me unlock my phone", "someone forcing me to unlock my iphone", "coerced phone unlock", "phone robbery unlock"]
 datePublished: 2026-10-22
-dateModified: 2026-10-22
+dateModified: 2026-11-23
 summary: "Calm, practical steps for when a partner, a thief or a snoop demands your unlocked phone, and how a decoy vault and duress pattern fit in."
 category: practical
 order: 35
@@ -76,7 +76,7 @@ The most common exposure is not a hack but someone scrolling. Move private photo
 
 - **Use a strong device passcode** of six digits or more, and don’t share it.
 - **Learn the quick Face ID lockout.** On iPhone 8 and later, press and hold the side button and either volume button until the power-off/SOS screen appears, then tap Cancel. Face ID and Touch ID stay off until the passcode is entered. Depending on your settings, pressing the side button repeatedly can call emergency services, so practise the exact gesture beforehand.
-- **Velcrypt has no Face ID unlock by design**, so nobody can open a vault by holding the phone up to your face. A pattern exists only in your memory. [Pattern vs PIN vs Face ID](id:pattern-lock-vs-pin-vs-face-id) explains the trade-off.
+- **Face ID is off by default in Velcrypt**, so nobody can open a vault by holding the phone up to your face unless you turned Face ID on for that vault. Keep your most private vault on its pattern alone. A pattern exists only in your memory. [Pattern vs PIN vs Face ID](id:pattern-lock-vs-pin-vs-face-id) explains the trade-off.
 
 ### Set up a decoy vault
 

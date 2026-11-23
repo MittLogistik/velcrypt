@@ -76,7 +76,7 @@ Utöver Velcrypts egen kryptering skrivs valvfilerna med iOS Dataskydd i klassen
 
 De flesta appar jämför ditt lösenord med något som finns lagrat – en hash, en verifierare, ett ”rätt svar” – och säger sedan *fel lösenord*. Velcrypt gör medvetet inte så.
 
-Det finns ingen valvlista och inget lagrat värde som bekräftar om ett mönster är ”rätt”. När du ritar ett mönster härleder Velcrypt en nyckel och försöker öppna valvet som hör till den. Om inget valv matchar öppnar appen helt enkelt ett nytt, tomt valv för det mönstret. För den som håller i telefonen ser ett aldrig använt mönster och ett riktigt men tomt valv likadana ut.
+Det finns ingen valvlista (förutom den valfria Face ID-listan, som bara visar valv du själv har lagt till) och inget lagrat värde som bekräftar om ett mönster är ”rätt”. När du ritar ett mönster härleder Velcrypt en nyckel och försöker öppna valvet som hör till den. Om inget valv matchar öppnar appen helt enkelt ett nytt, tomt valv för det mönstret. För den som håller i telefonen ser ett aldrig använt mönster och ett riktigt men tomt valv likadana ut.
 
 Det ger dig **trovärdigt förnekande**: möjligheten att trovärdigt säga att det inte finns något mer att se, eftersom ingenting i appen bevisar motsatsen. Du kan ha ett lockvalv med vanliga bilder och ett separat valv för det som verkligen är privat. Sidan om [dolda valv](id:hidden-vaults) och våra guider om [lockvalv](id:what-is-a-decoy-vault) och [trovärdigt förnekande](id:plausible-deniability-explained) går in mer på detaljerna.
 
@@ -86,7 +86,7 @@ En praktisk bieffekt: om du minns fel med en enda punkt hamnar du i ett tomt val
 
 Velcrypt låses automatiskt när appen går till bakgrunden, efter en fördröjning du själv ställer in. När appen låses rensas valvnycklarna ur minnet och mönstret måste ritas igen. Valvinnehållet döljs också i iOS appväxlare, så en snabb blick på dina senaste appar visar ingen miniatyr av en privat bild. Inställningarna beskrivs under [autolås](id:auto-lock).
 
-Det finns ingen upplåsning med Face ID eller Touch ID, med avsikt. Ett ansikte eller ett finger kan användas utan ditt samtycke – medan du sover eller under press. Ett mönster finns bara i ditt minne.
+Face ID (eller Touch ID) är valfritt och avstängt som standard. Ett ansikte eller ett finger kan användas utan ditt samtycke – medan du sover eller under press – medan ett mönster bara finns i ditt minne. Slår du på Face ID för ett valv i Inställningar sparas en kopia av valvets huvudnyckel i iOS-nyckelringen, bara på den här iPhonen, bakom Face ID utan reservväg via enhetens lösenkod; registreras ett nytt ansikte eller fingeravtryck slutar kopian att fungera. Bara de valv du slår på det för visas i Face ID-listan, under ett namn du väljer, och mönstret fungerar fortfarande för varje valv. Låt ditt mest privata valv öppnas enbart med sitt mönster.
 
 ## Valvet offline, inget konto, inga automatiska säkerhetskopior
 

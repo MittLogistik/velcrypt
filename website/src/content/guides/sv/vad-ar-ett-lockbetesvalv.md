@@ -14,7 +14,7 @@ keyFacts:
 primaryKeyword: "lockbetesvalv"
 keywords: ["vad är ett lockbetesvalv", "lockbetes-lösenord fotovalv", "falskt valv app", "lockbetesmönster", "andra valv iphone"]
 datePublished: 2026-10-21
-dateModified: 2026-10-22
+dateModified: 2026-11-23
 summary: "Vad ett lockbetesvalv är, hur du bygger ett som ser levande ut med ett andra mönster i Velcrypt och vilka gränser du bör känna till."
 category: security
 order: 41
@@ -59,7 +59,7 @@ Det som får ett lockbete att fungera är inte tekniken utan historien. Ett lock
 
 De flesta appar behandlar lockbetet som en särskild inställning: en riktig PIN-kod, en falsk PIN-kod. Velcrypt gör det enklare. Varje mönster är ett eget valv:
 
-- Det finns ingen lista över valv någonstans i appen.
+- Det finns ingen lista över valv någonstans i appen, förutom Face ID-listan, som bara visar valv du själv har lagt till.
 - Ett mönster som Velcrypt aldrig har sett öppnar ett nytt, tomt valv.
 - Det finns inget felmeddelande om ”fel mönster”, och ingenting bevisar att andra valv finns.
 
@@ -97,4 +97,4 @@ Ett lockbete öppnar ett annat valv och lämnar allt annat orört. Ett **nödmö
 
 ## Var Velcrypt passar in
 
-Velcrypt är utformat så att lockbeten är naturliga, inte påklistrade: varje mönster är ett eget valv, det finns ingen valvlista, ett okänt mönster visar inget fel, och det finns inget Face ID som någon kan använda för att helt kringgå frågan. Varje valv krypteras i din iPhone med AES-256-GCM under en egen nyckel, så lockbetet och det riktiga valvet är lika väl skyddade; den enda skillnaden är vad du lägger i dem. Läs mer i [säkerhetsöversikten](id:security).
+Velcrypt är utformat så att lockbeten är naturliga, inte påklistrade: varje mönster är ett eget valv, det finns ingen valvlista, ett okänt mönster visar inget fel, och Face ID är avstängt som standard, så ingen kan kringgå frågan genom att hålla telefonen framför ditt ansikte. Slår du på Face ID för vissa valv, håll ditt riktiga valv utanför den listan. Varje valv krypteras i din iPhone med AES-256-GCM under en egen nyckel, så lockbetet och det riktiga valvet är lika väl skyddade; den enda skillnaden är vad du lägger i dem. Läs mer i [säkerhetsöversikten](id:security).

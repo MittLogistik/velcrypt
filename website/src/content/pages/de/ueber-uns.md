@@ -1,20 +1,20 @@
 ---
 pageId: about
 title: "Über Velcrypt: Privatsphäre als Prinzip"
-description: "Warum es Velcrypt gibt und welche Prinzipien dahinterstehen: Verschlüsselung auf dem Gerät, kein Konto, ohne Biometrie, ehrliche Grenzen, keine Werbung."
+description: "Warum es Velcrypt gibt und welche Prinzipien dahinterstehen: Verschlüsselung auf dem Gerät, kein Konto, Face ID nur auf Wunsch, ehrliche Grenzen."
 h1: "Über Velcrypt"
 navTitle: "Über uns"
 answer: "Velcrypt soll iPhone-Nutzern einen einfachen, ehrlichen Ort für private Fotos, Videos und Dokumente geben: verschlüsselt auf dem Gerät, geöffnet nur mit einem Muster, das du dir merkst – ohne Konto, ohne Cloud und ohne Werbung."
 keyFacts:
   - "Aufgebaut auf Verschlüsselung auf dem Gerät, ohne Konto und ohne Server für deine Inhalte."
-  - "Bewusst kein Face ID oder Touch ID – ein Muster existiert nur in deinem Kopf."
+  - "Face ID ist optional und standardmäßig aus – ein Muster existiert nur in deinem Kopf."
   - "Keine Werbung und kein Datenverkauf."
   - "Ehrlich bei den Grenzen, etwa: keine Wiederherstellung vergessener Muster."
   - "Verschlüsseltes Backup kostenlos für alle; ein Notfallmuster für Situationen unter Zwang, mit Premium."
 primaryKeyword: "über velcrypt"
 keywords: ["velcrypt app", "wer steckt hinter velcrypt", "velcrypt prinzipien", "privater foto tresor iphone"]
 datePublished: 2026-10-21
-dateModified: 2026-10-22
+dateModified: 2026-11-23
 schemaType: AboutPage
 order: 4
 related: [security, features, offline-no-account, pricing, press]
@@ -47,9 +47,9 @@ Deine Tresorinhalte werden auf deinem iPhone verschlüsselt und gespeichert – 
 
 Es gibt keine Registrierung, keine E-Mail-Adresse und keinen Ablauf zum Zurücksetzen eines Passworts. Ein Konto wäre nur eine weitere Angriffsfläche oder etwas, das dich mit deinen Daten in Verbindung bringen könnte.
 
-### Bewusst ohne Biometrie
+### Face ID nur auf Wunsch
 
-Velcrypt bietet absichtlich kein Face ID oder Touch ID an. Biometrie ist bequem, aber ein Gesicht oder ein Finger lässt sich ohne deine Zustimmung benutzen. Ein Muster existiert nur in deinem Kopf. Die Begründung liest du unter [Mustersperre vs. PIN vs. Face ID](id:pattern-lock-vs-pin-vs-face-id).
+Biometrie ist bequem, aber ein Gesicht oder ein Finger lässt sich ohne deine Zustimmung benutzen. Ein Muster existiert nur in deinem Kopf. Deshalb ist Face ID standardmäßig aus: Du kannst es für die Tresore einschalten, die du wählst, und dein privatester Tresor kann beim Muster allein bleiben. Die Begründung liest du unter [Mustersperre vs. PIN vs. Face ID](id:pattern-lock-vs-pin-vs-face-id).
 
 ### Ehrliche Grenzen
 

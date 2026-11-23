@@ -55,7 +55,7 @@ Au fil des années, ces mêmes chercheurs et praticiens ont aussi documenté les
 Velcrypt adapte le principe à un coffre-fort de photos et de documents sur iPhone. Pas de volume extérieur et intérieur ; à la place :
 
 - **Chaque schéma est son propre coffre.** Chaque coffre a sa propre clé maîtresse aléatoire de 256 bits, déverrouillée par une clé dérivée de ce schéma.
-- **Il n’y a pas de liste de coffres.** L’app ne conserve rien qui énumère combien de coffres existent.
+- **Il n’y a pas de liste de coffres.** L’app ne conserve rien qui énumère combien de coffres existent. Seule exception : la liste Face ID facultative, qui ne montre que les coffres que vous y avez ajoutés vous-même.
 - **Les schémas inconnus ouvrent un coffre vide.** Tracez un schéma que Velcrypt n’a jamais vu et vous arrivez dans un nouveau coffre vide. Aucun message « mauvais schéma ».
 
 Conséquence : un mauvais schéma et un coffre valide mais vide sont identiques. Si vous ouvrez un coffre devant quelqu’un, rien dans l’interface ne montre que d’autres coffres existent. Le [coffre leurre](id:what-is-a-decoy-vault) devient ainsi un usage naturel plutôt qu’un mode spécial. La page de la fonction [coffres cachés](id:hidden-vaults) montre comment cela fonctionne en pratique.

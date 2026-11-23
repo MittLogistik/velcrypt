@@ -9,7 +9,7 @@ keyFacts:
   - "Private Photo Vault utvecklas av Legendary Software och låses med PIN- eller lösenkod, enligt sin App Store-sida."
   - "Velcrypt låses upp med ett mönster på ett 5×5-rutnät; varje mönster är ett separat valv."
   - "Velcrypt publicerar sin krypteringsdesign: AES-256-GCM med nyckelhärledning via PBKDF2-HMAC-SHA512."
-  - "Velcrypt har inga intrångsbilder och ingen Face ID, med avsikt."
+  - "Velcrypt har med avsikt inga intrångsbilder; Face ID är valfritt per valv och avstängt som standard."
   - "Velcrypt har ingen molnbackup, men du kan själv skapa en krypterad säkerhetskopia. Ett glömt mönster kan inte återställas."
 primaryKeyword: "velcrypt vs private photo vault"
 keywords: ["alternativ till private photo vault", "private photo vault jämförelse", "private photo vault vs", "fotovalv med lockkod", "fotovalv med mönsterlås"]
@@ -28,7 +28,7 @@ faq:
   - q: "Vilken app berättar mest om sin kryptering?"
     a: "Velcrypt dokumenterar sin design: AES-256-GCM, PBKDF2-HMAC-SHA512 med minst 600 000 iterationer, huvudnycklar per valv och nycklar per fil. För Private Photo Vault, se utvecklarens egen dokumentation, eftersom vi inte kunde bekräfta motsvarande detaljnivå."
   - q: "Kan jag använda Face ID med Velcrypt?"
-    a: "Nej. Velcrypt undviker medvetet Face ID och Touch ID eftersom biometri kan användas utan ditt samtycke. Du låser upp genom att rita ett mönster som bara du kan."
+    a: "Ja, om du slår på det. Face ID är avstängt som standard eftersom biometri kan användas utan ditt samtycke. Du kan slå på det för enskilda valv i Inställningar; mönstret du ritar fungerar fortfarande för varje valv."
 ---
 
 *Senast kontrollerad: oktober 2026. Produktuppgifter ändras; se respektive apps sida i App Store för aktuell version.*
@@ -51,7 +51,7 @@ Velcrypt är ett mönsterlåst valv på enheten. Ett mönster är en sammanhäng
 | Kräver konto | Nej | Inte offentligt angivet |
 | Molnbackup | Nej; manuell krypterad säkerhetskopia (gratis) | Varierar; se aktuell App Store-sida |
 | Upplåsning | Mönster på ett 5×5-rutnät | PIN-kod / lösenkod |
-| Biometri (Face ID / Touch ID) | Erbjuds inte, med avsikt | Varierar |
+| Biometri (Face ID / Touch ID) | Valfritt per valv, avstängt som standard | Varierar |
 | Lockvalv / flera valv | Varje mönster är ett eget valv | Lösenord som lockbete |
 | Nödmönster | Ja, med Premium (öppnar ett lockbete, raderar de andra valven) | Inte offentligt angivet |
 | Intrångsrapporter | Erbjuds inte | Erbjuds, enligt App Store-sidan |

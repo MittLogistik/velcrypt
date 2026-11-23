@@ -64,7 +64,7 @@ iCloud-bilder är krypterade, men som standard har Apple nycklarna. Med [Avancer
 
 Velcrypt går en annan väg: appen förvarar privata bilder, videor och dokument i ett krypterat valv enbart i din iPhone. Det finns [inget konto, inget moln och ingen synkning](id:offline-no-account), så inget du lägger i ett valv kan dyka upp på familjens iPad, på Macen eller i ett delat bibliotek.
 
-Import kopierar en bild till valvet. För att ta bort den från alla synkade enheter [raderar du originalet](id:delete-original-photos-after-import) från Bilder och tömmer Nyligen raderade; med iCloud-bilder på synkas raderingen även till dina andra enheter. Valvet öppnas med ett mönster på ett 5×5-rutnät, inte med enhetens lösenkod eller Face ID.
+Import kopierar en bild till valvet. För att ta bort den från alla synkade enheter [raderar du originalet](id:delete-original-photos-after-import) från Bilder och tömmer Nyligen raderade; med iCloud-bilder på synkas raderingen även till dina andra enheter. Valvet öppnas med ett mönster på ett 5×5-rutnät, inte med enhetens lösenkod, och Face ID är avstängt om du inte slår på det.
 
 ## Ärliga begränsningar
 

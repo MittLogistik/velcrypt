@@ -7,7 +7,7 @@ navTitle: "Vaultaire vs Keepsafe"
 answer: "Vaultaire und Keepsafe verstecken beide Fotos auf dem iPhone, aber unterschiedlich. Vaultaire nutzt laut Website ein 5×5-Muster, kein Konto, mehrere versteckte Tresore und ein verschlüsseltes iCloud-Backup. Keepsafe nutzt laut Store-Eintrag ein Konto, eine PIN mit Face ID und eine optionale Private Cloud. Velcrypt ist eine dritte Option: musterbasiert wie Vaultaire, ohne Cloud; Tresorinhalte verlassen nie das Handy."
 keyFacts:
   - "Vaultaire braucht kein Konto; Keepsafe nutzt laut Store-Eintrag ein an eine E-Mail-Adresse gebundenes Konto."
-  - "Vaultaire entsperrt mit einem Muster auf einem 5×5-Raster und verzichtet bewusst auf Face ID; Keepsafe nutzt eine PIN und unterstützt Face ID."
+  - "Vaultaire entsperrt mit einem Muster auf einem 5×5-Raster und verzichtet bewusst auf Face ID; Keepsafe nutzt eine PIN und unterstützt Face ID; bei Velcrypt ist Face ID pro Tresor optional."
   - "Beide bieten einen Köder-Tresor; der Pro-Plan von Vaultaire ergänzt einen Notfalltresor, der den Zugriff auf die anderen Tresore entfernt."
   - "Vaultaire bietet ein verschlüsseltes iCloud-Backup und eine Wiederherstellungsphrase; Keepsafe eine Private Cloud mit Premium."
   - "Velcrypt folgt dem Mustermodell von Vaultaire, hält aber alles auf dem iPhone – ohne Cloud, ohne Analyse, ohne Konto."
@@ -24,7 +24,7 @@ faq:
   - q: "Ist Vaultaire besser als Keepsafe?"
     a: "Das hängt davon ab, was dir wichtig ist. Vaultaire braucht laut Website kein Konto, entsperrt per Muster, unterstützt mehrere versteckte Tresore und enthält ein verschlüsseltes iCloud-Backup. Keepsafe nutzt ein Konto, eine PIN mit optionalem Face ID und eine Premium-Cloud und gibt es auch für Android. Keine der beiden ist für alle die bessere."
   - q: "Hat Vaultaire Face ID?"
-    a: "Nein. Laut Website verzichtet Vaultaire bewusst auf Face ID, Touch ID und PIN, weil sich Biometrie ohne deine Zustimmung nutzen lässt. Du entsperrst, indem du ein Muster zeichnest. Velcrypt trifft dieselbe Entscheidung. Keepsafe unterstützt laut Store-Eintrag Face ID."
+    a: "Nein. Laut Website verzichtet Vaultaire bewusst auf Face ID, Touch ID und PIN, weil sich Biometrie ohne deine Zustimmung nutzen lässt. Du entsperrst, indem du ein Muster zeichnest. Velcrypt entsperrt ebenfalls per Muster, bietet Face ID aber als Option an: Es ist standardmäßig aus, und du schaltest es nur für die Tresore ein, die du auswählst. Keepsafe unterstützt laut Store-Eintrag Face ID."
   - q: "Welche App hat einen Notfall- oder Panikmodus?"
     a: "Vaultaire bietet mit dem Pro-Plan einen Notfalltresor: Zeichnest du dieses Muster, öffnet sich der Köder-Tresor und der Zugriff auf die anderen Tresore auf dem Gerät wird entfernt. Velcrypt bietet mit Premium ein Notfallmuster, das einen Köder-Tresor öffnet und die anderen Tresore endgültig löscht. Keepsafe bietet eine Fake-PIN, eine öffentliche Beschreibung einer Notfalllöschung haben wir aber nicht gefunden."
   - q: "Was passiert, wenn ich mein Muster oder meine PIN vergesse?"
@@ -49,7 +49,7 @@ Vaultaire und Keepsafe gehören zu den Apps, die am häufigsten verglichen werde
 |---|---|---|---|
 | Konto erforderlich | Nein | Ja, laut Store-Eintrag | Nein |
 | Entsperren | Muster auf einem 5×5-Raster | PIN oder Code | Muster auf einem 5×5-Raster |
-| Face ID / Touch ID | Bewusst nicht angeboten | Unterstützt, laut Store-Eintrag | Bewusst nicht angeboten |
+| Face ID / Touch ID | Bewusst nicht angeboten | Unterstützt, laut Store-Eintrag | Optional pro Tresor, standardmäßig aus |
 | Versteckte Tresore / Köder-Tresore | Jedes Muster öffnet einen eigenen Tresor; bis zu 3 Tresore kostenlos | Fake-/Täuschungs-PIN in Premium | Jedes Muster öffnet einen eigenen Tresor; mehr als ein Tresor erfordert Premium |
 | Notfallmodus | Notfalltresor mit Pro | Nicht öffentlich angegeben | Notfallmuster mit Premium |
 | Details zur Verschlüsselung veröffentlicht | Ja: AES-256-GCM, PBKDF2-HMAC-SHA512 | Nicht im Detail öffentlich angegeben | Ja: AES-256-GCM, PBKDF2-HMAC-SHA512 (siehe [Verschlüsselung](id:encryption)) |
@@ -57,7 +57,7 @@ Vaultaire und Keepsafe gehören zu den Apps, die am häufigsten verglichen werde
 | Synchronisierung zwischen Geräten | iPhone und iPad, mit Pro | Über Konto und Cloud | Nicht angeboten |
 | Wiederherstellung bei Vergessen | Wiederherstellungsphrase aus 9 Wörtern | Unterschiedlich; kontobasierte Wiederherstellung womöglich verfügbar | Keine |
 | Einbruchswarnungen | Nicht angeboten | In Premium angeboten | Nicht angeboten |
-| Analyse | Standardmäßig aktiv, abschaltbar, laut Datenschutzerklärung | Hier nicht angegeben; siehe Datenschutzetikett | Keine zu Tresorinhalten; Datenschutzetikett „Nicht mit dir verknüpfte Daten: Käufe“ <!-- TODO verify iOS label --> |
+| Analyse | Standardmäßig aktiv, abschaltbar, laut Datenschutzerklärung | Hier nicht angegeben; siehe Datenschutzetikett | Keine zu Tresorinhalten; das Datenschutzetikett nennt nur den Kaufverlauf und eine anonyme ID, nicht mit deiner Identität verknüpft |
 | Gratisversion | Bis zu 3 Tresore, 100 Fotos und 10 Videos | Kostenlose Stufe mit Limits | 1 Tresor, bis zu 50 Objekte |
 | Bezahlpläne (USD) | $1.99/Woche, $5.99/Monat, $19.99/Jahr (7 Tage Testphase), $39.99 lebenslang, Familienpläne | Premium-Abo | $1.99/Woche, $19.99/Jahr (3 Tage Testphase), $39.99 lebenslang (siehe [Preise](id:pricing)) |
 | Plattformen | iPhone und iPad (iOS 17+) | iOS und Android | iPhone (iOS 17+) |
@@ -80,7 +80,7 @@ Keepsafe nutzt einen PIN-artigen Code und laut Store-Eintrag bequem Face ID oder
 
 <!-- TODO verify -->
 
-Vaultaire und Velcrypt nutzen beide ein Muster, das durch Punkte auf einem 5×5-Raster gezeichnet wird, und beide verzichten absichtlich auf Face ID. Die Begründung ist dieselbe: Ein Gesicht oder Finger lässt sich ohne deine Zustimmung benutzen, während ein Muster nur in deinem Kopf existiert. Ein 5×5-Raster bietet außerdem weit mehr mögliche Wege als das 3×3-Raster auf Android-Handys. Die Abwägungen erklärt [Mustersperre vs. PIN vs. Face ID](id:pattern-lock-vs-pin-vs-face-id).
+Vaultaire und Velcrypt nutzen beide ein Muster, das durch Punkte auf einem 5×5-Raster gezeichnet wird. Die Begründung ist dieselbe: Ein Gesicht oder Finger lässt sich ohne deine Zustimmung benutzen, während ein Muster nur in deinem Kopf existiert. Vaultaire verzichtet auf Face ID; bei Velcrypt ist es standardmäßig aus und lässt sich für einzelne Tresore einschalten, während dein privatester Tresor beim Muster allein bleiben kann. Ein 5×5-Raster bietet außerdem weit mehr mögliche Wege als das 3×3-Raster auf Android-Handys. Die Abwägungen erklärt [Mustersperre vs. PIN vs. Face ID](id:pattern-lock-vs-pin-vs-face-id).
 
 ## Köder-Tresore und Notfallmodus
 
@@ -122,7 +122,7 @@ Vaultaire und Velcrypt kosten im US-Store beide $1.99 pro Woche, $19.99 pro Jahr
 ## Wann Velcrypt besser passen kann
 
 - **Dein Tresor soll auf dem iPhone bleiben.** Keine Cloud, keine Synchronisierung und keine Analyse von Tresorinhalten; der einzige Netzwerkverkehr ist für In-App-Käufe.
-- **Du willst eine App, die fast keine Daten erfasst.** Das Datenschutzetikett von Velcrypt im App Store nennt nur „Nicht mit dir verknüpfte Daten: Käufe“.
+- **Du willst eine App, die fast keine Daten erfasst.** Das Datenschutzetikett von Velcrypt im App Store nennt nur den Kaufverlauf, nicht mit deiner Identität verknüpft und nicht für Tracking verwendet.
 - **Du willst eine endgültige Notfalllöschung.** Niemand kann die gelöschten Tresore wiederherstellen, nicht einmal du – außer du hast eine Backup-Datei aufbewahrt.
 - **Dir gefällt das Mustermodell von Vaultaire**, aber nicht die Cloud, die dazugehört.
 

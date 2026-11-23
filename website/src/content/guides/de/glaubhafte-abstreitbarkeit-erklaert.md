@@ -55,7 +55,7 @@ Forschende haben „abstreitbare Verschlüsselung“ auch formaler untersucht, b
 Velcrypt überträgt das Prinzip auf einen Foto- und Dokumenten-Tresor auf dem iPhone. Es gibt kein äußeres und inneres Volume, stattdessen gilt:
 
 - **Jedes Muster ist ein eigener Tresor.** Jeder Tresor hat einen eigenen zufälligen 256-Bit-Hauptschlüssel, entsperrt mit einem Schlüssel, der aus diesem Muster abgeleitet wird.
-- **Es gibt keine Tresorliste.** Die App speichert nichts, was aufzählt, wie viele Tresore existieren.
+- **Es gibt keine Tresorliste.** Die App speichert nichts, was aufzählt, wie viele Tresore existieren. Die einzige Ausnahme ist die optionale Face-ID-Liste, die nur Tresore zeigt, die du selbst hinzugefügt hast.
 - **Unbekannte Muster öffnen einen leeren Tresor.** Zeichnest du ein Muster, das Velcrypt noch nie gesehen hat, landest du in einem neuen, leeren Tresor. Eine Meldung „falsches Muster“ gibt es nicht.
 
 Die Folge: Ein falsches Muster und ein gültiger, aber leerer Tresor sehen identisch aus. Öffnest du für jemanden einen Tresor, zeigt nichts in der Oberfläche, dass es weitere gibt. Damit wird ein [Köder-Tresor](id:what-is-a-decoy-vault) zu einer natürlichen Nutzungsweise statt zu einem Sondermodus. Die Funktionsseite [versteckte Tresore](id:hidden-vaults) zeigt, wie das in der Praxis funktioniert.

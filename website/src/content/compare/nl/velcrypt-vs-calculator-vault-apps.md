@@ -14,7 +14,7 @@ keyFacts:
 primaryKeyword: "rekenmachine kluis app"
 keywords: ["rekenmachine kluis app iphone", "foto’s verbergen rekenmachine app", "nep rekenmachine kluis iphone", "alternatief rekenmachine kluis", "geheime rekenmachine app"]
 datePublished: 2026-10-21
-dateModified: 2026-10-22
+dateModified: 2026-11-23
 summary: "Vermomming tegenover versleuteling: hoe rekenmachine-kluisapps zich verhouden tot de verborgen patroonkluizen van Velcrypt."
 competitor: "Rekenmachine-kluisapps"
 lastChecked: "oktober 2026"
@@ -51,7 +51,7 @@ Beide kunnen nuttig zijn. De vraag is waartegen je je beschermt. Een vermomming 
 | Account nodig | Nee | Verschilt |
 | Cloudback-up | Geen automatische; gratis versleuteld back-upbestand dat je zelf bewaart | Verschilt; sommige bieden cloudfuncties |
 | Ontgrendelen | Patroon op een raster van 5×5 | Cijfercode, ingetypt als som |
-| Biometrie (Face ID / Touch ID) | Bewust niet aangeboden | Verschilt |
+| Biometrie (Face ID / Touch ID) | Optioneel per kluis, standaard uit | Verschilt |
 | Vermomming | Geen; alternatieve appsymbolen met Premium, naam blijft Velcrypt | Ziet eruit als een werkende rekenmachine |
 | Lokkluis / meerdere kluizen | Elk patroon is een eigen kluis (tweede kluis met Premium) | Verschilt; sommige bieden een lokcode |
 | Dwangpatroon | Ja, met Premium (opent een lokkluis, verwijdert de andere kluizen) | Verschilt |

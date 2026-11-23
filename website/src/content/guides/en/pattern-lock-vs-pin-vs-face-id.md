@@ -10,11 +10,11 @@ keyFacts:
   - "Human-chosen patterns are far weaker than the theoretical maximum: people favour corners, letters and short shapes."
   - "Biometrics are convenient and hard to shoulder-surf, but a face or finger can be used while you are asleep, restrained or compelled."
   - "Smudges on the screen can leak patterns more easily than PINs."
-  - "Velcrypt uses a pattern on a 5×5 grid (at least 6 dots) and deliberately has no Face ID or Touch ID."
+  - "Velcrypt uses a pattern on a 5×5 grid (at least 6 dots); Face ID is optional per vault and off by default."
 primaryKeyword: "pattern lock vs pin"
 keywords: ["pin vs face id security", "is a pattern lock secure", "pattern vs password", "face id vs passcode", "most secure phone lock", "compelled biometrics"]
 datePublished: 2026-10-21
-dateModified: 2026-10-22
+dateModified: 2026-11-23
 summary: "Search-space math, shoulder surfing, smudges and compelled biometrics: an honest comparison of the four common ways to lock private data."
 category: security
 order: 40
@@ -28,8 +28,8 @@ faq:
     a: "A 6-digit PIN has 1,000,000 possible combinations (000000 to 999999), compared with 10,000 for a 4-digit PIN. Common choices like 123456 or birthdays shrink the real number dramatically."
   - q: "Can someone guess my pattern from screen smudges?"
     a: "Sometimes. Under the right light, finger trails on a glass screen can reveal the path of a pattern. Wiping the screen, using a matte protector and choosing a pattern that crosses itself all make smudge attacks harder."
-  - q: "Why doesn't Velcrypt offer Face ID?"
-    a: "On purpose. A face or fingerprint can be used to unlock a device without your agreement, while a pattern exists only in your memory. Velcrypt chose a pattern so that opening a vault always requires you to choose to open it."
+  - q: "Does Velcrypt offer Face ID?"
+    a: "Yes, as an option that is off by default. A face or fingerprint can be used to unlock a device without your agreement, while a pattern exists only in your memory. So the pattern is the main way in, and you decide per vault whether Face ID may open it too."
 ---
 
 Every lock is a trade-off between how hard it is to guess, how easy it is to watch, and how easily someone can make you open it. Most comparisons look only at the first. This guide looks at all three, with real numbers where numbers exist and honest caveats where they don’t.
@@ -116,6 +116,6 @@ You don’t have to pick one lock for everything. A sensible setup for most peop
 
 ## Where Velcrypt fits
 
-Velcrypt makes a deliberate choice: the only way into a vault is a pattern on a 5×5 grid of dots, one continuous line through at least 6 dots with at least one change of direction. Longer patterns of 8–12 dots are recommended. There is no Face ID or Touch ID, because a pattern can’t be lifted from your body.
+Velcrypt makes a deliberate choice: the main way into a vault is a pattern on a 5×5 grid of dots, one continuous line through at least 6 dots with at least one change of direction. Longer patterns of 8–12 dots are recommended. Face ID (or Touch ID) is off by default, because a pattern can’t be lifted from your body. You can turn it on for individual vaults in Settings; vaults without it never appear in the Face ID list, and the pattern keeps working for all of them.
 
 The design also changes what “guessing” means. Every pattern is its own vault, and a pattern Velcrypt has never seen simply opens an empty vault, with no error message. That means a wrong guess doesn’t announce itself as wrong, and with Premium you can keep a [decoy vault](id:what-is-a-decoy-vault) under a second pattern. The [hidden vaults](id:hidden-vaults) page explains the model, and the [security overview](id:security) lists what it can’t protect against, including someone watching you draw.

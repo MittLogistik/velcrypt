@@ -61,7 +61,7 @@ Ett fotovalv är en app som förvarar utvalda bilder och videor separat från di
 
 | Alternativ | Konto | Kopia i molnet | Separat hemlighet | Kommentar |
 |---|---|---|---|---|
-| Velcrypt | Inget | Nej; manuell krypterad säkerhetskopia | Ja, ett mönster | Dolda valv, dokument, ingen Face ID |
+| Velcrypt | Inget | Nej; manuell krypterad säkerhetskopia | Ja, ett mönster | Dolda valv, dokument, valfritt Face ID per valv |
 | iPhones album Gömda | Apple-konto för iCloud | Med iCloud-bilder | Nej, enhetens lösenkod | Gratis, inbyggt |
 | Låsta anteckningar i Apple Anteckningar | Apple-konto för iCloud | Med iCloud-anteckningar | Valfritt lösenord för Anteckningar | Bäst för ett fåtal objekt |
 | Andra valvappar | Varierar | Varierar | Varierar | Kontrollera varje apps sida |

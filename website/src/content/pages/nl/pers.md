@@ -37,7 +37,7 @@ Velcrypt is een iPhone-app voor privéfoto’s, video’s en documenten. Bestand
 
 ### 100 woorden
 
-Velcrypt is een native iPhone-app die privéfoto’s, video’s en documenten in versleutelde kluizen op het apparaat bewaart. In plaats van Face ID of een pincode open je een kluis door een patroon te tekenen op een raster van 5×5 stippen — een geheim dat alleen in je geheugen bestaat. Elk patroon is een eigen kluis, en een patroon dat de app nog nooit heeft gezien opent een lege, dus niets verraadt hoeveel kluizen er zijn. Bestanden worden versleuteld met AES-256-GCM via Apple CryptoKit. Er is geen account, geen cloud en geen tracking van kluisinhoud. Velcrypt heeft een gratis versie, een gratis versleutelde back-up en een optionele Premium-upgrade.
+Velcrypt is een native iPhone-app die privéfoto’s, video’s en documenten in versleutelde kluizen op het apparaat bewaart. In plaats van een pincode open je een kluis door een patroon te tekenen op een raster van 5×5 stippen — een geheim dat alleen in je geheugen bestaat. Face ID is optioneel per kluis en staat standaard uit. Elk patroon is een eigen kluis, en een patroon dat de app nog nooit heeft gezien opent een lege, dus niets verraadt hoeveel kluizen er zijn. Bestanden worden versleuteld met AES-256-GCM via Apple CryptoKit. Er is geen account, geen cloud en geen tracking van kluisinhoud. Velcrypt heeft een gratis versie, een gratis versleutelde back-up en een optionele Premium-upgrade.
 
 ## Factsheet
 
@@ -48,7 +48,7 @@ Velcrypt is een native iPhone-app die privéfoto’s, video’s en documenten in
 | Platform | iPhone, iOS 17 of nieuwer |
 | Categorie | Privacy / hulpprogramma’s — versleutelde kluis voor foto’s, video’s en documenten |
 | Prijsmodel | Gratis (1 kluis, tot 50 onderdelen); Premium $ 1,99 per week, $ 19,99 per jaar of $ 39,99 eenmalig (USD, verschilt per land) |
-| Ontgrendelen | Patroon op een raster van 5×5 stippen; bewust geen Face ID of Touch ID |
+| Ontgrendelen | Patroon op een raster van 5×5 stippen; Face ID of Touch ID optioneel per kluis, standaard uit |
 | Kluizen | Elk patroon is een eigen kluis; geen kluizenlijst |
 | Versleuteling | AES-256-GCM (Apple CryptoKit); sleutelafleiding met PBKDF2-HMAC-SHA512 |
 | Gegevens | Kluisinhoud 100% op het apparaat; geen account, geen cloudsynchronisatie, geen advertenties; netwerk alleen voor in-app-aankopen (App Store, RevenueCat) |

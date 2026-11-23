@@ -73,7 +73,7 @@ Précision importante : Velcrypt est notre app. Nous avons essayé de la décrir
 | Secret distinct du code de l’appareil | Non | Facultatif | Oui | Oui | Oui | Oui |
 | Compte requis | Compte Apple pour iCloud | Compte Apple pour iCloud | Oui (e-mail) | Pas pour l’usage de base | Variable | Non |
 | Sauvegarde / synchronisation cloud | Via Photos iCloud | Via iCloud | Cloud premium facultatif | Variable | Variable | Non (sauvegarde chiffrée manuelle, gratuite) |
-| Face ID / Touch ID | Oui | Oui | Oui | Oui | Variable | Non, volontairement |
+| Face ID / Touch ID | Oui | Oui | Oui | Oui | Variable | Facultatif par coffre, désactivé par défaut |
 | Fonction leurre | Non | Non | Faux code PIN (premium) | Mot de passe leurre | Variable | Chaque schéma ouvre son propre coffre (Premium) |
 | Déguisement en autre app | Non | Non | Non | Non | Oui | Non (icônes alternatives en Premium) |
 
@@ -122,7 +122,7 @@ Velcrypt est une app iPhone native qui stocke photos, vidéos et documents dans 
 Ses limites sont volontaires, mais bien réelles :
 
 - **Sauvegarde manuelle uniquement.** Le contenu du coffre est exclu des sauvegardes iCloud et sur ordinateur. Une sauvegarde chiffrée gratuite (un fichier protégé par mot de passe que vous enregistrez vous-même) permet de restaurer un coffre sur un autre iPhone ; sans elle, un téléphone perdu emporte ses coffres. Un schéma oublié est irrécupérable, par vous comme par nous.
-- **Pas de Face ID**, volontairement : le déverrouillage est donc plus lent qu’un simple regard.
+- **Face ID est désactivé par défaut** : déverrouiller un coffre implique de tracer son schéma, sauf si vous activez Face ID pour ce coffre.
 - **Pas de déguisement.** L’app ne se fait pas passer pour une autre ; Premium permet seulement de choisir une icône alternative pour l’écran d’accueil.
 - **Pas de synchronisation cloud, de liens de partage ni d’app iPad/Mac.**
 

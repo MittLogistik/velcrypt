@@ -16,7 +16,7 @@ keyFacts:
 primaryKeyword: "duress password"
 keywords: ["panic password", "duress code", "what is a duress password", "duress password meaning", "duress code word", "duress code word examples", "duress pin", "alarm duress code", "atm reverse pin myth", "duress fingerprint meaning", "phone duress code", "android duress pin", "grapheneos duress pin", "iphone duress passcode", "duress pin phone", "duress pattern"]
 datePublished: 2026-10-22
-dateModified: 2026-10-31
+dateModified: 2026-11-23
 summary: "What duress passwords, code words and duress PINs are, what iPhone and Android offer, and how Velcrypt’s duress pattern works."
 category: security
 order: 45
@@ -108,7 +108,7 @@ People searching for a “phone duress code”, “duress PIN” or “duress fi
 
 ### What “duress fingerprint” means
 
-A **duress fingerprint** is a specific finger enrolled as a silent alarm. Some biometric access-control systems support it: you scan that finger, the door opens as usual, and a duress alarm goes to security. Mainstream phones don’t offer this. <!-- TODO verify --> On a phone, biometrics are the weak spot under coercion, because someone can hold the phone to your face or press your finger on the sensor. That is why turning Face ID off quickly matters, and why Velcrypt [has no Face ID unlock by design](id:pattern-lock-vs-pin-vs-face-id).
+A **duress fingerprint** is a specific finger enrolled as a silent alarm. Some biometric access-control systems support it: you scan that finger, the door opens as usual, and a duress alarm goes to security. Mainstream phones don’t offer this. <!-- TODO verify --> On a phone, biometrics are the weak spot under coercion, because someone can hold the phone to your face or press your finger on the sensor. That is why turning Face ID off quickly matters, and why Velcrypt [keeps Face ID off by default](id:pattern-lock-vs-pin-vs-face-id): you turn it on only for the vaults you choose.
 
 ## How phone apps implement duress codes
 

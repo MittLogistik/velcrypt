@@ -73,7 +73,7 @@ Even openheid vooraf: Velcrypt is onze app. We hebben geprobeerd hem even neutra
 | Apart geheim naast de toegangscode | Nee | Optioneel | Ja | Ja | Ja | Ja |
 | Account vereist | Apple Account voor iCloud | Apple Account voor iCloud | Ja (e-mail) | Niet nodig voor basisgebruik | Wisselt | Nee |
 | Cloudback-up / synchronisatie | Via iCloud-foto's | Via iCloud | Optionele premiumcloud | Wisselt | Wisselt | Geen synchronisatie; gratis versleuteld back-upbestand |
-| Face ID / Touch ID | Ja | Ja | Ja | Ja | Wisselt | Nee, bewust |
+| Face ID / Touch ID | Ja | Ja | Ja | Ja | Wisselt | Optioneel per kluis, standaard uit |
 | Lokfunctie | Nee | Nee | Nep-pincode (premium) | Lokwachtwoord | Wisselt | Elk patroon opent een eigen kluis (Premium) |
 | Vermomming als andere app | Nee | Nee | Nee | Nee | Ja | Alleen alternatief appsymbool (Premium) |
 
@@ -122,7 +122,7 @@ Velcrypt is een native iPhone-app die foto's, video's en documenten bewaart in v
 De grenzen zijn bewust gekozen, maar wel echt:
 
 - **Geen automatische back-up.** Kluisinhoud valt buiten iCloud- en computerback-ups. Een versleuteld back-upbestand maak je zelf, gratis, via Instellingen → Back-up. Vergeet je het patroon of het back-upwachtwoord, dan kunnen jij noch wij de bestanden herstellen.
-- **Geen Face ID**, bewust, dus ontgrendelen gaat trager dan één blik.
+- **Face ID staat standaard uit**, dus een kluis openen betekent het patroon tekenen, tenzij je Face ID voor die kluis aanzet.
 - **Geen echte vermomming.** Met Premium kies je een alternatief appsymbool, maar de naam Velcrypt blijft op je beginscherm staan.
 - **Geen cloudsynchronisatie, deellinks of apps voor iPad/Mac.**
 

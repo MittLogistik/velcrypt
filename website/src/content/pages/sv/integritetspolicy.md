@@ -80,7 +80,7 @@ RevenueCat får inte ditt namn, din e-postadress, ditt betalkort eller något va
 - försäljnings- och prenumerationsstatistik;
 - att testa olika utformningar och priser för Premium-erbjudandet (A/B-tester). Utformningen och texterna på erbjudandeskärmen kan laddas ned från RevenueCat.
 
-I App Store visas detta i Velcrypts integritetsetikett som ”Data som inte länkas till dig: Köp” <!-- TODO verify iOS label -->: köphistorik, som används för appens funktioner och för analys, inte kopplas till din identitet och inte används för spårning.
+Velcrypts integritetsetikett i App Store speglar detta: de enda uppgifter som anges är köphistorik, som används för appens funktioner och för analys, inte kopplas till din identitet och inte används för spårning.
 
 **Överföring till USA.** <!-- TODO: legal review --> RevenueCat har sin verksamhet i USA, så uppgifterna behandlas där. Överföringen sker med de skyddsåtgärder som finns i RevenueCats villkor för personuppgiftsbehandling, till exempel EU:s standardavtalsklausuler.
 

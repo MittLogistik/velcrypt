@@ -71,7 +71,7 @@ Um aviso rápido: o Velcrypt é o nosso app. Tentamos descrevê-lo com a mesma n
 | Segredo separado do código do aparelho | Não | Opcional | Sim | Sim | Sim | Sim |
 | Exige conta | Conta Apple para o iCloud | Conta Apple para o iCloud | Sim (e-mail) | Não exigida no uso básico | Varia | Não |
 | Backup / sincronização na nuvem | Pelas Fotos do iCloud | Pelo iCloud | Nuvem premium opcional | Varia | Varia | Sem sincronização; backup criptografado manual em arquivo (grátis) |
-| Face ID / Touch ID | Sim | Sim | Sim | Sim | Varia | Não, de propósito |
+| Face ID / Touch ID | Sim | Sim | Sim | Sim | Varia | Opcional por cofre, desativado por padrão |
 | Recurso de cofre falso | Não | Não | PIN falso (premium) | Senha falsa | Varia | Cada padrão abre o próprio cofre (mais de um cofre no Premium) |
 | Disfarce de outro app | Não | Não | Não | Não | Sim | Só ícones alternativos (Premium) |
 
@@ -120,7 +120,7 @@ O Velcrypt é um app nativo de iPhone que guarda fotos, vídeos e documentos em 
 Os limites são deliberados, mas reais:
 
 - **Só backup manual.** O conteúdo do cofre fica fora dos backups do iCloud e do computador, e não há sincronização. Você pode criar um backup criptografado em arquivo, mas precisa lembrar de fazê-lo. Esqueça o padrão, ou perca o celular sem backup, e os arquivos não podem ser recuperados, nem por você nem por nós.
-- **Sem Face ID**, de propósito, então desbloquear é mais lento que uma olhada.
+- **O Face ID vem desativado**, então desbloquear um cofre significa desenhar o padrão, a menos que você ative o Face ID naquele cofre.
 - **Sem disfarce.** O app aparece como o que é na sua Tela de Início.
 - **Sem sincronização na nuvem, links de compartilhamento nem apps para iPad/Mac.**
 

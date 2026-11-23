@@ -61,7 +61,7 @@ Um cofre de fotos é um app que guarda fotos e vídeos escolhidos separados da s
 
 | Opção | Conta | Cópia na nuvem | Segredo separado | Observações |
 |---|---|---|---|---|
-| Velcrypt | Nenhuma | Não; backup criptografado manual em arquivo | Sim, um padrão | Cofres ocultos, documentos, sem Face ID |
+| Velcrypt | Nenhuma | Não; backup criptografado manual em arquivo | Sim, um padrão | Cofres ocultos, documentos, Face ID opcional por cofre |
 | Álbum Ocultos do iPhone | Conta Apple para o iCloud | Com o Fotos do iCloud | Não, código do aparelho | Grátis, nativo |
 | Notas bloqueadas no app Notas | Conta Apple para o iCloud | Com as Notas do iCloud | Senha opcional do Notas | Melhor para poucos itens |
 | Outros apps de cofre | Varia | Varia | Varia | Confira cada página na loja |

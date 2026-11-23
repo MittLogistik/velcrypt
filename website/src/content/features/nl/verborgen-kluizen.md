@@ -7,14 +7,14 @@ navTitle: "Verborgen kluizen"
 answer: "In Velcrypt opent elk patroon een eigen versleutelde kluis. Er is geen lijst met kluizen, en een patroon dat de app nog nooit heeft gezien opent zonder foutmelding gewoon een lege kluis. Niets op het scherm bewijst dus dat er andere kluizen bestaan."
 keyFacts:
   - "Elk patroon is een eigen kluis met een eigen versleutelingssleutel."
-  - "Velcrypt toont nooit een lijst met kluizen."
+  - "Velcrypt toont nooit een lijst met kluizen, behalve de Face ID-lijst met kluizen die je zelf toevoegt."
   - "Een onbekend patroon opent een lege kluis, zonder foutmelding."
   - "Je kunt een lokkluis met gewone inhoud bijhouden."
   - "De gratis versie heeft één kluis; met Premium krijgt elk ander patroon een eigen kluis."
 primaryKeyword: "verborgen kluis app iphone"
 keywords: ["meerdere kluizen foto app", "lokkluis iphone", "geheime kluis app", "plausibele ontkenning fotokluis", "tweede verborgen kluis"]
 datePublished: 2026-10-21
-dateModified: 2026-10-22
+dateModified: 2026-11-23
 summary: "Elk patroon is een eigen kluis. Geen kluizenlijst, geen foutmelding bij onbekende patronen en ruimte voor een geloofwaardige lokkluis."
 status: available
 schemaType: WebPage
@@ -26,7 +26,7 @@ faq:
   - q: "Wat gebeurt er als ik een verkeerd patroon teken?"
     a: "Velcrypt opent dan een lege kluis voor dat patroon in plaats van een foutmelding te tonen. Voeg je daar bestanden aan toe, dan wordt dat patroon een nieuwe kluis. Verwachtte je je foto's en zie je niets, dan heb je waarschijnlijk een net iets ander patroon getekend."
   - q: "Kan iemand zien dat ik meer dan één verborgen kluis heb?"
-    a: "Niet via de interface van de app. Er is geen lijst, teller of foutmelding die andere kluizen verraadt. Velcrypt kan niet verbergen dat de app zelf is geïnstalleerd, en kan niet voorkomen dat iemand meekijkt terwijl je een patroon tekent."
+    a: "Niet via de interface van de app. Er is geen lijst, teller of foutmelding die andere kluizen verraadt; alleen kluizen die je zelf aan Face ID toevoegt, verschijnen in de Face ID-lijst. Velcrypt kan niet verbergen dat de app zelf is geïnstalleerd, en kan niet voorkomen dat iemand meekijkt terwijl je een patroon tekent."
   - q: "Wat is een lokkluis?"
     a: "Een lokkluis is een kluis met gewone, geloofwaardige inhoud die je kunt openen als je onder druk wordt gezet om te laten zien wat er in de app staat. Je echte kluis blijft achter een ander patroon. Voor een tweede kluis heb je Premium nodig."
 howTo:
@@ -89,6 +89,7 @@ Verborgen kluizen maken het moeilijk om te bewijzen dat er meer inhoud bestaat. 
 
 - Het Velcrypt-symbool is zichtbaar op je beginscherm. Vanaf iOS 18 kun je apps verbergen in een verborgen map die met Face ID is beveiligd, maar dat is een functie van iOS, niet van Velcrypt.
 - Wie je je echte patroon ziet tekenen, kan de echte kluis openen.
+- Zet je Face ID voor een kluis aan, dan verschijnt de naam ervan in de Face ID-lijst, en iedereen die je gezicht kan gebruiken, kan hem openen. Houd kluizen die verborgen moeten blijven uit die lijst; Face ID staat standaard uit.
 - Kopieën van een bestand die nog ergens anders staan, zoals in Foto's, Recent verwijderd, iCloud of een chat, vallen buiten de bescherming van de kluis.
 - Ontkenbaarheid hangt af van de context. Het is een technische eigenschap van de app, geen juridische garantie.
 

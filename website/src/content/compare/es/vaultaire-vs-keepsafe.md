@@ -7,7 +7,7 @@ navTitle: "Vaultaire vs Keepsafe"
 answer: "Vaultaire y Keepsafe ocultan fotos en el iPhone con enfoques distintos. Vaultaire, según su web, usa un patrón de 5×5, sin cuenta, varias bóvedas ocultas y copia cifrada en iCloud. Keepsafe, según su ficha, usa una cuenta, un PIN con Face ID y una Private Cloud opcional. Velcrypt es una tercera opción: con patrón como Vaultaire, pero sin nube, sin cuenta y con un contenido de bóveda que nunca sale del teléfono."
 keyFacts:
   - "Vaultaire no necesita cuenta; Keepsafe usa una cuenta vinculada a una dirección de email, según su ficha."
-  - "Vaultaire se desbloquea con un patrón en una cuadrícula de 5×5 y no tiene Face ID a propósito; Keepsafe usa un PIN y es compatible con Face ID."
+  - "Vaultaire se desbloquea con un patrón en una cuadrícula de 5×5 y no tiene Face ID a propósito; Keepsafe usa un PIN y es compatible con Face ID; en Velcrypt, Face ID es opcional en cada bóveda."
   - "Ambas ofrecen un señuelo; el plan Pro de Vaultaire añade una bóveda de coacción que elimina el acceso a las demás bóvedas."
   - "Vaultaire incluye una copia de seguridad cifrada en iCloud y una frase de recuperación; Keepsafe ofrece una Private Cloud con premium."
   - "Velcrypt funciona como el modelo de patrones de Vaultaire, pero lo guarda todo en el iPhone, sin nube, sin analítica y sin cuenta."
@@ -24,7 +24,7 @@ faq:
   - q: "¿Es Vaultaire mejor que Keepsafe?"
     a: "Depende de lo que valores. Vaultaire, según su web, no necesita cuenta, se desbloquea con un patrón, admite varias bóvedas ocultas e incluye una copia de seguridad cifrada en iCloud. Keepsafe usa una cuenta, un PIN con Face ID opcional y una nube premium, y también está en Android. Ninguna es mejor para todo el mundo."
   - q: "¿Vaultaire tiene Face ID?"
-    a: "No. La web de Vaultaire dice que no tiene Face ID, Touch ID ni PIN a propósito, porque la biometría puede usarse sin tu consentimiento. Se desbloquea dibujando un patrón. Velcrypt toma la misma decisión. Keepsafe es compatible con Face ID, según su ficha."
+    a: "No. La web de Vaultaire dice que no tiene Face ID, Touch ID ni PIN a propósito, porque la biometría puede usarse sin tu consentimiento. Se desbloquea dibujando un patrón. Velcrypt también se desbloquea con un patrón, pero ofrece Face ID como opción: viene desactivado y solo lo activas en las bóvedas que elijas. Keepsafe es compatible con Face ID, según su ficha."
   - q: "¿Qué app tiene un modo de coacción o de pánico?"
     a: "Vaultaire ofrece una bóveda de coacción con su plan Pro: al dibujar ese patrón se abre el señuelo y se elimina el acceso a las demás bóvedas del dispositivo. Velcrypt ofrece con Premium un patrón de coacción que abre una bóveda señuelo y elimina de forma permanente las demás bóvedas. Keepsafe ofrece un PIN falso, pero no hemos encontrado ninguna descripción pública de un borrado por coacción."
   - q: "¿Qué pasa si olvido mi patrón o mi PIN?"
@@ -49,7 +49,7 @@ Vaultaire y Keepsafe son dos de las apps que más se comparan cuando alguien qui
 |---|---|---|---|
 | Requiere cuenta | No | Sí, según su ficha | No |
 | Método de desbloqueo | Patrón en una cuadrícula de 5×5 | PIN o código | Patrón en una cuadrícula de 5×5 |
-| Face ID / Touch ID | No disponible, por diseño | Compatible, según su ficha | No disponible, por diseño |
+| Face ID / Touch ID | No disponible, por diseño | Compatible, según su ficha | Opcional en cada bóveda, desactivado por defecto |
 | Bóvedas ocultas o señuelo | Cada patrón abre su propia bóveda; hasta 3 bóvedas gratis | PIN falso/señuelo en premium | Cada patrón abre su propia bóveda; más de una bóveda requiere Premium |
 | Modo de coacción | Bóveda de coacción con Pro | No se indica públicamente | Patrón de coacción con Premium |
 | Detalles del cifrado publicados | Sí: AES-256-GCM, PBKDF2-HMAC-SHA512 | No se detallan públicamente | Sí: AES-256-GCM, PBKDF2-HMAC-SHA512 (ver [cifrado](id:encryption)) |
@@ -57,7 +57,7 @@ Vaultaire y Keepsafe son dos de las apps que más se comparan cuando alguien qui
 | Sincronización entre dispositivos | iPhone y iPad, con Pro | Mediante la cuenta y la nube | No disponible |
 | Recuperación si olvidas el código | Frase de recuperación de 9 palabras | Depende; puede haber recuperación mediante la cuenta | Ninguna |
 | Alertas de intrusión | No disponibles | Disponibles en premium | No disponibles |
-| Analítica | Activada por defecto, se puede desactivar, según su política de privacidad | No se indica aquí; consulta su etiqueta de privacidad | Ninguna sobre el contenido de la bóveda; etiqueta de privacidad «Datos no vinculados a ti: Compras» |
+| Analítica | Activada por defecto, se puede desactivar, según su política de privacidad | No se indica aquí; consulta su etiqueta de privacidad | Ninguna sobre el contenido de la bóveda; la etiqueta de privacidad solo indica el historial de compras y un identificador anónimo, no vinculados a tu identidad |
 | Versión gratuita | Hasta 3 bóvedas, 100 fotos y 10 vídeos | Nivel gratuito con límites | 1 bóveda, hasta 50 elementos |
 | Planes de pago (USD) | $1.99/semana, $5.99/mes, $19.99/año (prueba de 7 días), $39.99 de por vida, planes familiares | Suscripción premium | $1.99/semana, $19.99/año (prueba de 3 días), $39.99 de por vida (ver [precios](id:pricing)) |
 | Plataformas | iPhone y iPad (iOS 17+) | iOS y Android | iPhone (iOS 17+) |
@@ -80,7 +80,7 @@ Keepsafe usa un código tipo PIN y, según su ficha, Face ID o Touch ID por como
 
 <!-- TODO verify -->
 
-Vaultaire y Velcrypt usan un patrón dibujado a través de los puntos de una cuadrícula de 5×5, y ambas prescinden de Face ID a propósito. El razonamiento es el mismo: una cara o un dedo pueden usarse sin tu consentimiento, mientras que un patrón solo existe en tu memoria. Además, una cuadrícula de 5×5 admite muchísimos más recorridos posibles que la de 3×3 de los teléfonos Android. Las ventajas e inconvenientes se explican en [patrón frente a PIN frente a Face ID](id:pattern-lock-vs-pin-vs-face-id).
+Vaultaire y Velcrypt usan un patrón dibujado a través de los puntos de una cuadrícula de 5×5, y el razonamiento es el mismo: una cara o un dedo pueden usarse sin tu consentimiento, mientras que un patrón solo existe en tu memoria. Vaultaire prescinde de Face ID; Velcrypt lo deja desactivado por defecto y te permite activarlo en bóvedas concretas, mientras tu bóveda más privada puede quedarse solo con su patrón. Además, una cuadrícula de 5×5 admite muchísimos más recorridos posibles que la de 3×3 de los teléfonos Android. Las ventajas e inconvenientes se explican en [patrón frente a PIN frente a Face ID](id:pattern-lock-vs-pin-vs-face-id).
 
 ## Señuelos y coacción
 
@@ -122,7 +122,7 @@ Vaultaire y Velcrypt cobran $1.99 a la semana, $19.99 al año o $39.99 en un ún
 ## Cuándo puede encajarte mejor Velcrypt
 
 - **Quieres que tu bóveda se quede en el teléfono.** Sin nube, sin sincronización y sin analítica sobre el contenido de la bóveda; el único tráfico de red es el de las compras dentro de la app.
-- **Quieres una app que no recopile casi ningún dato.** La etiqueta de privacidad de Velcrypt en el App Store solo indica «Datos no vinculados a ti: Compras».
+- **Quieres una app que no recopile casi ningún dato.** La etiqueta de privacidad de Velcrypt en el App Store solo indica el historial de compras, no vinculado a tu identidad y no usado para rastrearte.
 - **Quieres un borrado por coacción permanente.** Nadie puede restaurar las bóvedas eliminadas, ni siquiera tú, salvo que hayas guardado un archivo de copia de seguridad.
 - **Te gusta el modelo de patrones de Vaultaire**, pero no la nube que viene con él.
 

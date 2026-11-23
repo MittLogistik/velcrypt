@@ -71,7 +71,7 @@ Una aclaración rápida: Velcrypt es nuestra app. Hemos intentado describirla co
 | Secreto distinto del código del dispositivo | No | Opcional | Sí | Sí | Sí | Sí |
 | Cuenta obligatoria | Cuenta de Apple para iCloud | Cuenta de Apple para iCloud | Sí (correo) | No es obligatoria para el uso básico | Varía | No |
 | Copia / sincronización en la nube | Con Fotos en iCloud | Con iCloud | Nube premium opcional | Varía | Varía | No (copia de seguridad cifrada manual) |
-| Face ID / Touch ID | Sí | Sí | Sí | Sí | Varía | No, por diseño |
+| Face ID / Touch ID | Sí | Sí | Sí | Sí | Varía | Opcional en cada bóveda, desactivado por defecto |
 | Función señuelo | No | No | PIN falso (premium) | Contraseña señuelo | Varía | Cada patrón abre su propia bóveda (Premium) |
 | Camuflaje como otra app | No | No | No | No | Sí | Iconos alternativos (Premium) |
 
@@ -120,7 +120,7 @@ Velcrypt es una app nativa para iPhone que guarda fotos, videos y documentos en 
 Sus límites son deliberados, pero reales:
 
 - **Solo copia de seguridad manual.** El contenido de la bóveda está excluido de las copias de seguridad de iCloud y del ordenador. Puedes crear una copia de seguridad cifrada y gratuita, pero tienes que hacerlo tú. Si olvidas el patrón, ni tú ni nosotros podemos recuperar los archivos.
-- **Sin Face ID**, por diseño, así que desbloquear es más lento que una mirada.
+- **Face ID viene desactivado**, así que desbloquear una bóveda implica dibujar su patrón salvo que actives Face ID en ella.
 - **Camuflaje limitado.** Con Premium puedes cambiar el icono, pero el nombre Velcrypt sigue viéndose en la pantalla de inicio.
 - **Sin sincronización en la nube, enlaces para compartir ni apps para iPad o Mac.**
 

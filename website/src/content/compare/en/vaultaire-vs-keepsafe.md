@@ -7,7 +7,7 @@ navTitle: "Vaultaire vs Keepsafe"
 answer: "Vaultaire and Keepsafe both hide photos on iPhone but differ in approach. Vaultaire, per its website, uses a 5×5 pattern lock, no account, multiple hidden vaults and encrypted iCloud backup. Keepsafe, per its listing, uses an account, a PIN with Face ID and an optional Private Cloud. Velcrypt is a third option: pattern-based like Vaultaire, but with no cloud, no account and vault content that never leaves the phone."
 keyFacts:
   - "Vaultaire needs no account; Keepsafe uses an account tied to an email address, according to its listing."
-  - "Vaultaire unlocks with a pattern on a 5×5 grid and has no Face ID by design; Keepsafe uses a PIN and supports Face ID."
+  - "Vaultaire unlocks with a pattern on a 5×5 grid and has no Face ID by design; Keepsafe uses a PIN and supports Face ID; in Velcrypt, Face ID is optional per vault."
   - "Both offer a decoy; Vaultaire's Pro plan adds a duress vault that removes access to the other vaults."
   - "Vaultaire includes an encrypted iCloud backup and a recovery phrase; Keepsafe offers a Private Cloud with premium."
   - "Velcrypt works like Vaultaire's pattern model but keeps everything on the iPhone, with no cloud, no analytics and no account."
@@ -24,7 +24,7 @@ faq:
   - q: "Is Vaultaire better than Keepsafe?"
     a: "It depends on what you value. Vaultaire, according to its website, needs no account, unlocks with a pattern, supports several hidden vaults and includes an encrypted iCloud backup. Keepsafe uses an account, a PIN with optional Face ID and a premium cloud, and is also on Android. Neither is better for everyone."
   - q: "Does Vaultaire have Face ID?"
-    a: "No. Vaultaire's website says it deliberately has no Face ID, Touch ID or PIN, because biometrics can be used without your consent. You unlock it by drawing a pattern. Velcrypt makes the same choice. Keepsafe supports Face ID, according to its listing."
+    a: "Vaultaire's website says it deliberately has no Face ID, Touch ID or PIN, because biometrics can be used without your consent. You unlock it by drawing a pattern. Velcrypt also unlocks with a pattern, but offers Face ID as an option: it is off by default and you turn it on only for the vaults you choose. Keepsafe supports Face ID, according to its listing."
   - q: "Which app has a duress or panic mode?"
     a: "Vaultaire offers a duress vault with its Pro plan: drawing that pattern opens the decoy and removes access to the other vaults on the device. Velcrypt offers a duress pattern with Premium that opens a decoy vault and permanently deletes the other vaults. Keepsafe offers a fake PIN, but we found no public description of a duress wipe."
   - q: "What happens if I forget my pattern or PIN?"
@@ -49,7 +49,7 @@ Vaultaire and Keepsafe are two of the apps people compare most when they want to
 |---|---|---|---|
 | Account required | No | Yes, according to its listing | No |
 | Unlock method | Pattern on a 5×5 grid | PIN or passcode | Pattern on a 5×5 grid |
-| Face ID / Touch ID | Not offered, by design | Supported, according to its listing | Not offered, by design |
+| Face ID / Touch ID | Not offered, by design | Supported, according to its listing | Optional per vault, off by default |
 | Hidden or decoy vaults | Every pattern opens its own vault; up to 3 vaults free | Fake/decoy PIN in premium | Every pattern opens its own vault; more than one vault needs Premium |
 | Duress mode | Duress vault with Pro | Not stated publicly | Duress pattern with Premium |
 | Encryption details published | Yes: AES-256-GCM, PBKDF2-HMAC-SHA512 | Not stated publicly in detail | Yes: AES-256-GCM, PBKDF2-HMAC-SHA512 (see [encryption](id:encryption)) |
@@ -57,7 +57,7 @@ Vaultaire and Keepsafe are two of the apps people compare most when they want to
 | Sync between devices | iPhone and iPad, with Pro | Via account and cloud | Not offered |
 | Recovery if you forget | 9-word recovery phrase | Varies; account-based recovery may be available | None |
 | Break-in alerts | Not offered | Offered in premium | Not offered |
-| Analytics | On by default, can be turned off, per its privacy policy | Not stated here; see its privacy label | None on vault content; privacy label "Data Not Linked to You: Purchases" |
+| Analytics | On by default, can be turned off, per its privacy policy | Not stated here; see its privacy label | None on vault content; the privacy label lists only purchase history and an anonymous ID, not linked to your identity |
 | Free version | Up to 3 vaults, 100 photos and 10 videos | Free tier with limits | 1 vault, up to 50 items |
 | Paid plans (USD) | $1.99/week, $5.99/month, $19.99/year (7-day trial), $39.99 lifetime, family plans | Premium subscription | $1.99/week, $19.99/year (3-day trial), $39.99 lifetime (see [pricing](id:pricing)) |
 | Platforms | iPhone and iPad (iOS 17+) | iOS and Android | iPhone (iOS 17+) |
@@ -80,7 +80,7 @@ Keepsafe uses a PIN-style code and, according to its listing, Face ID or Touch I
 
 <!-- TODO verify -->
 
-Vaultaire and Velcrypt both use a pattern drawn through dots on a 5×5 grid, and both leave out Face ID on purpose. The reasoning is the same: a face or a finger can be used without your consent, while a pattern only exists in your memory. A 5×5 grid also has far more possible paths than the 3×3 grid on Android phones. The trade-offs are explained in [pattern lock vs PIN vs Face ID](id:pattern-lock-vs-pin-vs-face-id).
+Vaultaire and Velcrypt both use a pattern drawn through dots on a 5×5 grid. The reasoning is the same: a face or a finger can be used without your consent, while a pattern only exists in your memory. Vaultaire leaves Face ID out; Velcrypt keeps it off by default and lets you turn it on for individual vaults, while your most private vault can stay on its pattern alone. A 5×5 grid also has far more possible paths than the 3×3 grid on Android phones. The trade-offs are explained in [pattern lock vs PIN vs Face ID](id:pattern-lock-vs-pin-vs-face-id).
 
 ## Decoys and duress
 
@@ -122,7 +122,7 @@ Both Vaultaire and Velcrypt charge $1.99 a week, $19.99 a year or $39.99 once fo
 ## When Velcrypt may suit you better
 
 - **You want your vault to stay on the phone.** No cloud, no sync and no analytics on vault content; the only network traffic is for in-app purchases.
-- **You want an app that collects almost no data.** Velcrypt's App Store privacy label lists only "Data Not Linked to You: Purchases".
+- **You want an app that collects almost no data.** Velcrypt's App Store privacy label lists only purchase history, not linked to your identity and not used for tracking.
 - **You want a permanent duress wipe.** Nobody can restore the deleted vaults, not even you, unless you kept a backup file.
 - **You like Vaultaire's pattern model** but not the cloud that comes with it.
 

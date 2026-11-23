@@ -1,20 +1,20 @@
 ---
 pageId: about
 title: "Om Velcrypt: integritet som grundprincip"
-description: "Varför Velcrypt finns och principerna bakom appen: kryptering på enheten, inget konto, ingen biometri, ärliga gränser, inga annonser eller dataförsäljning."
+description: "Varför Velcrypt finns och principerna bakom: kryptering på enheten, inget konto, valfritt Face ID, ärliga gränser, inga annonser, ingen dataförsäljning."
 h1: "Om Velcrypt"
 navTitle: "Om oss"
 answer: "Velcrypt finns för att ge iPhone-användare en enkel, ärlig plats för privata bilder, videor och dokument: krypterade på enheten, öppnade bara med ett mönster du minns, utan konto, utan moln och utan annonser."
 keyFacts:
   - "Byggt kring kryptering på enheten, utan konto och utan servrar för ditt innehåll."
-  - "Ingen Face ID eller Touch ID, med avsikt – ett mönster finns bara i ditt minne."
+  - "Face ID är valfritt och avstängt som standard – ett mönster finns bara i ditt minne."
   - "Inga annonser och ingen försäljning av data."
   - "Ärliga om begränsningarna, bland annat att glömda mönster inte kan återställas."
   - "Krypterad säkerhetskopiering ingår gratis för alla; ett nödmönster för tvångssituationer finns med Premium."
 primaryKeyword: "om velcrypt"
 keywords: ["velcrypt app", "vem står bakom velcrypt", "velcrypts principer", "privat fotovalv iphone"]
 datePublished: 2026-10-21
-dateModified: 2026-10-22
+dateModified: 2026-11-23
 schemaType: AboutPage
 order: 4
 related: [security, features, offline-no-account, pricing, press]
@@ -47,9 +47,9 @@ Ditt valvinnehåll krypteras och lagras på din iPhone och ingen annanstans. Det
 
 Det finns ingen registrering, ingen e-postadress och ingen funktion för att återställa lösenord. Ett konto vore ännu en sak som kan utsättas för intrång eller användas för att koppla dig till dina data.
 
-### Ingen biometri, med avsikt
+### Face ID bara om du vill
 
-Velcrypt erbjuder medvetet inte Face ID eller Touch ID. Biometri är bekvämt, men ett ansikte eller ett finger kan användas utan ditt samtycke. Ett mönster finns bara i ditt minne. Resonemanget hittar du i [mönsterlås, PIN-kod eller Face ID](id:pattern-lock-vs-pin-vs-face-id).
+Biometri är bekvämt, men ett ansikte eller ett finger kan användas utan ditt samtycke. Ett mönster finns bara i ditt minne. Därför är Face ID avstängt som standard: du kan slå på det för de valv du väljer, och ditt mest privata valv kan öppnas enbart med sitt mönster. Resonemanget hittar du i [mönsterlås, PIN-kod eller Face ID](id:pattern-lock-vs-pin-vs-face-id).
 
 ### Ärliga gränser
 

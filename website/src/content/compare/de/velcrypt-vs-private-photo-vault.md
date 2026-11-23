@@ -9,7 +9,7 @@ keyFacts:
   - "Private Photo Vault stammt von Legendary Software und nutzt laut Store-Eintrag eine Sperre per PIN oder Code."
   - "Velcrypt entsperrt mit einem Muster auf einem 5×5-Raster; jedes Muster ist ein separater Tresor."
   - "Velcrypt veröffentlicht sein Verschlüsselungskonzept: AES-256-GCM mit Schlüsselableitung per PBKDF2-HMAC-SHA512."
-  - "Velcrypt hat bewusst keine Einbruchsfotos und kein Face ID."
+  - "Velcrypt hat bewusst keine Einbruchsfotos; Face ID ist pro Tresor optional und standardmäßig aus."
   - "Velcrypt hat kein Cloud-Backup, nur ein manuelles verschlüsseltes Backup; ein vergessenes Muster lässt sich nicht wiederherstellen."
 primaryKeyword: "velcrypt vs private photo vault"
 keywords: ["private photo vault alternative", "private photo vault vergleich", "private photo vault vs", "foto tresor köder passwort", "foto tresor mit mustersperre"]
@@ -28,7 +28,7 @@ faq:
   - q: "Welche App veröffentlicht mehr über ihre Verschlüsselung?"
     a: "Velcrypt dokumentiert sein Konzept: AES-256-GCM, PBKDF2-HMAC-SHA512 mit mindestens 600.000 Iterationen, Hauptschlüssel pro Tresor und Schlüssel pro Datei. Zu Private Photo Vault prüfe bitte die Dokumentation des Entwicklers; vergleichbare Details konnten wir nicht bestätigen."
   - q: "Kann ich Velcrypt mit Face ID nutzen?"
-    a: "Nein. Velcrypt verzichtet bewusst auf Face ID und Touch ID, weil biometrische Merkmale ohne deine Zustimmung benutzt werden können. Du entsperrst, indem du ein Muster zeichnest, das nur du kennst."
+    a: "Ja, wenn du es einschaltest. Face ID ist standardmäßig aus, weil biometrische Merkmale ohne deine Zustimmung benutzt werden können. Du kannst es in den Einstellungen für einzelne Tresore einschalten; das Muster, das du zeichnest, funktioniert weiter für jeden Tresor."
 ---
 
 *Zuletzt geprüft: Oktober 2026. Produktdetails ändern sich; prüfe für die aktuelle Version den App-Store-Eintrag der jeweiligen App.*
@@ -51,7 +51,7 @@ Velcrypt ist ein Tresor auf dem Gerät mit Mustersperre. Ein Muster ist eine dur
 | Konto erforderlich | Nein | Nicht öffentlich angegeben |
 | Cloud-Backup | Nein; kostenloses manuelles verschlüsseltes Backup | Unterschiedlich; aktuellen Store-Eintrag prüfen |
 | Entsperren | Muster auf einem 5×5-Raster | PIN / Code |
-| Biometrie (Face ID / Touch ID) | Bewusst nicht angeboten | Unterschiedlich |
+| Biometrie (Face ID / Touch ID) | Optional pro Tresor, standardmäßig aus | Unterschiedlich |
 | Köder- / mehrere Tresore | Jedes Muster ist ein eigener Tresor (mehrere Tresore mit Premium) | Köder-Passwort |
 | Notfallmuster | Ja, mit Premium (öffnet einen Köder, löscht die anderen Tresore) | Nicht öffentlich angegeben |
 | Einbruchsberichte | Nicht angeboten | Angeboten, laut Store-Eintrag |

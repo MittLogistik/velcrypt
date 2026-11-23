@@ -61,7 +61,7 @@ Ein Foto-Tresor ist eine App, die ausgewählte Fotos und Videos getrennt von dei
 
 | Option | Konto | Cloud-Kopie | Eigenes Geheimnis | Hinweise |
 |---|---|---|---|---|
-| Velcrypt | Keins | Nein; manuelles verschlüsseltes Backup | Ja, ein Muster | Versteckte Tresore, Dokumente, kein Face ID |
+| Velcrypt | Keins | Nein; manuelles verschlüsseltes Backup | Ja, ein Muster | Versteckte Tresore, Dokumente, Face ID optional pro Tresor |
 | iPhone-Album „Ausgeblendet“ | Apple Account für iCloud | Mit iCloud-Fotos | Nein, Gerätecode | Kostenlos, eingebaut |
 | Gesperrte Notizen in Apple Notizen | Apple Account für iCloud | Mit iCloud-Notizen | Optionales Notizen-Passwort | Am besten für wenige Objekte |
 | Andere Tresor-Apps | Unterschiedlich | Unterschiedlich | Unterschiedlich | Jeweiligen Store-Eintrag prüfen |

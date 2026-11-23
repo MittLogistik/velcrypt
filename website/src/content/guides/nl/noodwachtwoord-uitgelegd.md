@@ -16,7 +16,7 @@ keyFacts:
 primaryKeyword: "noodwachtwoord"
 keywords: ["paniekcode", "dwangcode", "wat is een noodwachtwoord", "noodwachtwoord betekenis", "codewoord bij gevaar", "codewoord voorbeelden", "overvalcode alarm", "noodpincode", "pincode omgekeerd intoetsen mythe", "dwangvingerafdruk", "dwangcode telefoon", "android duress pin", "grapheneos duress pin", "paniekwachtwoord telefoon", "dwangpatroon", "noodcode pincode"]
 datePublished: 2026-10-22
-dateModified: 2026-10-31
+dateModified: 2026-11-23
 summary: "Wat noodwachtwoorden, codewoorden en noodpincodes zijn, wat iPhone en Android bieden en hoe het dwangpatroon van Velcrypt werkt."
 category: security
 order: 45
@@ -108,7 +108,7 @@ Wie zoekt naar een ‘dwangcode voor de telefoon’, een ‘noodpincode’ of ee
 
 ### Wat een ‘dwangvingerafdruk’ betekent
 
-Een **dwangvingerafdruk** (*duress fingerprint*) is een specifieke vinger die als stil alarm is geregistreerd. Sommige biometrische toegangssystemen ondersteunen dat: je scant die vinger, de deur gaat gewoon open en er gaat een dwangalarm naar de beveiliging. Gangbare telefoons bieden dit niet. <!-- TODO verify --> Op een telefoon is biometrie onder dwang juist de zwakke plek, omdat iemand de telefoon voor je gezicht kan houden of je vinger op de sensor kan drukken. Daarom is het belangrijk dat je Face ID snel kunt uitschakelen, en daarom heeft Velcrypt [bewust geen ontgrendeling met Face ID](id:pattern-lock-vs-pin-vs-face-id).
+Een **dwangvingerafdruk** (*duress fingerprint*) is een specifieke vinger die als stil alarm is geregistreerd. Sommige biometrische toegangssystemen ondersteunen dat: je scant die vinger, de deur gaat gewoon open en er gaat een dwangalarm naar de beveiliging. Gangbare telefoons bieden dit niet. <!-- TODO verify --> Op een telefoon is biometrie onder dwang juist de zwakke plek, omdat iemand de telefoon voor je gezicht kan houden of je vinger op de sensor kan drukken. Daarom is het belangrijk dat je Face ID snel kunt uitschakelen, en daarom staat Face ID in Velcrypt [standaard uit](id:pattern-lock-vs-pin-vs-face-id).
 
 ## Hoe telefoonapps dwangcodes gebruiken
 

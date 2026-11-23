@@ -14,7 +14,7 @@ keyFacts:
 primaryKeyword: "app calcolatrice segreta vs velcrypt"
 keywords: ["app calcolatrice segreta", "calcolatrice per nascondere foto", "finta calcolatrice cassaforte iphone", "alternativa calcolatrice segreta", "app cassaforte calcolatrice"]
 datePublished: 2026-10-21
-dateModified: 2026-10-22
+dateModified: 2026-11-23
 summary: "Travestimento contro cifratura: come si confrontano le app cassaforte a forma di calcolatrice con le casseforti nascoste a sequenza di Velcrypt."
 competitor: "App cassaforte calcolatrice"
 lastChecked: "ottobre 2026"
@@ -51,7 +51,7 @@ Entrambi possono essere utili. La domanda è da cosa ti stai proteggendo. Un tra
 | Account richiesto | No | Variabile |
 | Backup cloud | Nessuna sincronizzazione; backup cifrato manuale gratuito in un file | Variabile; alcune offrono funzioni cloud |
 | Metodo di sblocco | Sequenza su griglia 5×5 | Codice numerico digitato come calcolo |
-| Biometria (Face ID / Touch ID) | Non offerta, per scelta | Variabile |
+| Biometria (Face ID / Touch ID) | Facoltativa per ogni cassaforte, disattivata di default | Variabile |
 | Travestimento | Icone alternative (Premium); nessuna app travestita funzionante | Sembra una calcolatrice funzionante |
 | Esca / più casseforti | Ogni sequenza è una cassaforte a sé (più casseforti con Premium) | Variabile; alcune offrono un codice esca |
 | Sequenza di emergenza | Sì, con il Premium (apre un’esca, elimina le altre casseforti) | Variabile |

@@ -8,7 +8,7 @@ answer: "Velcrypt håller allt på din iPhone utan konto och låses upp med ett 
 keyFacts:
   - "Velcrypt kräver inget konto, ingen e-post och ingen registrering; Keepsafe använder ett konto enligt sin App Store-sida."
   - "Keepsafe erbjuder valfri molnbackup; Velcrypt lagrar valven bara på din iPhone, med en manuell krypterad säkerhetskopia."
-  - "Velcrypt låses upp med ett mönster på ett 5×5-rutnät och saknar medvetet Face ID och Touch ID."
+  - "Velcrypt låses upp med ett mönster på ett 5×5-rutnät; Face ID är valfritt per valv och avstängt som standard."
   - "I Velcrypt öppnar varje mönster ett eget valv, och okända mönster öppnar ett tomt."
   - "Om du glömmer ditt Velcrypt-mönster eller tappar bort telefonen kan valvet inte återställas."
 primaryKeyword: "velcrypt vs keepsafe"
@@ -51,7 +51,7 @@ Inget av upplägget är bäst för alla. Det ena byter bekvämlighet mot minimal
 | Kräver konto | Inget konto, ingen e-post | Ja, enligt App Store-sidan |
 | Molnbackup | Nej; manuell krypterad säkerhetskopia (gratis) | Valfri ”Private Cloud” med premium |
 | Upplåsning | Mönster på ett 5×5-rutnät | PIN-kod eller lösenkod |
-| Biometri (Face ID / Touch ID) | Erbjuds inte, med avsikt | Stöds, enligt App Store-sidan |
+| Biometri (Face ID / Touch ID) | Valfritt per valv, avstängt som standard | Stöds, enligt App Store-sidan |
 | Lockvalv / flera valv | Varje mönster är ett eget valv (fler valv med Premium) | Falsk lock-PIN i premium |
 | Nödmönster | Ja, med Premium (öppnar ett lockbete, raderar de andra valven) | Inte offentligt angivet |
 | Intrångsvarningar | Erbjuds inte | Erbjuds i premium |
@@ -73,7 +73,7 @@ Keepsafe använder en PIN-liknande kod och kan enligt sin App Store-sida använd
 
 <!-- TODO verify -->
 
-Velcrypt använder ett ritat mönster på ett 5×5-rutnät: en sammanhängande linje genom minst sex punkter med minst ett riktningsbyte. Appen hoppar medvetet över Face ID och Touch ID, eftersom ett ansikte eller ett finger kan användas utan ditt samtycke, medan ett mönster bara finns i ditt minne. Jämförelsen [mönsterlås, PIN-kod eller Face ID](id:pattern-lock-vs-pin-vs-face-id) går djupare in på avvägningarna.
+Velcrypt använder ett ritat mönster på ett 5×5-rutnät: en sammanhängande linje genom minst sex punkter med minst ett riktningsbyte. Face ID är avstängt som standard, eftersom ett ansikte eller ett finger kan användas utan ditt samtycke, medan ett mönster bara finns i ditt minne. Du kan slå på Face ID för enskilda valv i Inställningar; mönstret fungerar fortfarande, och valv utan Face ID visas aldrig i Face ID-listan. Jämförelsen [mönsterlås, PIN-kod eller Face ID](id:pattern-lock-vs-pin-vs-face-id) går djupare in på avvägningarna.
 
 ## Lockvalv och förnekande
 
@@ -87,7 +87,7 @@ Velcrypts modell är inbyggd i strukturen snarare än ett tillägg. Varje mönst
 
 - **Du vill ha säkerhetskopiering och synk.** Om en förlorad telefon inte får betyda förlorade bilder är en automatisk, kontobaserad molnbackup den enklare lösningen. Velcrypt har bara en manuell krypterad säkerhetskopia som du själv måste komma ihåg att skapa.
 - **Du använder även Android.** Keepsafe finns på mer än en plattform enligt sina butikssidor; Velcrypt finns bara för iPhone.
-- **Du föredrar Face ID.** Om biometrisk bekvämlighet väger tyngre för dig än risken för framtvingad upplåsning erbjuder Velcrypt det medvetet inte.
+- **Du vill ha Face ID för allt som standard.** Velcrypt håller Face ID avstängt tills du slår på det för ett valv, och mönstret är fortfarande den huvudsakliga vägen in.
 - **Du vill ha intrångsvarningar.** Velcrypt tar inga bilder av inkräktare.
 
 <!-- TODO verify -->

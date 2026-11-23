@@ -15,7 +15,7 @@ keyFacts:
 primaryKeyword: "obrigado a desbloquear o celular"
 keywords: ["me obrigaram a desbloquear o celular", "namorado pede para ver meu celular", "alguém me forçando a desbloquear o iphone", "desbloqueio forçado celular", "assalto desbloquear celular"]
 datePublished: 2026-10-22
-dateModified: 2026-10-22
+dateModified: 2026-11-23
 summary: "Passos práticos para quando um parceiro, um ladrão ou um bisbilhoteiro exige o seu celular desbloqueado, e o papel do cofre de fachada e do padrão de coação."
 category: practical
 order: 35
@@ -76,7 +76,7 @@ A exposição mais comum não é uma invasão, mas alguém rolando a tela. Mova 
 
 - **Use um código forte no aparelho**, de seis dígitos ou mais, e não o compartilhe.
 - **Aprenda o bloqueio rápido do Face ID.** No iPhone 8 ou posterior, mantenha pressionados o botão lateral e qualquer botão de volume até aparecer a tela de desligar/SOS e toque em Cancelar. O Face ID e o Touch ID ficam desativados até o código ser digitado. Dependendo dos seus ajustes, apertar o botão lateral várias vezes pode ligar para os serviços de emergência, então pratique o gesto exato antes.
-- **O Velcrypt não tem desbloqueio por Face ID, de propósito**, então ninguém consegue abrir um cofre apontando o celular para o seu rosto. Um padrão existe só na sua memória. [Padrão x PIN x Face ID](id:pattern-lock-vs-pin-vs-face-id) explica a troca.
+- **No Velcrypt, o Face ID vem desativado**, então ninguém consegue abrir um cofre apontando o celular para o seu rosto, a menos que você tenha ativado o Face ID nele. Deixe o seu cofre mais privado só com o padrão. Um padrão existe só na sua memória. [Padrão x PIN x Face ID](id:pattern-lock-vs-pin-vs-face-id) explica a troca.
 
 ### Monte um cofre de fachada
 

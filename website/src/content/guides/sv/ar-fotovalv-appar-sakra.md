@@ -115,9 +115,9 @@ De flesta valv kopierar en bild när du importerar den. Originalet ligger kvar i
 För öppenhetens skull, så här står sig vår egen app:
 
 - **Kryptering:** AES-256-GCM via Apple CryptoKit. Nycklarna kommer från ditt mönster via PBKDF2-HMAC-SHA512 med minst 600 000 iterationer, varje valv har en egen slumpmässig huvudnyckel och iOS dataskydd läggs på ovanpå. Detaljer finns på vår [säkerhetssida](id:security) och [sidan om kryptering](id:encryption).
-- **Hemlighet:** ett mönster på ett rutnät med 5×5 punkter, skilt från enhetens lösenkod; medvetet inget Face ID.
+- **Hemlighet:** ett mönster på ett rutnät med 5×5 punkter, skilt från enhetens lösenkod. Face ID är valfritt per valv och avstängt som standard.
 - **Konto och moln:** inget av dem. Ingen registrering, inget moln, inga uppladdningar ([offline, utan konto](id:offline-no-account)).
-- **Integritetsetikett:** ”Data som inte länkas till dig: Köp” <!-- TODO verify iOS label -->, eftersom valfria köp i appen hanteras via Apples App Store och RevenueCat. Ingen spårning, inga annonser, och inget valvinnehåll lämnar någonsin telefonen ([integritetspolicy](id:privacy)).
+- **Integritetsetikett:** bara köphistorik och ett anonymt ID, som inte kopplas till din identitet och inte används för spårning, eftersom valfria köp i appen hanteras via Apples App Store och RevenueCat. Ingen spårning, inga annonser, och inget valvinnehåll lämnar någonsin telefonen ([integritetspolicy](id:privacy)).
 - **Återställning:** ingen automatisk. Valvinnehållet undantas från säkerhetskopior till iCloud och dator, och ett glömt mönster kan inte återställas. Du kan själv skapa en krypterad säkerhetskopia, skyddad av ett lösenord du väljer, och återställa den på en annan iPhone.
 - **Original:** import kopierar ett objekt; du tar själv bort originalet.
 

@@ -14,7 +14,7 @@ keyFacts:
 primaryKeyword: "taschenrechner tresor app"
 keywords: ["taschenrechner app fotos verstecken", "fake taschenrechner tresor iphone", "taschenrechner tresor alternative", "geheime taschenrechner app", "calculator vault app"]
 datePublished: 2026-10-21
-dateModified: 2026-10-22
+dateModified: 2026-11-23
 summary: "Tarnung gegen Verschlüsselung: Wie Tresor-Apps im Taschenrechner-Look im Vergleich zu den versteckten Muster-Tresoren von Velcrypt abschneiden."
 competitor: "Taschenrechner-Tresor-Apps"
 lastChecked: "Oktober 2026"
@@ -51,7 +51,7 @@ Beides kann nützlich sein. Die Frage ist, wogegen du dich schützen willst. Ein
 | Konto erforderlich | Nein | Unterschiedlich |
 | Cloud-Backup | Nein; kostenloses manuelles verschlüsseltes Backup | Unterschiedlich; manche bieten Cloud-Funktionen |
 | Entsperren | Muster auf einem 5×5-Raster | Zahlencode, als Rechnung eingetippt |
-| Biometrie (Face ID / Touch ID) | Bewusst nicht angeboten | Unterschiedlich |
+| Biometrie (Face ID / Touch ID) | Optional pro Tresor, standardmäßig aus | Unterschiedlich |
 | Tarnung | Alternative App-Symbole (Premium); keine funktionierende Tarn-App | Sieht aus wie ein funktionierender Taschenrechner |
 | Köder- / mehrere Tresore | Jedes Muster ist ein eigener Tresor (mehrere Tresore mit Premium) | Unterschiedlich; manche bieten einen Köder-Code |
 | Notfallmuster | Ja, mit Premium (öffnet einen Köder, löscht die anderen Tresore) | Unterschiedlich |

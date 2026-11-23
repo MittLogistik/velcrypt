@@ -55,7 +55,7 @@ Negli anni, gli stessi ricercatori e professionisti ne hanno documentato anche i
 Velcrypt adatta il principio a una cassaforte per foto e documenti su iPhone. Non ci sono un volume esterno e uno interno; invece:
 
 - **Ogni sequenza è una cassaforte a sé.** Ogni cassaforte ha una propria chiave master casuale a 256 bit, sbloccata da una chiave derivata da quella sequenza.
-- **Non esiste un elenco delle casseforti.** L’app non conserva nulla che enumeri quante casseforti esistono.
+- **Non esiste un elenco delle casseforti.** L’app non conserva nulla che enumeri quante casseforti esistono. L’unica eccezione è l’elenco Face ID facoltativo, che mostra solo le casseforti che hai aggiunto tu.
 - **Le sequenze sconosciute aprono una cassaforte vuota.** Disegna una sequenza che Velcrypt non ha mai visto e ti ritrovi in una nuova cassaforte vuota. Non c’è nessun messaggio di «sequenza errata».
 
 La conseguenza è che una sequenza sbagliata e una cassaforte valida ma vuota sono identiche. Se apri una cassaforte per qualcuno, nell’interfaccia non c’è nulla che mostri l’esistenza di altre casseforti. Questo rende la [cassaforte esca](id:what-is-a-decoy-vault) un uso naturale invece di una modalità speciale. La pagina della funzione [casseforti nascoste](id:hidden-vaults) mostra come funziona in pratica.

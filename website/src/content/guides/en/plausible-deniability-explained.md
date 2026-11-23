@@ -55,7 +55,7 @@ Over the years, the same researchers and practitioners have documented the limit
 Velcrypt adapts the principle to a photo and document vault on iPhone. There is no outer and inner volume; instead:
 
 - **Every pattern is its own vault.** Each vault has its own random 256-bit master key, unlocked by a key derived from that pattern.
-- **There is no list of vaults.** The app keeps nothing that enumerates how many vaults exist.
+- **There is no list of vaults.** The app keeps nothing that enumerates how many vaults exist. The one exception is the optional Face ID list, which shows only vaults you added to it yourself.
 - **Unknown patterns open an empty vault.** Draw a pattern Velcrypt has never seen and you land in a new, empty vault. There is no “wrong pattern” message.
 
 The consequence is that a wrong pattern and a valid-but-empty vault look identical. If you open a vault for someone, there is nothing in the interface that shows other vaults exist. That makes a [decoy vault](id:what-is-a-decoy-vault) a natural pattern of use rather than a special mode. The [hidden vaults](id:hidden-vaults) feature page shows how it works in practice.

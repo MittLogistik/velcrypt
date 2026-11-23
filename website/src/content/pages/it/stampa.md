@@ -37,7 +37,7 @@ Velcrypt è un’app per iPhone dedicata a foto, video e documenti privati. I fi
 
 ### 100 parole
 
-Velcrypt è un’app nativa per iPhone che conserva foto, video e documenti privati in casseforti cifrate sul dispositivo. Invece di Face ID o di un PIN, apri una cassaforte disegnando una sequenza su una griglia di 5×5 punti: un segreto che esiste solo nella tua memoria. Ogni sequenza è una cassaforte a sé, e una sequenza mai vista dall’app ne apre una vuota, quindi nulla rivela quante casseforti esistono. I file sono cifrati con AES-256-GCM tramite Apple CryptoKit. Non ci sono account, cloud né tracciamento dei contenuti. Velcrypt ha una versione gratuita e un upgrade Premium facoltativo.
+Velcrypt è un’app nativa per iPhone che conserva foto, video e documenti privati in casseforti cifrate sul dispositivo. Invece di un PIN, apri una cassaforte disegnando una sequenza su una griglia di 5×5 punti: un segreto che esiste solo nella tua memoria. Face ID è facoltativo per ogni cassaforte e disattivato per impostazione predefinita. Ogni sequenza è una cassaforte a sé, e una sequenza mai vista dall’app ne apre una vuota, quindi nulla rivela quante casseforti esistono. I file sono cifrati con AES-256-GCM tramite Apple CryptoKit. Non ci sono account, cloud né tracciamento dei contenuti. Velcrypt ha una versione gratuita e un upgrade Premium facoltativo.
 
 ## Scheda informativa
 
@@ -48,7 +48,7 @@ Velcrypt è un’app nativa per iPhone che conserva foto, video e documenti priv
 | Piattaforma | iPhone, iOS 17 o successivo |
 | Categoria | Privacy / utility: cassaforte cifrata per foto, video e documenti |
 | Modello di prezzo | Gratuito (1 cassaforte, fino a 50 elementi); Premium a 1,99 $/settimana, 19,99 $/anno con 3 giorni di prova gratuita o 39,99 $ a vita (USD, i prezzi variano in base al paese) |
-| Sblocco | Sequenza su una griglia di 5×5 punti; niente Face ID né Touch ID per scelta |
+| Sblocco | Sequenza su una griglia di 5×5 punti; Face ID o Touch ID facoltativi per ogni cassaforte, disattivati di default |
 | Casseforti | Ogni sequenza è una cassaforte a sé; nessun elenco di casseforti |
 | Cifratura | AES-256-GCM (Apple CryptoKit); derivazione delle chiavi con PBKDF2-HMAC-SHA512 |
 | Dati | Contenuti delle casseforti 100% sul dispositivo; nessun account, nessuna sincronizzazione cloud, nessuna pubblicità; rete solo per gli acquisti in-app (App Store, RevenueCat) |

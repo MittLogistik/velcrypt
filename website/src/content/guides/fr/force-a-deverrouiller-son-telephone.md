@@ -15,7 +15,7 @@ keyFacts:
 primaryKeyword: "forcé à déverrouiller son téléphone"
 keywords: ["mon copain veut voir mon téléphone", "obligé de déverrouiller son iphone", "quelqu’un me force à déverrouiller mon téléphone", "déverrouillage sous la contrainte", "vol de téléphone déverrouillage", "code panique téléphone"]
 datePublished: 2026-10-22
-dateModified: 2026-10-22
+dateModified: 2026-11-23
 summary: "Que faire quand un partenaire, un voleur ou un curieux exige votre téléphone déverrouillé, et la place du coffre leurre et du schéma de contrainte."
 category: practical
 order: 35
@@ -76,7 +76,7 @@ L’exposition la plus courante n’est pas un piratage, mais quelqu’un qui fa
 
 - **Utilisez un code d’appareil solide**, de six chiffres ou plus, et ne le partagez pas.
 - **Apprenez le geste qui bloque Face ID.** Sur l’iPhone 8 et les modèles ultérieurs, maintenez le bouton latéral et l’un des boutons de volume jusqu’à l’apparition de l’écran d’extinction / SOS, puis touchez Annuler. Face ID et Touch ID restent désactivés jusqu’à la saisie du code. Selon vos réglages, appuyer plusieurs fois sur le bouton latéral peut appeler les secours : entraînez-vous au geste exact à l’avance.
-- **Velcrypt n’a volontairement pas de déverrouillage par Face ID** : personne ne peut ouvrir un coffre en tenant le téléphone devant votre visage. Un schéma n’existe que dans votre mémoire. [Schéma, code PIN ou Face ID](id:pattern-lock-vs-pin-vs-face-id) explique ce compromis.
+- **Dans Velcrypt, Face ID est désactivé par défaut** : personne ne peut ouvrir un coffre en tenant le téléphone devant votre visage, sauf si vous avez activé Face ID pour ce coffre. Gardez votre coffre le plus privé sur son seul schéma. Un schéma n’existe que dans votre mémoire. [Schéma, code PIN ou Face ID](id:pattern-lock-vs-pin-vs-face-id) explique ce compromis.
 
 ### Créez un coffre leurre
 

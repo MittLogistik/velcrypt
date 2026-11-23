@@ -71,7 +71,7 @@ En snabb upplysning: Velcrypt är vår app. Vi har försökt beskriva den lika n
 | Hemlighet skild från enhetens lösenkod | Nej | Valfritt | Ja | Ja | Ja | Ja |
 | Konto krävs | Apple-konto för iCloud | Apple-konto för iCloud | Ja (e-post) | Krävs inte för grundläggande användning | Varierar | Nej |
 | Molnsäkerhetskopiering / synk | Via iCloud-bilder | Via iCloud | Valfritt premiummoln | Varierar | Varierar | Ingen molnsynk; manuell krypterad säkerhetskopia |
-| Face ID / Touch ID | Ja | Ja | Ja | Ja | Varierar | Nej, medvetet |
+| Face ID / Touch ID | Ja | Ja | Ja | Ja | Varierar | Valfritt per valv, avstängt som standard |
 | Lockbetesfunktion | Nej | Nej | Falsk PIN (premium) | Lockbetes-lösenord | Varierar | Varje mönster öppnar ett eget valv (fler valv med Premium) |
 | Förklädnad som annan app | Nej | Nej | Nej | Nej | Ja | Alternativa appikoner (Premium) |
 
@@ -120,7 +120,7 @@ Velcrypt är en inbyggd iPhone-app som lagrar bilder, videor och dokument i kryp
 Begränsningarna är medvetna men verkliga:
 
 - **Ingen automatisk säkerhetskopiering.** Valvinnehållet undantas från säkerhetskopior till iCloud och dator. Ett glömt mönster kan inte återställas, varken av dig eller av oss. Mot en förlorad telefon skyddar du dig genom att själv skapa en krypterad säkerhetskopia under Inställningar → Säkerhetskopiering.
-- **Inget Face ID**, medvetet, så upplåsningen går långsammare än en blick.
+- **Face ID är avstängt som standard**, så att låsa upp ett valv betyder att rita dess mönster, om du inte slår på Face ID för just det valvet.
 - **Ingen fungerande förklädnad.** Med Premium kan du välja en alternativ appikon, men appen öppnas fortfarande med mönsterrutnätet.
 - **Ingen molnsynk, inga delningslänkar och inga appar för iPad eller Mac.**
 

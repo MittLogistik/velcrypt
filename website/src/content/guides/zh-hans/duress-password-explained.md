@@ -16,7 +16,7 @@ keyFacts:
 primaryKeyword: "胁迫密码"
 keywords: ["紧急密码", "应急密码", "胁迫码", "胁迫密码是什么", "胁迫密码 意思", "胁迫暗语", "胁迫暗语 例子", "报警系统 胁迫码", "胁迫 PIN", "ATM 倒输密码 报警 谣言", "胁迫指纹", "手机 胁迫 PIN", "安卓 胁迫 PIN", "GrapheneOS 胁迫 PIN", "胁迫图案"]
 datePublished: 2026-10-22
-dateModified: 2026-10-31
+dateModified: 2026-11-23
 summary: "胁迫密码、胁迫暗语和胁迫 PIN 是什么，iPhone 和 Android 提供哪些功能，以及 Velcrypt 的胁迫图案如何运作。"
 category: security
 order: 45
@@ -108,7 +108,7 @@ faq:
 
 ### “胁迫指纹”是什么意思
 
-**胁迫指纹**（duress fingerprint）是指专门登记为无声警报的某一根手指。一些生物识别门禁系统支持这一功能：扫描这根手指时，门照常打开，同时向安保人员发送胁迫警报。主流手机不提供这一功能。<!-- TODO verify --> 在手机上，被胁迫时生物识别反而是弱点，因为别人可以把手机举到你面前，或者把你的手指按在传感器上。所以能迅速停用面容 ID 很重要，这也是 Velcrypt [刻意不提供面容 ID 解锁](id:pattern-lock-vs-pin-vs-face-id)的原因。
+**胁迫指纹**（duress fingerprint）是指专门登记为无声警报的某一根手指。一些生物识别门禁系统支持这一功能：扫描这根手指时，门照常打开，同时向安保人员发送胁迫警报。主流手机不提供这一功能。<!-- TODO verify --> 在手机上，被胁迫时生物识别反而是弱点，因为别人可以把手机举到你面前，或者把你的手指按在传感器上。所以能迅速停用面容 ID 很重要，这也是 Velcrypt [默认关闭面容 ID](id:pattern-lock-vs-pin-vs-face-id)、只在你为某个保险箱开启时才使用它的原因。
 
 ## 手机 App 如何实现胁迫码
 

@@ -109,6 +109,6 @@ Integritet vid gränsen är en legitim angelägenhet. De flesta vill helt enkelt
 
 ## Var Velcrypt passar in
 
-Velcrypt är en förnuftig del av en reseuppsättning för personligt innehåll som du vill ha kvar i din iPhone. Valven krypteras på enheten med AES-256-GCM, det finns inget konto eller moln, och det finns inget Face ID som kan användas för att öppna ett valv utan din medverkan. Varje mönster öppnar ett eget [dolt valv](id:hidden-vaults), så du kan ha ett levande lockbete för vardagligt snokande.
+Velcrypt är en förnuftig del av en reseuppsättning för personligt innehåll som du vill ha kvar i din iPhone. Valven krypteras på enheten med AES-256-GCM, det finns inget konto eller moln, och Face ID är avstängt som standard, så ett valv som du inte har slagit på det för kan inte öppnas genom att någon håller telefonen framför ditt ansikte. Varje mönster öppnar ett eget [dolt valv](id:hidden-vaults), så du kan ha ett levande lockbete för vardagligt snokande.
 
 Velcrypt kan inte skydda mot att någon ser dig rita ditt mönster, mot kopior som ligger kvar i Bilder, iCloud eller chattar, eller mot rättsliga skyldigheter i landet du reser in i. Använd det tillsammans med checklistan ovan, inte i stället för den.

@@ -61,7 +61,7 @@ A photo vault is an app that stores selected photos and videos separately from y
 
 | Option | Account | Cloud copy | Separate secret | Notes |
 |---|---|---|---|---|
-| Velcrypt | None | Only an encrypted backup file you save yourself | Yes, a pattern | Hidden vaults, documents, no Face ID |
+| Velcrypt | None | Only an encrypted backup file you save yourself | Yes, a pattern | Hidden vaults, documents, optional Face ID per vault |
 | iPhone Hidden album | Apple Account for iCloud | With iCloud Photos | No, device passcode | Free, built in |
 | Apple Notes locked notes | Apple Account for iCloud | With iCloud Notes | Optional Notes password | Best for a few items |
 | Other vault apps | Varies | Varies | Varies | Check each listing |

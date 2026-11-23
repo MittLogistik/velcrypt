@@ -64,7 +64,7 @@ iCloud-Fotos ist verschlüsselt, doch standardmäßig hält Apple die Schlüssel
 
 Velcrypt geht einen anderen Weg: Es bewahrt private Fotos, Videos und Dokumente in einem verschlüsselten Tresor nur auf deinem iPhone auf. Es gibt [kein Konto, keine Cloud und keine Synchronisierung](id:offline-no-account), also kann nichts aus einem Tresor auf dem Familien-iPad, dem Mac oder in einer geteilten Mediathek auftauchen.
 
-Der Import kopiert ein Foto in den Tresor. Um es von allen synchronisierten Geräten zu entfernen, [lösch das Original](id:delete-original-photos-after-import) in Fotos und leere „Zuletzt gelöscht“; mit iCloud-Fotos wird diese Löschung auch auf deine anderen Geräte übertragen. Der Tresor öffnet sich mit einem Muster auf einem 5×5-Raster, nicht mit dem Gerätecode oder Face ID.
+Der Import kopiert ein Foto in den Tresor. Um es von allen synchronisierten Geräten zu entfernen, [lösch das Original](id:delete-original-photos-after-import) in Fotos und leere „Zuletzt gelöscht“; mit iCloud-Fotos wird diese Löschung auch auf deine anderen Geräte übertragen. Der Tresor öffnet sich mit einem Muster auf einem 5×5-Raster, nicht mit dem Gerätecode (Face ID ist optional und standardmäßig aus).
 
 ## Ehrliche Grenzen
 

@@ -14,7 +14,7 @@ keyFacts:
 primaryKeyword: "app calculadora para ocultar fotos"
 keywords: ["calculadora secreta para ocultar fotos", "app calculadora bóveda iphone", "calculadora falsa ocultar fotos", "alternativa a calculadora secreta", "calculator vault"]
 datePublished: 2026-10-21
-dateModified: 2026-10-22
+dateModified: 2026-11-23
 summary: "Disfraz frente a cifrado: cómo se comparan las apps de bóveda tipo calculadora con las bóvedas ocultas por patrón de Velcrypt."
 competitor: "Apps calculadora con bóveda"
 lastChecked: "octubre de 2026"
@@ -51,7 +51,7 @@ Ambas cosas pueden ser útiles. La cuestión es contra qué te proteges. Un disf
 | Requiere cuenta | No | Depende |
 | Copia de seguridad en la nube | No; copia de seguridad cifrada manual y gratuita en un archivo que guardas tú | Depende; algunas ofrecen funciones en la nube |
 | Método de desbloqueo | Patrón en una cuadrícula de 5×5 | Código numérico tecleado como operación |
-| Biometría (Face ID / Touch ID) | No disponible, por diseño | Depende |
+| Biometría (Face ID / Touch ID) | Opcional en cada bóveda, desactivado por defecto | Depende |
 | Disfraz | Iconos alternativos con Premium; se abre en la cuadrícula del patrón y el nombre Velcrypt sigue visible | Parece una calculadora funcional |
 | Señuelo / varias bóvedas | Cada patrón es su propia bóveda (con Premium) | Depende; algunas ofrecen un código señuelo |
 | Patrón de coacción | Sí, con Premium (abre un señuelo y elimina las demás bóvedas) | Depende |

@@ -15,7 +15,7 @@ keyFacts:
 primaryKeyword: "cofre falso"
 keywords: ["o que é cofre falso", "senha falsa cofre de fotos", "app de cofre falso", "padrão falso", "segundo cofre iphone"]
 datePublished: 2026-10-21
-dateModified: 2026-10-22
+dateModified: 2026-11-23
 summary: "O que é um cofre falso, como montar um com cara de usado usando um segundo padrão no Velcrypt e os limites que você deve conhecer."
 category: security
 order: 41
@@ -60,7 +60,7 @@ O que faz um cofre falso funcionar não é a tecnologia, e sim a história. Ele 
 
 A maioria dos apps trata o cofre falso como um ajuste especial: um PIN real, um PIN falso. O Velcrypt segue um caminho mais simples. Cada padrão é um cofre próprio:
 
-- Não existe lista de cofres em lugar nenhum do app.
+- Não existe lista de cofres em lugar nenhum do app, exceto a lista do Face ID, que mostra só os cofres que você mesmo adicionou.
 - Um padrão que o Velcrypt nunca viu abre um cofre novo e vazio.
 - Não há mensagem de “padrão errado”, e nada prova que existem outros cofres.
 
@@ -98,4 +98,4 @@ Um cofre falso abre um cofre diferente e deixa todo o resto intocado. Um **padr�
 
 ## Onde o Velcrypt se encaixa
 
-O Velcrypt foi projetado para que cofres falsos sejam naturais, e não um remendo: cada padrão é um cofre próprio, não há lista de cofres, um padrão desconhecido não mostra erro e não existe Face ID que alguém pudesse usar para pular a pergunta. Cada cofre é criptografado no seu iPhone com AES-256-GCM sob a própria chave, então o cofre falso e o real são igualmente protegidos; a única diferença é o que você coloca neles. Leia mais na [visão geral de segurança](id:security).
+O Velcrypt foi projetado para que cofres falsos sejam naturais, e não um remendo: cada padrão é um cofre próprio, não há lista de cofres, um padrão desconhecido não mostra erro e o Face ID vem desativado, então ninguém pode pular a pergunta apontando o celular para o seu rosto. Se você ativar o Face ID em alguns cofres, deixe o cofre verdadeiro fora dessa lista. Cada cofre é criptografado no seu iPhone com AES-256-GCM sob a própria chave, então o cofre falso e o real são igualmente protegidos; a única diferença é o que você coloca neles. Leia mais na [visão geral de segurança](id:security).

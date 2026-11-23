@@ -7,14 +7,14 @@ navTitle: "Casseforti nascoste"
 answer: "In Velcrypt ogni sequenza apre la propria cassaforte cifrata. Non esiste un elenco delle casseforti e una sequenza mai vista prima apre semplicemente una cassaforte vuota senza errori, quindi niente sullo schermo prova che ne esistano altre."
 keyFacts:
   - "Ogni sequenza è una cassaforte a sé, con la propria chiave di cifratura."
-  - "Velcrypt non mostra mai un elenco delle casseforti."
+  - "Velcrypt non mostra mai un elenco delle casseforti, tranne l’elenco Face ID delle casseforti che aggiungi tu."
   - "Una sequenza sconosciuta apre una cassaforte vuota, senza messaggi di errore."
   - "Puoi tenere una cassaforte esca con contenuti qualsiasi."
   - "La versione gratuita ha una cassaforte; più casseforti, e quindi un'esca, fanno parte del Premium."
 primaryKeyword: "app cassaforte nascosta iphone"
 keywords: ["app foto con più casseforti", "cassaforte esca iphone", "app cassaforte segreta", "negabilità plausibile cassaforte foto", "seconda cassaforte nascosta"]
 datePublished: 2026-10-21
-dateModified: 2026-10-22
+dateModified: 2026-11-23
 summary: "Ogni sequenza è una cassaforte a sé. Nessun elenco, nessun errore per sequenze sconosciute e spazio per una cassaforte esca credibile."
 status: available
 schemaType: WebPage
@@ -26,7 +26,7 @@ faq:
   - q: "Cosa succede se disegno una sequenza sbagliata?"
     a: "Velcrypt apre una cassaforte vuota per quella sequenza invece di mostrare un errore. Se ci aggiungessi dei file, quella sequenza diventerebbe una nuova cassaforte. Se ti aspettavi le tue foto e non vedi nulla, probabilmente hai disegnato una sequenza leggermente diversa."
   - q: "Qualcuno può capire che ho più di una cassaforte?"
-    a: "Non dall'interfaccia dell'app. Non ci sono elenchi, contatori o messaggi di errore che rivelino altre casseforti. Velcrypt non può nascondere che l'app sia installata e non può impedire a qualcuno di guardarti mentre disegni una sequenza."
+    a: "Non dall'interfaccia dell'app. Non ci sono elenchi, contatori o messaggi di errore che rivelino altre casseforti; solo le casseforti che aggiungi tu a Face ID compaiono nell'elenco Face ID. Velcrypt non può nascondere che l'app sia installata e non può impedire a qualcuno di guardarti mentre disegni una sequenza."
   - q: "Cos'è una cassaforte esca?"
     a: "Una cassaforte esca è una cassaforte con contenuti normali e credibili che puoi aprire se vieni messo sotto pressione per mostrare cosa c'è nell'app. La tua cassaforte vera resta dietro una sequenza diversa."
 howTo:
@@ -87,6 +87,7 @@ Le casseforti nascoste rendono difficile dimostrare che esistono altri contenuti
 
 - L'icona di Velcrypt è visibile nella schermata Home. Da iOS 18 puoi nascondere le app in una cartella nascosta protetta da Face ID, ma è una funzione di iOS, non di Velcrypt.
 - Chi ti vede disegnare la sequenza vera può aprire la cassaforte vera.
+- Se attivi Face ID per una cassaforte, il suo nome compare nell'elenco Face ID e chiunque possa usare il tuo volto può aprirla. Tieni fuori da quell'elenco le casseforti che devono restare nascoste; Face ID è disattivato per impostazione predefinita.
 - Le copie di un file che esistono ancora altrove, per esempio in Foto, in «Eliminati di recente», su iCloud o in una chat, sono fuori dalla protezione della cassaforte.
 - La negabilità dipende dal contesto. È una proprietà tecnica dell'app, non una garanzia legale.
 

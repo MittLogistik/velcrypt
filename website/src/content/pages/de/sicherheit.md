@@ -76,7 +76,7 @@ Zusätzlich zur Verschlüsselung durch Velcrypt werden Tresordateien mit der iOS
 
 Die meisten Apps prüfen dein Passwort gegen etwas Gespeichertes – einen Hash, einen Prüfwert, eine „richtige Antwort“ – und melden dann *falsches Passwort*. Velcrypt tut das absichtlich nicht.
 
-Es gibt keine Tresorliste und keinen gespeicherten Wert, der bestätigt, ob ein Muster „richtig“ ist. Wenn du ein Muster zeichnest, leitet Velcrypt einen Schlüssel ab und versucht, den dazugehörigen Tresor zu öffnen. Passt kein Tresor, öffnet die App einfach einen neuen, leeren Tresor für dieses Muster. Für die Person, die das iPhone in der Hand hält, sehen ein nie benutztes Muster und ein echter, aber leerer Tresor gleich aus.
+Es gibt keine Tresorliste (außer der optionalen Face-ID-Liste, die nur Tresore zeigt, die du selbst hinzugefügt hast) und keinen gespeicherten Wert, der bestätigt, ob ein Muster „richtig“ ist. Wenn du ein Muster zeichnest, leitet Velcrypt einen Schlüssel ab und versucht, den dazugehörigen Tresor zu öffnen. Passt kein Tresor, öffnet die App einfach einen neuen, leeren Tresor für dieses Muster. Für die Person, die das iPhone in der Hand hält, sehen ein nie benutztes Muster und ein echter, aber leerer Tresor gleich aus.
 
 Das gibt dir **glaubhafte Abstreitbarkeit**: die Möglichkeit, glaubwürdig zu sagen, dass es nichts weiter zu sehen gibt, weil nichts in der App das Gegenteil beweist. Du kannst einen Köder-Tresor mit gewöhnlichen Fotos führen und einen separaten Tresor für das, was wirklich privat ist. Mehr dazu findest du auf der Seite [versteckte Tresore](id:hidden-vaults) und in unseren Anleitungen zu [Köder-Tresoren](id:what-is-a-decoy-vault) und [glaubhafter Abstreitbarkeit](id:plausible-deniability-explained).
 
@@ -86,7 +86,7 @@ Eine praktische Nebenwirkung: Liegst du bei deinem Muster um einen Punkt daneben
 
 Velcrypt sperrt sich automatisch, sobald die App in den Hintergrund wechselt – nach einer Verzögerung, die du einstellen kannst. Beim Sperren werden die Tresorschlüssel aus dem Speicher entfernt, und das Muster muss neu gezeichnet werden. Tresorinhalte sind außerdem in der iOS-App-Übersicht verborgen, sodass ein Blick auf deine zuletzt genutzten Apps keine Vorschau eines privaten Fotos zeigt. Die Einstellungen findest du unter [automatische Sperre](id:auto-lock).
 
-Ein Entsperren per Face ID oder Touch ID gibt es bewusst nicht. Ein Gesicht oder ein Finger lässt sich ohne deine Zustimmung benutzen – während du schläfst oder unter Druck. Ein Muster existiert nur in deinem Kopf.
+Face ID (oder Touch ID) ist optional und standardmäßig aus. Ein Gesicht oder ein Finger lässt sich ohne deine Zustimmung benutzen – während du schläfst oder unter Druck –, ein Muster existiert dagegen nur in deinem Kopf. Schaltest du Face ID für einen Tresor in den Einstellungen ein, wird eine Kopie des Hauptschlüssels dieses Tresors im iOS-Schlüsselbund gespeichert, nur auf diesem iPhone und hinter Face ID ohne Ausweichen auf den Gerätecode; wird ein neues Gesicht oder ein neuer Fingerabdruck registriert, wird sie ungültig. Nur Tresore, für die du es einschaltest, erscheinen unter einem Namen deiner Wahl in der Face-ID-Liste, und das Muster funktioniert weiter für jeden Tresor. Lass deinen privatesten Tresor beim Muster allein.
 
 ## Tresor offline, kein Konto, keine automatischen Backups
 

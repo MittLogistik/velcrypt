@@ -7,7 +7,7 @@ navTitle: "Vaultaire vs Keepsafe"
 answer: "Vaultaire e Keepsafe nascondono entrambe le foto su iPhone, ma con approcci diversi. Vaultaire, secondo il suo sito, usa una sequenza su griglia 5×5, nessun account, più casseforti nascoste e un backup iCloud cifrato. Keepsafe, secondo la sua scheda, usa un account, un PIN con Face ID e un Private Cloud facoltativo. Velcrypt è una terza via: a sequenze come Vaultaire, ma senza account e con i file solo sull’iPhone."
 keyFacts:
   - "Vaultaire non richiede account; Keepsafe usa un account legato a un indirizzo email, secondo la sua scheda."
-  - "Vaultaire si sblocca con una sequenza su una griglia 5×5 e, per scelta, non ha Face ID; Keepsafe usa un PIN e supporta Face ID."
+  - "Vaultaire si sblocca con una sequenza su una griglia 5×5 e, per scelta, non ha Face ID; Keepsafe usa un PIN e supporta Face ID; in Velcrypt Face ID è facoltativo per ogni cassaforte."
   - "Entrambe offrono un’esca; il piano Pro di Vaultaire aggiunge una cassaforte di emergenza che toglie l’accesso alle altre casseforti."
   - "Vaultaire include un backup iCloud cifrato e una frase di recupero; Keepsafe offre un Private Cloud con il premium."
   - "Velcrypt segue il modello a sequenze di Vaultaire ma tiene tutto sull’iPhone, senza cloud, senza analisi e senza account."
@@ -24,7 +24,7 @@ faq:
   - q: "Vaultaire è meglio di Keepsafe?"
     a: "Dipende da cosa conta per te. Vaultaire, secondo il suo sito, non richiede account, si sblocca con una sequenza, supporta più casseforti nascoste e include un backup iCloud cifrato. Keepsafe usa un account, un PIN con Face ID facoltativo e un cloud premium, ed è disponibile anche su Android. Nessuna delle due è la migliore per tutti."
   - q: "Vaultaire ha Face ID?"
-    a: "No. Il sito di Vaultaire dice che, per scelta, non ha Face ID, Touch ID né PIN, perché la biometria può essere usata senza il tuo consenso. La sblocchi disegnando una sequenza. Velcrypt fa la stessa scelta. Keepsafe supporta Face ID, secondo la sua scheda."
+    a: "Il sito di Vaultaire dice che, per scelta, non ha Face ID, Touch ID né PIN, perché la biometria può essere usata senza il tuo consenso. La sblocchi disegnando una sequenza. Anche Velcrypt si sblocca con una sequenza, ma offre Face ID come opzione: è disattivato per impostazione predefinita e lo attivi solo per le casseforti che scegli. Keepsafe supporta Face ID, secondo la sua scheda."
   - q: "Quale app ha una modalità di emergenza o antipanico?"
     a: "Vaultaire offre una cassaforte di emergenza con il piano Pro: disegnando quella sequenza si apre l’esca e si toglie l’accesso alle altre casseforti sul dispositivo. Velcrypt offre con il Premium una sequenza di emergenza che apre una cassaforte esca ed elimina definitivamente le altre casseforti. Keepsafe offre un PIN falso, ma non abbiamo trovato alcuna descrizione pubblica di una cancellazione di emergenza."
   - q: "Cosa succede se dimentico la sequenza o il PIN?"
@@ -49,7 +49,7 @@ Vaultaire e Keepsafe sono tra le app che si confrontano più spesso quando si vo
 |---|---|---|---|
 | Account richiesto | No | Sì, secondo la sua scheda | No |
 | Metodo di sblocco | Sequenza su griglia 5×5 | PIN o codice | Sequenza su griglia 5×5 |
-| Face ID / Touch ID | Non offerti, per scelta | Supportati, secondo la sua scheda | Non offerti, per scelta |
+| Face ID / Touch ID | Non offerti, per scelta | Supportati, secondo la sua scheda | Facoltativi per ogni cassaforte, disattivati per impostazione predefinita |
 | Casseforti nascoste o esca | Ogni sequenza apre la propria cassaforte; fino a 3 casseforti gratis | PIN falso/esca nel premium | Ogni sequenza apre la propria cassaforte; più di una cassaforte richiede il Premium |
 | Modalità di emergenza | Cassaforte di emergenza con Pro | Non dichiarata pubblicamente | Sequenza di emergenza con Premium |
 | Dettagli della cifratura pubblicati | Sì: AES-256-GCM, PBKDF2-HMAC-SHA512 | Non dichiarati pubblicamente nel dettaglio | Sì: AES-256-GCM, PBKDF2-HMAC-SHA512 (vedi [cifratura](id:encryption)) |
@@ -57,7 +57,7 @@ Vaultaire e Keepsafe sono tra le app che si confrontano più spesso quando si vo
 | Sincronizzazione tra dispositivi | iPhone e iPad, con Pro | Tramite account e cloud | Non offerta |
 | Recupero se dimentichi | Frase di recupero di 9 parole | Variabile; può esserci un recupero tramite account | Nessuno |
 | Avvisi di intrusione | Non offerti | Offerti nel premium | Non offerti |
-| Analisi | Attive per impostazione predefinita, disattivabili, secondo la sua informativa sulla privacy | Non indicate qui; vedi la sua etichetta sulla privacy | Nessuna sui contenuti; etichetta sulla privacy “Dati non collegati a te: Acquisti” <!-- TODO verify iOS label --> |
+| Analisi | Attive per impostazione predefinita, disattivabili, secondo la sua informativa sulla privacy | Non indicate qui; vedi la sua etichetta sulla privacy | Nessuna sui contenuti; l’etichetta sulla privacy indica solo lo storico degli acquisti e un ID anonimo, non collegati alla tua identità |
 | Versione gratuita | Fino a 3 casseforti, 100 foto e 10 video | Livello gratuito con limiti | 1 cassaforte, fino a 50 elementi |
 | Piani a pagamento (USD) | 1,99 $/settimana, 5,99 $/mese, 19,99 $/anno (prova di 7 giorni), 39,99 $ a vita, piani famiglia | Abbonamento premium | 1,99 $/settimana, 19,99 $/anno (prova di 3 giorni), 39,99 $ a vita (vedi [prezzi](id:pricing)) |
 | Piattaforme | iPhone e iPad (iOS 17+) | iOS e Android | iPhone (iOS 17+) |
@@ -80,7 +80,7 @@ Keepsafe usa un codice tipo PIN e, secondo la sua scheda, Face ID o Touch ID per
 
 <!-- TODO verify -->
 
-Vaultaire e Velcrypt usano entrambe una sequenza disegnata tra i punti di una griglia 5×5 ed entrambe escludono volutamente Face ID. Il ragionamento è lo stesso: un volto o un dito possono essere usati senza il tuo consenso, mentre una sequenza esiste solo nella tua memoria. Una griglia 5×5 offre inoltre molti più percorsi possibili rispetto alla griglia 3×3 dei telefoni Android. I pro e i contro sono spiegati in [sequenza, PIN o Face ID](id:pattern-lock-vs-pin-vs-face-id).
+Vaultaire e Velcrypt usano entrambe una sequenza disegnata tra i punti di una griglia 5×5. Il ragionamento è lo stesso: un volto o un dito possono essere usati senza il tuo consenso, mentre una sequenza esiste solo nella tua memoria. Vaultaire esclude Face ID; Velcrypt lo tiene disattivato per impostazione predefinita e ti permette di attivarlo per singole casseforti, mentre la tua cassaforte più privata può restare protetta solo dalla sequenza. Una griglia 5×5 offre inoltre molti più percorsi possibili rispetto alla griglia 3×3 dei telefoni Android. I pro e i contro sono spiegati in [sequenza, PIN o Face ID](id:pattern-lock-vs-pin-vs-face-id).
 
 ## Esche ed emergenza
 
@@ -122,7 +122,7 @@ Nello store statunitense sia Vaultaire sia Velcrypt costano 1,99 $ a settimana, 
 ## Quando Velcrypt potrebbe fare più al caso tuo
 
 - **Vuoi che la cassaforte resti sul telefono.** Niente cloud, niente sincronizzazione e nessuna analisi dei contenuti; l’unico traffico di rete riguarda gli acquisti in-app.
-- **Vuoi un’app che non raccolga quasi nessun dato.** L’etichetta sulla privacy di Velcrypt nell’App Store indica solo “Dati non collegati a te: Acquisti”. <!-- TODO verify iOS label -->
+- **Vuoi un’app che non raccolga quasi nessun dato.** L’etichetta sulla privacy di Velcrypt nell’App Store indica solo lo storico degli acquisti, non collegato alla tua identità e non usato per il tracciamento.
 - **Vuoi una cancellazione di emergenza definitiva.** Nessuno può ripristinare le casseforti eliminate, nemmeno tu, a meno che tu non abbia conservato un file di backup.
 - **Ti piace il modello a sequenze di Vaultaire** ma non il cloud che lo accompagna.
 

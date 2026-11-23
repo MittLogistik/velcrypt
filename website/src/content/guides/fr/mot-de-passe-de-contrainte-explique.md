@@ -16,7 +16,7 @@ keyFacts:
 primaryKeyword: "mot de passe de contrainte"
 keywords: ["code panique", "code de contrainte", "code de détresse", "mot de passe panique", "mot de passe de contrainte définition", "mot code de détresse", "exemples de mots codes de détresse", "code de contrainte alarme", "code pin à l’envers distributeur", "empreinte de contrainte", "code pin de contrainte téléphone", "code de contrainte android", "grapheneos code de contrainte", "schéma de contrainte"]
 datePublished: 2026-10-22
-dateModified: 2026-10-31
+dateModified: 2026-11-23
 summary: "Mots de passe, mots codes et codes PIN de contrainte : ce qu’offrent iPhone et Android, et le fonctionnement du schéma de contrainte de Velcrypt."
 category: security
 order: 45
@@ -108,7 +108,7 @@ Les personnes qui cherchent un « code de contrainte pour téléphone », un « 
 
 ### Ce que signifie « empreinte de contrainte »
 
-Une **empreinte de contrainte** est un doigt précis enregistré comme alarme silencieuse. Certains systèmes biométriques de contrôle d’accès le permettent : vous scannez ce doigt, la porte s’ouvre normalement et une alarme de contrainte part vers la sécurité. Les téléphones grand public ne proposent pas cette option. <!-- TODO verify --> Sur un téléphone, la biométrie est plutôt le point faible sous la contrainte, car quelqu’un peut tenir le téléphone devant votre visage ou presser votre doigt sur le capteur. D’où l’intérêt de pouvoir désactiver Face ID rapidement, et la raison pour laquelle Velcrypt [n’a pas de déverrouillage par Face ID, à dessein](id:pattern-lock-vs-pin-vs-face-id).
+Une **empreinte de contrainte** est un doigt précis enregistré comme alarme silencieuse. Certains systèmes biométriques de contrôle d’accès le permettent : vous scannez ce doigt, la porte s’ouvre normalement et une alarme de contrainte part vers la sécurité. Les téléphones grand public ne proposent pas cette option. <!-- TODO verify --> Sur un téléphone, la biométrie est plutôt le point faible sous la contrainte, car quelqu’un peut tenir le téléphone devant votre visage ou presser votre doigt sur le capteur. D’où l’intérêt de pouvoir désactiver Face ID rapidement, et la raison pour laquelle, dans Velcrypt, [Face ID est désactivé par défaut](id:pattern-lock-vs-pin-vs-face-id).
 
 ## Comment les apps pour téléphone mettent en œuvre les codes de contrainte
 

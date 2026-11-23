@@ -115,9 +115,9 @@ Anche una cassaforte ben fatta ha dei limiti, e un’app onesta lo dice. Non pu�
 Per trasparenza, ecco come se la cava la nostra app:
 
 - **Crittografia:** AES-256-GCM tramite Apple CryptoKit. Le chiavi derivano dalla tua sequenza tramite PBKDF2-HMAC-SHA512 con almeno 600.000 iterazioni, ogni cassaforte ha una propria chiave master casuale e in più si applica la Protezione dati di iOS. Dettagli nella nostra [pagina sulla sicurezza](id:security) e nella [pagina sulla crittografia](id:encryption).
-- **Segreto:** una sequenza su una griglia 5×5, separata dal codice del dispositivo; niente Face ID per scelta.
+- **Segreto:** una sequenza su una griglia 5×5, separata dal codice del dispositivo. Face ID è facoltativo per ogni cassaforte e disattivato per impostazione predefinita.
 - **Account e cloud:** nessuno. Nessuna registrazione, nessun cloud, nessun caricamento ([offline, senza account](id:offline-no-account)).
-- **Etichetta sulla privacy:** “Dati non collegati a te: Acquisti” <!-- TODO verify iOS label -->, perché gli acquisti in-app facoltativi sono gestiti tramite l’App Store di Apple e RevenueCat. Nessun tracciamento, nessuna pubblicità, e nessun contenuto delle casseforti lascia mai il telefono ([informativa sulla privacy](id:privacy)).
+- **Etichetta sulla privacy:** solo lo storico degli acquisti e un ID anonimo, non collegati alla tua identità e non usati per il tracciamento, perché gli acquisti in-app facoltativi sono gestiti tramite l’App Store di Apple e RevenueCat. Nessun tracciamento, nessuna pubblicità, e nessun contenuto delle casseforti lascia mai il telefono ([informativa sulla privacy](id:privacy)).
 - **Recupero:** solo tramite il tuo backup. I contenuti della cassaforte sono esclusi dai backup di iCloud e del computer, ma puoi creare un backup cifrato gratuito protetto da una password scelta da te. Senza backup, perdere il telefono o dimenticare la sequenza significa che i contenuti non si possono recuperare.
 - **Originali:** importare copia l’elemento; l’originale lo rimuovi tu.
 

@@ -115,9 +115,9 @@ Ook een goedgebouwde kluis heeft grenzen, en een eerlijke app zegt dat. Hij kan 
 Voor de transparantie: zo scoort onze eigen app:
 
 - **Versleuteling:** AES-256-GCM via Apple CryptoKit. Sleutels komen van je patroon via PBKDF2-HMAC-SHA512 met minstens 600.000 iteraties, elke kluis heeft een eigen willekeurige hoofdsleutel, en iOS-gegevensbescherming komt daar nog bovenop. Details op onze [beveiligingspagina](id:security) en de [functiepagina over versleuteling](id:encryption).
-- **Geheim:** een patroon op een raster van 5×5, los van je toegangscode; bewust geen Face ID.
+- **Geheim:** een patroon op een raster van 5×5, los van je toegangscode. Face ID is optioneel per kluis en staat standaard uit.
 - **Account en cloud:** geen. Geen registratie, geen cloud, geen uploads ([offline, zonder account](id:offline-no-account)).
-- **Privacylabel:** 'Gegevens die niet aan jou zijn gekoppeld: Aankopen' <!-- TODO verify iOS label -->, omdat optionele in-app-aankopen via de App Store van Apple en RevenueCat lopen. Geen tracking, geen advertenties, en kluisinhoud verlaat de telefoon nooit ([privacybeleid](id:privacy)).
+- **Privacylabel:** alleen aankoopgeschiedenis en een anonieme ID, niet gekoppeld aan je identiteit en niet gebruikt voor tracking, omdat optionele in-app-aankopen via de App Store van Apple en RevenueCat lopen. Geen tracking, geen advertenties, en kluisinhoud verlaat de telefoon nooit ([privacybeleid](id:privacy)).
 - **Herstel:** alleen via een back-up die je zelf maakt. Kluisinhoud valt buiten iCloud- en computerback-ups; een gratis versleuteld back-upbestand, beveiligd met een eigen back-upwachtwoord, zet je terug op elke iPhone. Een vergeten patroon of back-upwachtwoord is niet te herstellen.
 - **Originelen:** importeren kopieert een item; het origineel verwijder je zelf.
 

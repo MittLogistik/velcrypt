@@ -15,7 +15,7 @@ keyFacts:
 primaryKeyword: "köder tresor"
 keywords: ["was ist ein köder tresor", "fake passwort foto tresor", "fake tresor app", "köder muster", "zweiter tresor iphone", "decoy tresor"]
 datePublished: 2026-10-21
-dateModified: 2026-10-22
+dateModified: 2026-11-23
 summary: "Was ein Köder-Tresor ist, wie du mit einem zweiten Velcrypt-Muster einen benutzt wirkenden baust – und welche Grenzen du kennen solltest."
 category: security
 order: 41
@@ -39,7 +39,7 @@ faq:
   - q: "Wie erstelle ich einen Köder-Tresor in Velcrypt?"
     a: "Zeichne ein zweites Muster, das du noch nie verwendet hast. Velcrypt öffnet dafür einen neuen, leeren Tresor. Füge glaubwürdige Alltagsinhalte hinzu – Belege, Screenshots, gewöhnliche Fotos –, und dieses Muster öffnet fortan deinen Köder. Weil die kostenlose Version einen Tresor hat, brauchst du für den zweiten Premium."
   - q: "Kann jemand erkennen, dass ein Tresor ein Köder ist?"
-    a: "Nicht aus der App heraus: Velcrypt führt keine Tresorliste und zeigt keinen Hinweis, dass weitere existieren. Verraten kann einen Köder sein Inhalt – etwa wenn er leer, veraltet oder offensichtlich inszeniert ist."
+    a: "Nicht aus der App heraus: Velcrypt führt keine Tresorliste (außer der Face-ID-Liste mit Tresoren, die du selbst hinzufügst) und zeigt keinen Hinweis, dass weitere existieren. Verraten kann einen Köder sein Inhalt – etwa wenn er leer, veraltet oder offensichtlich inszeniert ist."
   - q: "Ist ein Köder-Tresor dasselbe wie ein Notfallmuster?"
     a: "Nein. Ein Köder öffnet einfach einen anderen Tresor und lässt die anderen unberührt. Ein Notfallmuster, verfügbar mit Velcrypt Premium, öffnet den Köder-Tresor und löscht zugleich still und endgültig alle anderen Tresore auf dem iPhone."
   - q: "Sollte ich einen Köder-Tresor gegenüber Polizei oder Grenzbeamten nutzen?"
@@ -98,4 +98,4 @@ Ein Köder öffnet einen anderen Tresor und lässt alles andere unberührt. Ein 
 
 ## Wo Velcrypt ins Spiel kommt
 
-Velcrypt wurde so gebaut, dass Köder natürlich sind und nicht nachträglich angeflanscht: Jedes Muster ist ein eigener Tresor, es gibt keine Tresorliste, ein unbekanntes Muster zeigt keinen Fehler, und es gibt kein Face ID, mit dem jemand die Frage ganz überspringen könnte. Jeder Tresor ist auf deinem iPhone mit AES-256-GCM unter einem eigenen Schlüssel verschlüsselt, Köder und echter Tresor sind also gleich gut geschützt; der einzige Unterschied ist, was du hineinlegst. Mehr dazu in der [Sicherheitsübersicht](id:security).
+Velcrypt wurde so gebaut, dass Köder natürlich sind und nicht nachträglich angeflanscht: Jedes Muster ist ein eigener Tresor, es gibt keine Tresorliste, ein unbekanntes Muster zeigt keinen Fehler, und Face ID ist standardmäßig aus, sodass niemand die Frage überspringen kann, indem er dir das Handy vors Gesicht hält. Wenn du Face ID für einige Tresore einschaltest, lass deinen echten Tresor aus dieser Liste heraus. Jeder Tresor ist auf deinem iPhone mit AES-256-GCM unter einem eigenen Schlüssel verschlüsselt, Köder und echter Tresor sind also gleich gut geschützt; der einzige Unterschied ist, was du hineinlegst. Mehr dazu in der [Sicherheitsübersicht](id:security).

@@ -14,7 +14,7 @@ keyFacts:
 primaryKeyword: "coffre-fort leurre"
 keywords: ["qu’est-ce qu’un coffre leurre", "mot de passe leurre coffre-fort photo", "faux coffre-fort app", "schéma leurre", "second coffre iphone"]
 datePublished: 2026-10-21
-dateModified: 2026-10-22
+dateModified: 2026-11-23
 summary: "Ce qu’est un coffre leurre, comment en créer un qui semble vivant avec un second schéma Velcrypt, et les limites à connaître."
 category: security
 order: 41
@@ -59,7 +59,7 @@ Ce qui fait fonctionner un leurre, ce n’est pas la technologie mais l’histoi
 
 La plupart des apps traitent le leurre comme un réglage spécial : un vrai code PIN, un faux. Velcrypt adopte une approche plus simple. Chaque schéma est son propre coffre :
 
-- Il n’existe aucune liste de coffres dans l’app.
+- Il n’existe aucune liste de coffres dans l’app, hormis la liste Face ID, qui ne montre que les coffres que vous y avez ajoutés vous-même.
 - Un schéma que Velcrypt n’a jamais vu ouvre un nouveau coffre vide.
 - Il n’y a pas de message d’erreur « mauvais schéma », et rien ne prouve que d’autres coffres existent.
 
@@ -97,4 +97,4 @@ Un leurre ouvre un autre coffre et laisse tout le reste intact. Un **schéma de 
 
 ## La place de Velcrypt
 
-Velcrypt a été conçu pour que les leurres soient naturels et non ajoutés après coup : chaque schéma est son propre coffre, il n’y a pas de liste de coffres, un schéma inconnu n’affiche aucune erreur, et il n’y a pas de Face ID qui permettrait d’éluder complètement la question. Chaque coffre est chiffré sur votre iPhone en AES-256-GCM avec sa propre clé : le leurre et le vrai coffre sont donc protégés de la même façon, la seule différence étant ce que vous y mettez. La version gratuite comprend un seul coffre : un coffre leurre nécessite donc Premium. Pour en savoir plus, consultez la [présentation de la sécurité](id:security).
+Velcrypt a été conçu pour que les leurres soient naturels et non ajoutés après coup : chaque schéma est son propre coffre, il n’y a pas de liste de coffres, un schéma inconnu n’affiche aucune erreur, et Face ID est désactivé par défaut : personne ne peut éluder la question en tenant le téléphone devant votre visage. Si vous activez Face ID pour certains coffres, laissez votre vrai coffre hors de cette liste. Chaque coffre est chiffré sur votre iPhone en AES-256-GCM avec sa propre clé : le leurre et le vrai coffre sont donc protégés de la même façon, la seule différence étant ce que vous y mettez. La version gratuite comprend un seul coffre : un coffre leurre nécessite donc Premium. Pour en savoir plus, consultez la [présentation de la sécurité](id:security).

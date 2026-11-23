@@ -77,7 +77,7 @@ Además del cifrado propio de Velcrypt, los archivos de las bóvedas se escriben
 
 La mayoría de las apps comparan tu contraseña con algo guardado (un hash, un verificador, una «respuesta correcta») y luego te dicen *contraseña incorrecta*. Velcrypt evita hacerlo a propósito.
 
-No hay lista de bóvedas ni ningún valor guardado que confirme si un patrón es «correcto». Cuando dibujas un patrón, Velcrypt deriva una clave e intenta abrir la bóveda que le corresponde. Si ninguna coincide, la app simplemente abre una bóveda nueva y vacía para ese patrón. Para quien tiene el teléfono en la mano, un patrón sin usar y una bóveda real pero vacía se ven exactamente igual.
+No hay lista de bóvedas (salvo la lista opcional de Face ID, que solo muestra las bóvedas que añadiste) ni ningún valor guardado que confirme si un patrón es «correcto». Cuando dibujas un patrón, Velcrypt deriva una clave e intenta abrir la bóveda que le corresponde. Si ninguna coincide, la app simplemente abre una bóveda nueva y vacía para ese patrón. Para quien tiene el teléfono en la mano, un patrón sin usar y una bóveda real pero vacía se ven exactamente igual.
 
 Esto te da **negación plausible**: la posibilidad de afirmar de forma creíble que no hay nada más que ver, porque nada en la app demuestra lo contrario. Puedes tener una bóveda señuelo con fotos normales y otra bóveda aparte para lo que es realmente privado. La página de [bóvedas ocultas](id:hidden-vaults) y nuestras guías sobre [bóvedas señuelo](id:what-is-a-decoy-vault) y [negación plausible](id:plausible-deniability-explained) lo explican con más detalle.
 
@@ -87,7 +87,7 @@ Un efecto práctico: si recuerdas mal tu patrón por un solo punto, llegarás a 
 
 Velcrypt se bloquea automáticamente cuando pasa a segundo plano, tras un retardo que puedes configurar. Al bloquearse, las claves de la bóveda se eliminan de la memoria y hay que volver a dibujar el patrón. El contenido de la bóveda también se oculta en el selector de apps de iOS, así que un vistazo a tus apps recientes no muestra la miniatura de una foto privada. Consulta [bloqueo automático](id:auto-lock) para ver los ajustes.
 
-No hay desbloqueo con Face ID ni Touch ID, por diseño. Una cara o un dedo pueden usarse sin tu consentimiento: mientras duermes o bajo presión. Un patrón solo existe en tu memoria.
+Face ID (o Touch ID) es opcional y viene desactivado. Una cara o un dedo pueden usarse sin tu consentimiento —mientras duermes o bajo presión—, mientras que un patrón solo existe en tu memoria. Si activas Face ID en una bóveda desde Ajustes, se guarda una copia de la clave maestra de esa bóveda en el Llavero de iOS, solo en este iPhone, protegida por Face ID sin alternativa del código del dispositivo; registrar una cara o una huella nueva la invalida. Solo las bóvedas en las que lo activas aparecen en la lista de Face ID, con el nombre que elijas, y el patrón sigue funcionando en todas las bóvedas. Deja tu bóveda más privada solo con su patrón.
 
 ## Bóveda sin conexión, sin cuenta, copias de seguridad solo si tú las creas
 

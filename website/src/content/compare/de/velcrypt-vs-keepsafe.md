@@ -8,7 +8,7 @@ answer: "Velcrypt hält alles ohne Konto auf deinem iPhone und entsperrt mit ein
 keyFacts:
   - "Velcrypt braucht kein Konto, keine E-Mail und keine Registrierung; Keepsafe nutzt laut Store-Eintrag ein Konto."
   - "Keepsafe bietet ein optionales Cloud-Backup; Velcrypt speichert Tresore nur auf deinem iPhone, plus manuelles verschlüsseltes Backup."
-  - "Velcrypt entsperrt mit einem Muster auf einem 5×5-Raster und verzichtet bewusst auf Face ID und Touch ID."
+  - "Velcrypt entsperrt mit einem Muster auf einem 5×5-Raster; Face ID ist pro Tresor optional und standardmäßig aus."
   - "In Velcrypt öffnet jedes Muster einen eigenen Tresor, unbekannte Muster öffnen einen leeren."
   - "Ein vergessenes Velcrypt-Muster lässt sich nicht wiederherstellen; ein verlorenes iPhone nur mit eigenem Backup."
 primaryKeyword: "velcrypt vs keepsafe"
@@ -51,7 +51,7 @@ Keiner der beiden Ansätze ist grundsätzlich besser. Der eine tauscht Komfort g
 | Konto erforderlich | Kein Konto, keine E-Mail | Ja, laut Store-Eintrag |
 | Cloud-Backup | Nein; kostenloses manuelles verschlüsseltes Backup | Optionale „Private Cloud“ mit Premium |
 | Entsperren | Muster auf einem 5×5-Raster | PIN oder Code |
-| Biometrie (Face ID / Touch ID) | Bewusst nicht angeboten | Unterstützt, laut Store-Eintrag |
+| Biometrie (Face ID / Touch ID) | Optional pro Tresor, standardmäßig aus | Unterstützt, laut Store-Eintrag |
 | Köder- / mehrere Tresore | Jedes Muster ist ein eigener Tresor (mehrere Tresore mit Premium) | Fake-/Köder-PIN in Premium |
 | Notfallmuster | Ja, mit Premium (öffnet einen Köder, löscht die anderen Tresore) | Nicht öffentlich angegeben |
 | Einbruchswarnungen | Nicht angeboten | In Premium angeboten |
@@ -73,7 +73,7 @@ Keepsafe nutzt einen PIN-artigen Code und kann laut Store-Eintrag bequem per Fac
 
 <!-- TODO verify -->
 
-Velcrypt nutzt ein gezeichnetes Muster auf einem 5×5-Raster: eine durchgehende Linie durch mindestens sechs Punkte mit mindestens einem Richtungswechsel. Auf Face ID und Touch ID verzichtet die App absichtlich, denn ein Gesicht oder Finger lässt sich ohne deine Zustimmung benutzen, während ein Muster nur in deinem Kopf existiert. Der Vergleich [Mustersperre vs. PIN vs. Face ID](id:pattern-lock-vs-pin-vs-face-id) geht tiefer auf die Abwägungen ein.
+Velcrypt nutzt ein gezeichnetes Muster auf einem 5×5-Raster: eine durchgehende Linie durch mindestens sechs Punkte mit mindestens einem Richtungswechsel. Face ID ist standardmäßig aus, denn ein Gesicht oder Finger lässt sich ohne deine Zustimmung benutzen, während ein Muster nur in deinem Kopf existiert. Du kannst Face ID in den Einstellungen für einzelne Tresore einschalten; das Muster funktioniert weiter, und Tresore ohne Face ID erscheinen nie in der Face-ID-Liste. Der Vergleich [Mustersperre vs. PIN vs. Face ID](id:pattern-lock-vs-pin-vs-face-id) geht tiefer auf die Abwägungen ein.
 
 ## Köder-Tresore und Abstreitbarkeit
 
@@ -87,7 +87,7 @@ Bei Velcrypt ist das Prinzip Teil der Architektur statt ein Zusatz. Jedes Muster
 
 - **Du willst Backup und Synchronisierung.** Wenn ein verlorenes iPhone auf keinen Fall verlorene Fotos bedeuten darf, ist ein kontobasiertes Cloud-Backup die einfachere Lösung. Velcrypt sichert nicht automatisch; du musst selbst daran denken, ein Backup zu erstellen.
 - **Du nutzt auch Android.** Keepsafe ist laut Store-Einträgen auf mehr als einer Plattform verfügbar; Velcrypt gibt es nur fürs iPhone.
-- **Du bevorzugst Face ID.** Ist dir biometrischer Komfort wichtiger als die Sorge vor erzwungenem Entsperren – Velcrypt bietet das bewusst nicht an.
+- **Du willst standardmäßig Face ID für alles.** Velcrypt lässt Face ID aus, bis du es für einen Tresor einschaltest, und das Muster bleibt der Hauptweg hinein.
 - **Du willst Einbruchswarnungen.** Velcrypt macht keine Fotos von Eindringlingen.
 
 <!-- TODO verify -->

@@ -71,7 +71,7 @@ Kurzer Hinweis vorab: Velcrypt ist unsere App. Wir haben versucht, sie genauso n
 | Geheimnis getrennt vom Gerätecode | Nein | Optional | Ja | Ja | Ja | Ja |
 | Konto nötig | Apple Account für iCloud | Apple Account für iCloud | Ja (E-Mail) | Für die Grundnutzung nicht nötig | Unterschiedlich | Nein |
 | Cloud-Backup / Sync | Über iCloud-Fotos | Über iCloud | Optionale Premium-Cloud | Unterschiedlich | Unterschiedlich | Kein Sync; manuelles verschlüsseltes Backup, kostenlos |
-| Face ID / Touch ID | Ja | Ja | Ja | Ja | Unterschiedlich | Nein, bewusst |
+| Face ID / Touch ID | Ja | Ja | Ja | Ja | Unterschiedlich | Optional pro Tresor, standardmäßig aus |
 | Köder-Funktion | Nein | Nein | Fake-PIN (Premium) | Köder-Passwort | Unterschiedlich | Jedes Muster öffnet einen eigenen Tresor |
 | Tarnung als andere App | Nein | Nein | Nein | Nein | Ja | Alternative App-Symbole (Premium) |
 
@@ -120,7 +120,7 @@ Velcrypt ist eine native iPhone-App, die Fotos, Videos und Dokumente in verschl�
 Ihre Grenzen sind gewollt, aber real:
 
 - **Kein automatisches Backup.** Tresorinhalte sind von iCloud- und Computer-Backups ausgeschlossen. Gegen Geräteverlust hilft nur das manuelle verschlüsselte Backup, das du selbst erstellst und aufbewahrst. Ein vergessenes Muster oder Backup-Passwort können weder du noch wir wiederherstellen.
-- **Kein Face ID** – bewusst, deshalb dauert das Entsperren länger als ein Blick.
+- **Face ID ist standardmäßig aus** – einen Tresor öffnest du also mit seinem Muster, außer du schaltest Face ID für diesen Tresor ein.
 - **Keine echte Tarnung.** Mit Premium kannst du ein alternatives App-Symbol wählen (etwa Taschenrechner oder Timer), doch die App gibt sich nicht als andere App aus; iOS zeigt ihren Namen weiterhin an Stellen wie Einstellungen und Speicher.
 - **Keine Cloud-Synchronisierung, keine Freigabelinks, keine Apps für iPad oder Mac.**
 

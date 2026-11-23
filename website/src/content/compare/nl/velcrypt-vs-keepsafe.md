@@ -8,7 +8,7 @@ answer: "Velcrypt houdt alles op je iPhone, zonder account, en ontgrendelt met e
 keyFacts:
   - "Velcrypt heeft geen account, e-mail of registratie nodig; Keepsafe gebruikt volgens de vermelding een account."
   - "Keepsafe biedt een optionele cloudback-up; Velcrypt bewaart kluizen op je iPhone, met een gratis versleuteld back-upbestand dat je zelf bewaart."
-  - "Velcrypt ontgrendelt met een patroon op een raster van 5×5 en heeft bewust geen Face ID of Touch ID."
+  - "Velcrypt ontgrendelt met een patroon op een raster van 5×5; Face ID is optioneel per kluis en staat standaard uit."
   - "In Velcrypt opent elk patroon een eigen kluis, en onbekende patronen openen een lege."
   - "Vergeet je je Velcrypt-patroon, dan kan de kluis niet worden hersteld."
 primaryKeyword: "velcrypt vs keepsafe"
@@ -51,7 +51,7 @@ Geen van beide benaderingen is altijd beter. De ene ruilt gemak in voor zo min m
 | Account nodig | Geen account, geen e-mail | Ja, volgens de vermelding |
 | Cloudback-up | Geen automatische; gratis versleuteld back-upbestand dat je zelf bewaart | Optionele “Private Cloud” met premium |
 | Ontgrendelen | Patroon op een raster van 5×5 | Pincode of toegangscode |
-| Biometrie (Face ID / Touch ID) | Bewust niet aangeboden | Ondersteund, volgens de vermelding |
+| Biometrie (Face ID / Touch ID) | Optioneel per kluis, standaard uit | Ondersteund, volgens de vermelding |
 | Lokkluis / meerdere kluizen | Elk patroon is een eigen kluis (tweede kluis met Premium) | Nep-/lokpincode in premium |
 | Dwangpatroon | Ja, met Premium (opent een lokkluis, verwijdert de andere kluizen) | Niet openbaar vermeld |
 | Meldingen bij inbraakpogingen | Niet aangeboden | Aangeboden in premium |
@@ -73,7 +73,7 @@ Keepsafe gebruikt een code in de stijl van een pincode en kan volgens de vermeld
 
 <!-- TODO verify -->
 
-Velcrypt gebruikt een getekend patroon op een raster van 5×5: één doorlopende lijn door minstens zes stippen met minstens één richtingsverandering. Face ID en Touch ID worden bewust overgeslagen, omdat een gezicht of vinger zonder je toestemming kan worden gebruikt, terwijl een patroon alleen in je geheugen bestaat. De vergelijking [patroon vs pincode vs Face ID](id:pattern-lock-vs-pin-vs-face-id) gaat dieper in op de afwegingen.
+Velcrypt gebruikt een getekend patroon op een raster van 5×5: één doorlopende lijn door minstens zes stippen met minstens één richtingsverandering. Face ID staat standaard uit, omdat een gezicht of vinger zonder je toestemming kan worden gebruikt, terwijl een patroon alleen in je geheugen bestaat. Je kunt Face ID per kluis aanzetten in Instellingen; het patroon blijft werken, en kluizen zonder Face ID verschijnen nooit in de Face ID-lijst. De vergelijking [patroon vs pincode vs Face ID](id:pattern-lock-vs-pin-vs-face-id) gaat dieper in op de afwegingen.
 
 ## Lokkluizen en ontkenning
 
@@ -87,7 +87,7 @@ Bij Velcrypt zit dat in de structuur, niet in een extraatje. Elk patroon is een 
 
 - **Je wilt back-up en synchronisatie.** Als een verloren telefoon niet mag betekenen dat je je foto’s kwijt bent, is een cloudback-up met account vandaag het eenvoudigste antwoord. Velcrypt biedt alleen een handmatig back-upbestand, dat je zelf moet maken en bijhouden.
 - **Je gebruikt ook Android.** Keepsafe is volgens de winkelvermeldingen op meer dan één platform beschikbaar; Velcrypt is alleen voor iPhone.
-- **Je hebt liever Face ID.** Weegt het gemak van biometrie voor jou zwaarder dan de zorg over gedwongen ontgrendelen, dan biedt Velcrypt dat bewust niet.
+- **Je wilt standaard overal Face ID.** Velcrypt laat Face ID uit tot je het voor een kluis aanzet, en het patroon blijft de belangrijkste toegang.
 - **Je wilt meldingen bij inbraakpogingen.** Velcrypt maakt geen foto’s van indringers.
 
 <!-- TODO verify -->

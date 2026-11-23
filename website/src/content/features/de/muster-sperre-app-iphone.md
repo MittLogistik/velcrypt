@@ -1,21 +1,21 @@
 ---
 pageId: pattern-lock
 title: "Muster-Sperre fürs iPhone: Tresor per 5×5-Raster öffnen"
-description: "Velcrypt entsperrst du mit einem Muster auf einem 5×5-Punkteraster. Die Regeln, Tipps für ein starkes Muster und warum es kein Face ID gibt."
+description: "Velcrypt entsperrst du mit einem Muster auf einem 5×5-Punkteraster. Die Regeln, Tipps für ein starkes Muster und warum Face ID optional ist."
 h1: "Muster-Sperre: ein 5×5-Raster, das nur dein Gedächtnis öffnet"
 navTitle: "Muster-Sperre"
-answer: "Velcrypt öffnest du mit einem Muster, das du auf ein 5×5-Punkteraster zeichnest: eine durchgehende Linie über mindestens 6 Punkte mit mindestens einem Richtungswechsel. Empfohlen sind 8–12 Punkte, und Face ID oder Touch ID gibt es bewusst nicht."
+answer: "Velcrypt öffnest du mit einem Muster, das du auf ein 5×5-Punkteraster zeichnest: eine durchgehende Linie über mindestens 6 Punkte mit mindestens einem Richtungswechsel. Empfohlen sind 8–12 Punkte. Face ID ist pro Tresor optional und standardmäßig aus."
 keyFacts:
   - "Entsperren durch eine durchgehende Linie auf einem 5×5-Raster mit 25 Punkten."
   - "Mindestregeln: mindestens 6 Punkte und mindestens ein Richtungswechsel."
   - "Empfohlene Länge: 8–12 Punkte."
-  - "Bewusst kein Face ID oder Touch ID, weil Biometrie erzwungen werden kann."
+  - "Face ID ist optional und standardmäßig aus, weil Biometrie erzwungen werden kann; das Muster funktioniert immer."
   - "Dein Muster fließt auch in den Verschlüsselungsschlüssel des Tresors ein."
 primaryKeyword: "muster sperre app iphone"
 keywords: ["foto tresor mit muster", "5x5 muster sperre", "foto tresor ohne face id", "app mit muster entsperren iphone", "sicheres entsperrmuster"]
 datePublished: 2026-10-21
-dateModified: 2026-10-21
-summary: "Entsperren per Muster auf einem 5×5-Raster. Mindestens 6 Punkte und ein Knick; 8–12 Punkte empfohlen. Bewusst ohne Face ID."
+dateModified: 2026-11-23
+summary: "Entsperren per Muster auf einem 5×5-Raster. Mindestens 6 Punkte und ein Knick; 8–12 Punkte empfohlen. Face ID nur, wenn du willst."
 status: available
 schemaType: WebPage
 order: 1
@@ -23,8 +23,8 @@ related: [hidden-vaults, encryption, pattern-strength-checker, pattern-lock-vs-p
 faq:
   - q: "Wie viele Punkte braucht ein Velcrypt-Muster?"
     a: "Mindestens 6 Punkte, gezeichnet als eine durchgehende Linie mit mindestens einem Richtungswechsel. Besser geschützt bist du mit 8–12 Punkten und mehreren Knicks."
-  - q: "Warum hat Velcrypt kein Face ID oder Touch ID?"
-    a: "Gesicht und Fingerabdruck lassen sich ohne deine Zustimmung nutzen, etwa während du schläfst oder festgehalten wirst. Ein Muster existiert nur in deinem Kopf, niemand kann es dir körperlich abnehmen. Velcrypt verzichtet deshalb absichtlich auf Biometrie."
+  - q: "Kann ich Face ID oder Touch ID mit Velcrypt nutzen?"
+    a: "Ja, als Option. Standardmäßig ist es aus, weil sich Gesicht und Fingerabdruck ohne deine Zustimmung nutzen lassen, etwa während du schläfst oder festgehalten wirst. Du kannst es in den Einstellungen für einzelne Tresore einschalten; das Muster funktioniert weiter, und Tresore ohne Face ID erscheinen nie in der Face-ID-Liste."
   - q: "Was passiert, wenn ich mein Muster vergesse?"
     a: "Dann lässt sich der Tresor nicht mehr öffnen, weder von dir noch von Velcrypt. Das Muster ist Teil der Schlüsselableitung, und es gibt weder Wiederherstellungsphrase noch Konto zum Zurücksetzen. Wähle ein Muster, das du dir zuverlässig merken kannst."
   - q: "Ist ein 5×5-Muster sicherer als das bekannte 3×3-Handymuster?"
@@ -69,11 +69,11 @@ Ein paar praktische Tipps:
 
 Wenn du eine zweite Meinung willst, liefert der [Musterstärke-Test](id:pattern-strength-checker) eine grobe Bewertung und eine Bit-Schätzung anhand von Länge, Knicks, Kreuzungen und Rasterabdeckung. Das ist eine Heuristik, keine Garantie, und du solltest ein Muster testen, das deinem ähnelt, nicht das echte.
 
-## Warum es kein Face ID oder Touch ID gibt
+## Warum Face ID optional und standardmäßig aus ist
 
-Velcrypt hat keine biometrische Entsperrung, und das ist eine bewusste Entscheidung. Biometrie ist bequem, weil sie immer dabei ist – und genau das ist ihre Schwäche: Ein Gesicht lässt sich vor ein Handy halten und ein Finger ohne dein Einverständnis auf einen Sensor drücken.
+Biometrie ist bequem, weil sie immer dabei ist – und genau das ist ihre Schwäche: Ein Gesicht lässt sich vor ein Handy halten und ein Finger ohne dein Einverständnis auf einen Sensor drücken. Deshalb ist Face ID (oder Touch ID) für jeden Tresor aus, bis du es in den Einstellungen einschaltest. Dann erscheint dieser Tresor unter einem Namen deiner Wahl in der Face-ID-Liste; Tresore ohne Face ID erscheinen dort nie, und das Muster funktioniert weiter für jeden Tresor.
 
-Ein Muster existiert nur in deinem Kopf. Niemand kann es dir von der Hand nehmen oder dein Handy auf dein Gesicht richten, um es zu bekommen. Bei einem Tresor für deine privatesten Dateien zählt dieser Unterschied mehr als eine gesparte Sekunde beim Entsperren. Die Vor- und Nachteile vergleicht [Muster vs. PIN vs. Face ID](id:pattern-lock-vs-pin-vs-face-id) ausführlicher.
+Ein Muster existiert nur in deinem Kopf. Niemand kann es dir von der Hand nehmen oder dein Handy auf dein Gesicht richten, um es zu bekommen. Bei einem Tresor für deine privatesten Dateien zählt dieser Unterschied mehr als eine gesparte Sekunde beim Entsperren – lass diesen Tresor also beim Muster allein und nutze Face ID nur dort, wo dir Komfort wichtiger ist. Die Vor- und Nachteile vergleicht [Muster vs. PIN vs. Face ID](id:pattern-lock-vs-pin-vs-face-id) ausführlicher.
 
 ## Dein Muster und der Verschlüsselungsschlüssel
 

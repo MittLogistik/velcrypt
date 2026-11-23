@@ -113,9 +113,9 @@ Selbst ein gut gebauter Tresor hat Grenzen, und eine ehrliche App sagt das. Er k
 Der Transparenz halber hier unsere eigene App im Check:
 
 - **Verschlüsselung:** AES-256-GCM über Apple CryptoKit. Schlüssel entstehen aus deinem Muster per PBKDF2-HMAC-SHA512 mit mindestens 600.000 Iterationen, jeder Tresor hat einen eigenen zufälligen Hauptschlüssel, und darüber liegt der iOS-Datenschutz. Details auf unserer [Sicherheitsseite](id:security) und der [Seite zur Verschlüsselung](id:encryption).
-- **Geheimnis:** ein Muster auf einem 5×5-Raster, getrennt von deinem Gerätecode; bewusst kein Face ID.
+- **Geheimnis:** ein Muster auf einem 5×5-Raster, getrennt von deinem Gerätecode. Face ID ist pro Tresor optional und standardmäßig aus.
 - **Konto und Cloud:** keine. Keine Registrierung, keine Cloud, keine Uploads ([offline, ohne Konto](id:offline-no-account)).
-- **Datenschutzetikett:** „Nicht mit dir verknüpfte Daten: Käufe“ <!-- TODO verify iOS label -->, weil optionale In-App-Käufe über Apples App Store und RevenueCat abgewickelt werden. Kein Tracking, keine Werbung, und Tresorinhalte verlassen nie das Handy ([Datenschutzerklärung](id:privacy)).
+- **Datenschutzetikett:** nur Kaufverlauf und eine anonyme ID, nicht mit deiner Identität verknüpft und nicht für Tracking verwendet, weil optionale In-App-Käufe über Apples App Store und RevenueCat abgewickelt werden. Kein Tracking, keine Werbung, und Tresorinhalte verlassen nie das Handy ([Datenschutzerklärung](id:privacy)).
 - **Wiederherstellung:** nur über ein Backup unter deiner Kontrolle. Tresorinhalte sind von iCloud- und Computer-Backups ausgeschlossen; mit dem kostenlosen verschlüsselten Backup erstellst du selbst eine passwortgeschützte Datei, die du auf einem neuen iPhone wiederherstellst. Ein vergessenes Muster oder Backup-Passwort lässt sich nicht wiederherstellen.
 - **Originale:** Beim Import wird ein Objekt kopiert; das Original entfernst du selbst.
 

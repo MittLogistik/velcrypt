@@ -37,7 +37,7 @@ Velcrypt es una app para iPhone para fotos, vídeos y documentos privados. Los a
 
 ### 100 palabras
 
-Velcrypt es una app nativa para iPhone que guarda fotos, vídeos y documentos privados en bóvedas cifradas en el dispositivo. En lugar de Face ID o un PIN, abres una bóveda dibujando un patrón en una cuadrícula de 5×5 puntos, un secreto que solo existe en tu memoria. Cada patrón es su propia bóveda, y un patrón que la app nunca ha visto abre una vacía, así que nada revela cuántas bóvedas existen. Los archivos se cifran con AES-256-GCM mediante Apple CryptoKit. No hay cuenta, ni nube, ni rastreo del contenido de las bóvedas. Velcrypt tiene una versión gratuita y una mejora Premium opcional.
+Velcrypt es una app nativa para iPhone que guarda fotos, vídeos y documentos privados en bóvedas cifradas en el dispositivo. En lugar de un PIN, abres una bóveda dibujando un patrón en una cuadrícula de 5×5 puntos (Face ID es opcional en cada bóveda y viene desactivado), un secreto que solo existe en tu memoria. Cada patrón es su propia bóveda, y un patrón que la app nunca ha visto abre una vacía, así que nada revela cuántas bóvedas existen. Los archivos se cifran con AES-256-GCM mediante Apple CryptoKit. No hay cuenta, ni nube, ni rastreo del contenido de las bóvedas. Velcrypt tiene una versión gratuita y una mejora Premium opcional.
 
 ## Ficha de datos
 
@@ -51,7 +51,7 @@ Velcrypt es una app nativa para iPhone que guarda fotos, vídeos y documentos pr
 | Modelo de precios | Gratis (1 bóveda, hasta 50 elementos) con Premium opcional: semanal 1,99 US$, anual 19,99 US$ con 3 días de prueba, vitalicio 39,99 US$; los precios varían según el país |
 | Copia de seguridad | Copia de seguridad cifrada en un archivo, gratuita |
 | Editora | Swedish Treats AB, Suecia |
-| Desbloqueo | Patrón en una cuadrícula de 5×5 puntos; sin Face ID ni Touch ID por diseño |
+| Desbloqueo | Patrón en una cuadrícula de 5×5 puntos; Face ID o Touch ID opcional en cada bóveda, desactivado por defecto |
 | Bóvedas | Cada patrón es su propia bóveda; no hay lista de bóvedas |
 | Cifrado | AES-256-GCM (Apple CryptoKit); derivación de claves PBKDF2-HMAC-SHA512 |
 | Datos | Contenido de las bóvedas 100 % en el dispositivo; sin cuenta, sin sincronización en la nube, sin anuncios; conexión a internet solo para las compras dentro de la app (App Store, RevenueCat) |

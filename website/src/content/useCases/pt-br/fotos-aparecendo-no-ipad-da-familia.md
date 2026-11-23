@@ -66,7 +66,7 @@ As Fotos do iCloud são criptografadas, mas, por padrão, a Apple guarda as chav
 
 O Velcrypt segue outro caminho: ele mantém fotos, vídeos e documentos privados em um cofre criptografado apenas no seu iPhone. Não há [conta, nuvem nem sincronização](id:offline-no-account), então nada do que você coloca em um cofre pode aparecer no iPad da família, no Mac ou em uma Fototeca Compartilhada.
 
-Importar copia a foto para o cofre. Para tirá-la de todos os aparelhos sincronizados, [apague o original](id:delete-original-photos-after-import) do Fotos e esvazie Apagados; com as Fotos do iCloud ativadas, essa exclusão também sincroniza com os seus outros aparelhos. O cofre abre com um padrão em uma grade 5×5, não com o código do aparelho nem com o Face ID.
+Importar copia a foto para o cofre. Para tirá-la de todos os aparelhos sincronizados, [apague o original](id:delete-original-photos-after-import) do Fotos e esvazie Apagados; com as Fotos do iCloud ativadas, essa exclusão também sincroniza com os seus outros aparelhos. O cofre abre com um padrão em uma grade 5×5, não com o código do aparelho (o Face ID é opcional por cofre e vem desativado).
 
 ## Limites honestos
 

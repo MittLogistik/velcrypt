@@ -80,7 +80,7 @@ RevenueCat ontvangt niet je naam, e-mailadres, betaalkaart of enige kluisinhoud.
 - verkoop- en abonnementsstatistieken;
 - verschillende ontwerpen en prijzen voor het Premium-aanbod testen (A/B-tests). Het ontwerp en de teksten van het aanbodscherm kunnen van RevenueCat worden gedownload.
 
-In de App Store toont het privacylabel van Velcrypt dit als “Gegevens die niet aan jou zijn gekoppeld: Aankopen” <!-- TODO verify iOS label -->: aankoopgeschiedenis, gebruikt voor de werking van de app en voor analyses, niet aan je identiteit gekoppeld en niet gebruikt voor tracking.
+Het privacylabel van Velcrypt in de App Store weerspiegelt dit: de enige vermelde gegevens zijn aankoopgeschiedenis, gebruikt voor de werking van de app en voor analyses, niet aan je identiteit gekoppeld en niet gebruikt voor tracking.
 
 **Doorgifte naar de VS.** <!-- TODO: legal review --> RevenueCat is gevestigd in de Verenigde Staten, dus deze gegevens worden daar verwerkt. De doorgifte vindt plaats onder de waarborgen in de gegevensverwerkingsvoorwaarden van RevenueCat, zoals de standaardcontractbepalingen van de EU.
 

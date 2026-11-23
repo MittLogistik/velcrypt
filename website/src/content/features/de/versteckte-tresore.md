@@ -7,14 +7,14 @@ navTitle: "Versteckte Tresore"
 answer: "In Velcrypt öffnet jedes Muster seinen eigenen verschlüsselten Tresor. Es gibt keine Liste der Tresore, und ein Muster, das die App noch nie gesehen hat, öffnet einfach einen leeren Tresor ohne Fehlermeldung. Nichts auf dem Bildschirm beweist, dass weitere Tresore existieren."
 keyFacts:
   - "Jedes Muster ist ein eigener Tresor mit eigenem Verschlüsselungsschlüssel."
-  - "Velcrypt zeigt nie eine Liste der Tresore."
+  - "Velcrypt zeigt nie eine Liste der Tresore, außer der Face-ID-Liste mit Tresoren, die du selbst hinzufügst."
   - "Ein unbekanntes Muster öffnet einen leeren Tresor, ohne Fehlermeldung."
   - "Mit Premium kannst du einen Köder-Tresor mit gewöhnlichen Inhalten anlegen."
   - "Die kostenlose Version hat einen Tresor; mehr Tresore gehören zu Premium."
 primaryKeyword: "versteckter tresor app iphone"
 keywords: ["mehrere tresore foto app", "köder tresor iphone", "geheimer tresor app", "glaubhafte abstreitbarkeit foto tresor", "zweiter versteckter tresor"]
 datePublished: 2026-10-21
-dateModified: 2026-10-22
+dateModified: 2026-11-23
 summary: "Jedes Muster ist ein eigener Tresor. Keine Tresorliste, kein Fehler bei unbekannten Mustern und Platz für einen glaubwürdigen Köder."
 status: available
 schemaType: WebPage
@@ -26,7 +26,7 @@ faq:
   - q: "Was passiert, wenn ich ein falsches Muster zeichne?"
     a: "Velcrypt öffnet für dieses Muster einen leeren Tresor, statt einen Fehler anzuzeigen. Fügst du dort Dateien hinzu, wird daraus ein neuer Tresor. Siehst du statt deiner Fotos nichts, hast du wahrscheinlich ein leicht abweichendes Muster gezeichnet."
   - q: "Kann jemand erkennen, dass ich mehr als einen Tresor habe?"
-    a: "Nicht über die Oberfläche der App. Es gibt keine Liste, keinen Zähler und keine Fehlermeldung, die andere Tresore verrät. Velcrypt kann aber nicht verbergen, dass die App installiert ist, und nicht verhindern, dass dir jemand beim Zeichnen zusieht."
+    a: "Nicht über die Oberfläche der App. Es gibt keine Liste, keinen Zähler und keine Fehlermeldung, die andere Tresore verrät; nur Tresore, die du selbst zu Face ID hinzufügst, erscheinen in der Face-ID-Liste. Velcrypt kann aber nicht verbergen, dass die App installiert ist, und nicht verhindern, dass dir jemand beim Zeichnen zusieht."
   - q: "Was ist ein Köder-Tresor?"
     a: "Ein Köder-Tresor ist ein Tresor mit gewöhnlichen, glaubwürdigen Inhalten, den du öffnen kannst, wenn du unter Druck zeigen sollst, was in der App ist. Dein echter Tresor bleibt hinter einem anderen Muster. Weil dafür ein zweiter Tresor nötig ist, braucht ein Köder-Tresor Premium."
 howTo:
@@ -89,6 +89,7 @@ Versteckte Tresore machen es schwer, nachzuweisen, dass es weitere Inhalte gibt.
 
 - Das Velcrypt-Symbol ist auf dem Home-Bildschirm sichtbar. Ab iOS 18 kannst du Apps in einem ausgeblendeten, per Face ID geschützten Ordner verstecken – das ist aber eine iOS-Funktion, kein Teil von Velcrypt.
 - Wer dich beim Zeichnen deines echten Musters beobachtet, kann den echten Tresor öffnen.
+- Schaltest du Face ID für einen Tresor ein, erscheint sein Name in der Face-ID-Liste, und wer dein Gesicht nutzen kann, kann ihn öffnen. Lass Tresore, die verborgen bleiben sollen, aus dieser Liste heraus; Face ID ist standardmäßig aus.
 - Kopien einer Datei, die noch anderswo liegen, etwa in Fotos, „Zuletzt gelöscht“, iCloud oder einem Chat, schützt der Tresor nicht.
 - Abstreitbarkeit hängt vom Kontext ab. Sie ist eine technische Eigenschaft der App, keine rechtliche Garantie.
 

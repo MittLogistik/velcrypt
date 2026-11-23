@@ -77,7 +77,7 @@ On top of Velcrypt’s own encryption, vault files are written with iOS Data Pro
 
 Most apps check your password against something stored — a hash, a verifier, a “correct answer” — and then say *wrong password*. Velcrypt deliberately does not do this.
 
-There is no list of vaults and no stored value that confirms whether a pattern is “correct”. When you draw a pattern, Velcrypt derives a key and tries to open the vault that belongs to it. If no vault matches, the app simply opens a new, empty vault for that pattern. To the person holding the phone, a never-used pattern and a real-but-empty vault look the same.
+There is no list of vaults (apart from the optional Face ID list, which shows only vaults you added to it) and no stored value that confirms whether a pattern is “correct”. When you draw a pattern, Velcrypt derives a key and tries to open the vault that belongs to it. If no vault matches, the app simply opens a new, empty vault for that pattern. To the person holding the phone, a never-used pattern and a real-but-empty vault look the same.
 
 This gives you **plausible deniability**: the ability to credibly say there is nothing more to see, because nothing in the app proves otherwise. You can keep a decoy vault with ordinary photos and a separate vault for what is genuinely private. The [hidden vaults](id:hidden-vaults) page and our guides to [decoy vaults](id:what-is-a-decoy-vault) and [plausible deniability](id:plausible-deniability-explained) go into more detail.
 
@@ -87,7 +87,7 @@ A practical side effect: if you misremember your pattern by one dot, you will la
 
 Velcrypt locks automatically when it goes to the background, after a delay you can configure. When it locks, the vault keys are dropped from memory and the pattern has to be drawn again. Vault content is also hidden in the iOS app switcher, so a glance at your recent apps doesn’t show a thumbnail of a private photo. See [auto-lock](id:auto-lock) for the settings.
 
-There is no Face ID or Touch ID unlock, by design. A face or a finger can be used without your consent — while you sleep, or under pressure. A pattern exists only in your memory.
+Face ID (or Touch ID) is optional and off by default. A face or a finger can be used without your consent — while you sleep, or under pressure — while a pattern exists only in your memory. If you turn Face ID on for a vault in Settings, a copy of that vault’s master key is stored in the iOS Keychain on this iPhone only, behind Face ID without a device passcode fallback; enrolling a new face or fingerprint invalidates it. Only vaults you turn it on for appear in the Face ID list, under a name you choose, and the pattern keeps working for every vault. Keep your most private vault on its pattern alone.
 
 ## Vault offline, no account, no automatic backups
 

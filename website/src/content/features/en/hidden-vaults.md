@@ -7,14 +7,14 @@ navTitle: "Hidden vaults"
 answer: "In Velcrypt every pattern opens its own encrypted vault. There is no list of vaults, and a pattern the app has never seen simply opens an empty vault without an error, so nothing on screen proves that other vaults exist."
 keyFacts:
   - "Each pattern is its own vault with its own encryption key."
-  - "Velcrypt never shows a list of vaults."
+  - "Velcrypt never shows a list of vaults, except the Face ID list of vaults you add yourself."
   - "An unknown pattern opens an empty vault, with no error message."
   - "You can keep a decoy vault with ordinary content."
   - "The free version has one vault; more vaults, including a decoy, need Premium."
 primaryKeyword: "hidden vault app iphone"
 keywords: ["multiple vaults photo app", "decoy vault iphone", "secret vault app", "plausible deniability photo vault", "second hidden vault"]
 datePublished: 2026-10-21
-dateModified: 2026-10-22
+dateModified: 2026-11-23
 summary: "Every pattern is its own vault. No vault list, no error for unknown patterns, and room for a believable decoy vault."
 status: available
 schemaType: WebPage
@@ -26,7 +26,7 @@ faq:
   - q: "What happens if I draw a wrong pattern?"
     a: "Velcrypt opens an empty vault for that pattern instead of showing an error. If you added files there, that pattern would become a new vault. If you expected your photos and see nothing, you probably drew a slightly different pattern."
   - q: "Can someone tell that I have more than one vault?"
-    a: "Not from the app's interface. There is no list, counter or error message that reveals other vaults. Velcrypt cannot hide that the app itself is installed, and it cannot prevent someone from watching you draw a pattern."
+    a: "Not from the app's interface. There is no list, counter or error message that reveals other vaults; only vaults you add to Face ID yourself appear in the Face ID list. Velcrypt cannot hide that the app itself is installed, and it cannot prevent someone from watching you draw a pattern."
   - q: "What is a decoy vault?"
     a: "A decoy vault is a vault with ordinary, believable content that you can open if you are pressured to show what is inside the app. Your real vault stays behind a different pattern."
 howTo:
@@ -89,6 +89,7 @@ Hidden vaults make it hard to prove that more content exists. They do not make y
 
 - The Velcrypt icon is visible on the Home Screen. iOS 18 and later let you hide apps in a hidden folder protected by Face ID, but that is an iOS feature, not part of Velcrypt.
 - Someone who watches you draw your real pattern can open the real vault.
+- If you turn on Face ID for a vault, its name appears in the Face ID list, and anyone who can use your face can open it. Keep vaults you want to stay hidden off that list; Face ID is off by default.
 - Copies of a file that still exist elsewhere, such as in Photos, Recently Deleted, iCloud or a chat, are outside the vault's protection.
 - Deniability depends on context. It is a technical property of the app, not a legal guarantee.
 

@@ -73,7 +73,7 @@ Una premessa doverosa: Velcrypt è la nostra app. Abbiamo cercato di descriverla
 | Segreto separato dal codice del dispositivo | No | Facoltativo | Sì | Sì | Sì | Sì |
 | Account richiesto | Account Apple per iCloud | Account Apple per iCloud | Sì (email) | Non necessario per l’uso base | Variabile | No |
 | Backup / sincronizzazione nel cloud | Tramite iCloud Foto | Tramite iCloud | Cloud premium facoltativo | Variabile | Variabile | Nessuna sincronizzazione; backup cifrato manuale gratuito |
-| Face ID / Touch ID | Sì | Sì | Sì | Sì | Variabile | No, per scelta |
+| Face ID / Touch ID | Sì | Sì | Sì | Sì | Variabile | Facoltativo per ogni cassaforte, disattivato di default |
 | Funzione esca | No | No | PIN falso (premium) | Password esca | Variabile | Ogni sequenza apre una cassaforte propria |
 | Travestimento da altra app | No | No | No | No | Sì | No |
 
@@ -122,7 +122,7 @@ Velcrypt è un’app nativa per iPhone che conserva foto, video e documenti in c
 I suoi limiti sono voluti, ma reali:
 
 - **Backup solo manuale.** I contenuti della cassaforte sono esclusi dai backup di iCloud e del computer. Puoi creare un backup cifrato gratuito, ma se dimentichi la sequenza, o perdi il telefono senza backup, i file non possono essere recuperati né da te né da noi.
-- **Niente Face ID**, per scelta, quindi sbloccare richiede più di uno sguardo.
+- **Face ID è disattivato per impostazione predefinita**, quindi per aprire una cassaforte disegni la sua sequenza, a meno che tu non attivi Face ID per quella cassaforte.
 - **Nessun travestimento.** Nella schermata Home l’app si presenta per quello che è; con il Premium puoi solo scegliere un’icona alternativa.
 - **Nessuna sincronizzazione nel cloud, link di condivisione o app per iPad/Mac.**
 

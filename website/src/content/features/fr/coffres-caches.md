@@ -7,14 +7,14 @@ navTitle: "Coffres cachés"
 answer: "Dans Velcrypt, chaque schéma ouvre son propre coffre chiffré. Il n’existe aucune liste de coffres, et un schéma que l’app n’a jamais vu ouvre simplement un coffre vide, sans message d’erreur : rien à l’écran ne prouve que d’autres coffres existent."
 keyFacts:
   - "Chaque schéma correspond à un coffre distinct, avec sa propre clé de chiffrement."
-  - "Velcrypt n’affiche jamais de liste de coffres."
+  - "Velcrypt n’affiche jamais de liste de coffres, hormis la liste Face ID des coffres que vous y ajoutez vous-même."
   - "Un schéma inconnu ouvre un coffre vide, sans message d’erreur."
   - "Vous pouvez garder un coffre leurre au contenu ordinaire."
   - "La version gratuite comprend un coffre ; les coffres supplémentaires font partie de Premium."
 primaryKeyword: "coffre-fort caché iphone"
 keywords: ["app coffre-fort photo plusieurs coffres", "coffre leurre iphone", "app coffre secret", "déni plausible coffre-fort photo", "deuxième coffre caché", "cacher un coffre-fort photo"]
 datePublished: 2026-10-21
-dateModified: 2026-10-22
+dateModified: 2026-11-23
 summary: "Chaque schéma est un coffre à part. Pas de liste, pas d’erreur pour un schéma inconnu, et la possibilité d’un coffre leurre crédible."
 status: available
 schemaType: WebPage
@@ -26,7 +26,7 @@ faq:
   - q: "Que se passe-t-il si je trace un mauvais schéma ?"
     a: "Velcrypt ouvre un coffre vide pour ce schéma au lieu d’afficher une erreur. Si vous y ajoutiez des fichiers, ce schéma deviendrait un nouveau coffre. Si vous attendiez vos photos et ne voyez rien, vous avez probablement tracé un schéma légèrement différent."
   - q: "Peut-on savoir que j’ai plusieurs coffres cachés ?"
-    a: "Pas à partir de l’interface de l’app. Aucune liste, aucun compteur, aucun message d’erreur ne révèle d’autres coffres. Velcrypt ne peut toutefois pas cacher que l’app elle-même est installée, ni empêcher quelqu’un de vous regarder tracer un schéma."
+    a: "Pas à partir de l’interface de l’app. Aucune liste, aucun compteur, aucun message d’erreur ne révèle d’autres coffres ; seuls les coffres que vous ajoutez vous-même à Face ID apparaissent dans la liste Face ID. Velcrypt ne peut toutefois pas cacher que l’app elle-même est installée, ni empêcher quelqu’un de vous regarder tracer un schéma."
   - q: "Qu’est-ce qu’un coffre leurre ?"
     a: "Un coffre leurre est un coffre au contenu ordinaire et crédible, que vous pouvez ouvrir si l’on vous presse de montrer ce que contient l’app. Votre vrai coffre reste derrière un autre schéma."
 howTo:
@@ -89,6 +89,7 @@ Les coffres cachés rendent difficile de prouver qu’il existe davantage de con
 
 - L’icône Velcrypt est visible sur l’écran d’accueil. Depuis iOS 18, vous pouvez masquer des apps dans un dossier protégé par Face ID, mais c’est une fonction d’iOS, pas de Velcrypt.
 - Quelqu’un qui vous regarde tracer votre vrai schéma peut ouvrir votre vrai coffre.
+- Si vous activez Face ID pour un coffre, son nom apparaît dans la liste Face ID, et quiconque peut utiliser votre visage peut l’ouvrir. Laissez hors de cette liste les coffres qui doivent rester cachés ; Face ID est désactivé par défaut.
 - Les copies d’un fichier qui existent encore ailleurs, par exemple dans Photos, dans « Suppressions récentes », dans iCloud ou dans une conversation, échappent à la protection du coffre.
 - Le déni dépend du contexte. C’est une propriété technique de l’app, pas une garantie juridique.
 

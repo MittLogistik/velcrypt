@@ -7,14 +7,14 @@ navTitle: "Dolda valv"
 answer: "I Velcrypt öppnar varje mönster sitt eget krypterade valv. Det finns ingen lista över valv, och ett mönster som appen aldrig sett öppnar helt enkelt ett tomt valv utan felmeddelande. Inget på skärmen bevisar alltså att det finns fler valv."
 keyFacts:
   - "Varje mönster är ett eget valv med en egen krypteringsnyckel."
-  - "Velcrypt visar aldrig någon lista över valv."
+  - "Velcrypt visar aldrig någon lista över valv, förutom Face ID-listan med valv du själv lägger till."
   - "Ett okänt mönster öppnar ett tomt valv, utan felmeddelande."
   - "Du kan ha ett lockbetesvalv med vardagligt innehåll."
   - "Gratisversionen har ett valv; fler valv, och därmed ett lockbetesvalv, kräver Premium."
 primaryKeyword: "dolda valv app iphone"
 keywords: ["flera valv fotoapp", "lockbetesvalv iphone", "hemligt valv app", "trovärdig förnekelse fotovalv", "andra dolt valv"]
 datePublished: 2026-10-21
-dateModified: 2026-10-22
+dateModified: 2026-11-23
 summary: "Varje mönster är ett eget valv. Ingen valvlista, inget fel för okända mönster och plats för ett trovärdigt lockbetesvalv."
 status: available
 schemaType: WebPage
@@ -26,7 +26,7 @@ faq:
   - q: "Vad händer om jag ritar fel mönster?"
     a: "Velcrypt öppnar ett tomt valv för det mönstret i stället för att visa ett fel. Om du lade till filer där skulle mönstret bli ett nytt valv. Väntade du dig dina bilder men ser ingenting har du troligen ritat ett något annorlunda mönster."
   - q: "Kan någon se att jag har mer än ett valv?"
-    a: "Inte i appens gränssnitt. Det finns ingen lista, räknare eller felmeddelande som avslöjar andra valv. Velcrypt kan inte dölja att själva appen är installerad, och kan inte hindra någon från att se dig rita ett mönster."
+    a: "Inte i appens gränssnitt. Det finns ingen lista, räknare eller felmeddelande som avslöjar andra valv; bara valv du själv lägger till i Face ID visas i Face ID-listan. Velcrypt kan inte dölja att själva appen är installerad, och kan inte hindra någon från att se dig rita ett mönster."
   - q: "Vad är ett lockbetesvalv?"
     a: "Ett lockbetesvalv är ett valv med vardagligt, trovärdigt innehåll som du kan öppna om du pressas att visa vad som finns i appen. Ditt riktiga valv ligger kvar bakom ett annat mönster. Eftersom det är ett andra valv kräver det Premium."
 howTo:
@@ -89,6 +89,7 @@ Dolda valv gör det svårt att bevisa att det finns mer innehåll. De gör dig i
 
 - Velcrypt-symbolen syns på hemskärmen. iOS 18 och senare låter dig gömma appar i en dold mapp som skyddas med Face ID, men det är en iOS-funktion och ingen del av Velcrypt.
 - Den som ser dig rita ditt riktiga mönster kan öppna det riktiga valvet.
+- Slår du på Face ID för ett valv visas dess namn i Face ID-listan, och den som kan använda ditt ansikte kan öppna det. Håll valv som ska förbli dolda utanför den listan; Face ID är avstängt som standard.
 - Kopior av en fil som fortfarande finns någon annanstans, till exempel i Bilder, Nyligen raderade, iCloud eller en chatt, ligger utanför valvets skydd.
 - Förnekelse beror på sammanhanget. Det är en teknisk egenskap hos appen, ingen juridisk garanti.
 

@@ -1,13 +1,13 @@
 ---
 pageId: about
 title: "Sobre o Velcrypt: privacidade desde a concepção"
-description: "Por que o Velcrypt existe e seus princípios: criptografia no aparelho, sem conta, sem biometria, limites honestos, sem anúncios nem venda de dados."
+description: "Por que o Velcrypt existe e seus princípios: criptografia no aparelho, sem conta, Face ID opcional, limites honestos, sem anúncios nem venda de dados."
 h1: "Sobre o Velcrypt"
 navTitle: "Sobre"
 answer: "O Velcrypt existe para dar a quem usa iPhone um lugar simples e honesto para fotos, vídeos e documentos privados: criptografados no aparelho, abertos só por um padrão que você memoriza, sem conta, sem nuvem e sem anúncios."
 keyFacts:
   - "Construído em torno da criptografia no aparelho, sem conta e sem servidores para o seu conteúdo."
-  - "Sem Face ID nem Touch ID por design — um padrão existe apenas na sua memória."
+  - "O Face ID é opcional e vem desativado — um padrão existe apenas na sua memória."
   - "Sem anúncios e sem venda de dados."
   - "Honesto sobre os limites, inclusive a impossibilidade de recuperar padrões esquecidos."
   - "Backup criptografado grátis para todos; um padrão de coação para situações de coação, com o Premium."
@@ -15,7 +15,7 @@ keyFacts:
 primaryKeyword: "sobre o velcrypt"
 keywords: ["app velcrypt", "quem faz o velcrypt", "princípios do velcrypt", "cofre de fotos privado iphone"]
 datePublished: 2026-10-21
-dateModified: 2026-10-22
+dateModified: 2026-11-23
 schemaType: AboutPage
 order: 4
 related: [security, features, offline-no-account, pricing, press]
@@ -48,9 +48,9 @@ O conteúdo dos seus cofres é criptografado e armazenado no seu iPhone e em nen
 
 Não há cadastro, endereço de e-mail nem fluxo de redefinição de senha. Uma conta seria mais uma coisa que poderia ser invadida ou usada para ligar você aos seus dados.
 
-### Sem biometria, por design
+### Face ID só por escolha
 
-O Velcrypt, de propósito, não oferece Face ID nem Touch ID. A biometria é prática, mas um rosto ou um dedo pode ser usado sem o seu consentimento. Um padrão existe apenas na sua memória. Você pode ler o raciocínio em [padrão vs PIN vs Face ID](id:pattern-lock-vs-pin-vs-face-id).
+A biometria é prática, mas um rosto ou um dedo pode ser usado sem o seu consentimento. Um padrão existe apenas na sua memória. Por isso o Face ID vem desativado: você pode ativá-lo nos cofres que escolher, e o seu cofre mais privado pode ficar só com o padrão. Você pode ler o raciocínio em [padrão vs PIN vs Face ID](id:pattern-lock-vs-pin-vs-face-id).
 
 ### Limites honestos
 

@@ -7,7 +7,7 @@ navTitle: "Vaultaire vs Keepsafe"
 answer: "Vaultaire e Keepsafe escondem fotos no iPhone, mas com abordagens diferentes. Segundo seu site, o Vaultaire usa um padrão em grade 5×5, sem conta, vários cofres ocultos e backup criptografado no iCloud. O Keepsafe, segundo sua página na loja, usa conta, PIN com Face ID e uma Private Cloud opcional. O Velcrypt é uma terceira opção: usa padrão como o Vaultaire, mas sem nuvem e sem que o cofre saia do celular."
 keyFacts:
   - "O Vaultaire não exige conta; o Keepsafe usa uma conta vinculada a um endereço de e-mail, segundo sua página na loja."
-  - "O Vaultaire desbloqueia com um padrão em uma grade 5×5 e, por design, não tem Face ID; o Keepsafe usa PIN e é compatível com Face ID."
+  - "O Vaultaire desbloqueia com um padrão em uma grade 5×5 e, por design, não tem Face ID; o Keepsafe usa PIN e é compatível com Face ID; no Velcrypt, o Face ID é opcional por cofre."
   - "Os dois oferecem um disfarce; o plano Pro do Vaultaire adiciona um cofre de coação que remove o acesso aos outros cofres."
   - "O Vaultaire inclui backup criptografado no iCloud e uma frase de recuperação; o Keepsafe oferece uma Private Cloud com o premium."
   - "O Velcrypt segue o modelo de padrão do Vaultaire, mas mantém tudo no iPhone, sem nuvem, sem análises e sem conta."
@@ -24,7 +24,7 @@ faq:
   - q: "O Vaultaire é melhor que o Keepsafe?"
     a: "Depende do que você valoriza. Segundo seu site, o Vaultaire não exige conta, desbloqueia com um padrão, permite vários cofres ocultos e inclui backup criptografado no iCloud. O Keepsafe usa conta, PIN com Face ID opcional e uma nuvem premium, e também existe para Android. Nenhum dos dois é melhor para todo mundo."
   - q: "O Vaultaire tem Face ID?"
-    a: "Não. O site do Vaultaire diz que ele deixa de fora, de propósito, Face ID, Touch ID e PIN, porque a biometria pode ser usada sem o seu consentimento. Você desbloqueia desenhando um padrão. O Velcrypt faz a mesma escolha. O Keepsafe é compatível com Face ID, segundo sua página na loja."
+    a: "O site do Vaultaire diz que ele deixa de fora, de propósito, Face ID, Touch ID e PIN, porque a biometria pode ser usada sem o seu consentimento. Você desbloqueia desenhando um padrão. O Velcrypt também desbloqueia com um padrão, mas oferece o Face ID como opção: ele vem desativado e você o ativa só nos cofres que escolher. O Keepsafe é compatível com Face ID, segundo sua página na loja."
   - q: "Qual app tem modo de coação ou pânico?"
     a: "O Vaultaire oferece um cofre de coação no plano Pro: desenhar esse padrão abre o disfarce e remove o acesso aos outros cofres do aparelho. O Velcrypt oferece um padrão de coação com o Premium, que abre um cofre de fachada e apaga permanentemente os outros cofres. O Keepsafe oferece um PIN falso, mas não encontramos descrição pública de uma exclusão por coação."
   - q: "O que acontece se eu esquecer o padrão ou o PIN?"
@@ -49,7 +49,7 @@ Vaultaire e Keepsafe estão entre os apps mais comparados por quem quer esconder
 |---|---|---|---|
 | Exige conta | Não | Sim, segundo sua página na loja | Não |
 | Forma de desbloqueio | Padrão em uma grade 5×5 | PIN ou código | Padrão em uma grade 5×5 |
-| Face ID / Touch ID | Não oferecido, por design | Compatível, segundo sua página na loja | Não oferecido, por design |
+| Face ID / Touch ID | Não oferecido, por design | Compatível, segundo sua página na loja | Opcional por cofre, desativado por padrão |
 | Cofres ocultos ou de fachada | Cada padrão abre seu próprio cofre; até 3 cofres grátis | PIN falso/de fachada no premium | Cada padrão abre seu próprio cofre; mais de um cofre exige o Premium |
 | Modo de coação | Cofre de coação com o Pro | Não informado publicamente | Padrão de coação com o Premium |
 | Detalhes da criptografia publicados | Sim: AES-256-GCM, PBKDF2-HMAC-SHA512 | Não detalhados publicamente | Sim: AES-256-GCM, PBKDF2-HMAC-SHA512 (veja [criptografia](id:encryption)) |
@@ -57,7 +57,7 @@ Vaultaire e Keepsafe estão entre os apps mais comparados por quem quer esconder
 | Sincronização entre aparelhos | iPhone e iPad, com o Pro | Pela conta e pela nuvem | Não oferecida |
 | Recuperação se você esquecer | Frase de recuperação de 9 palavras | Varia; pode haver recuperação pela conta | Nenhuma |
 | Alertas de invasão | Não oferecidos | Oferecidos no premium | Não oferecidos |
-| Análises | Ativadas por padrão, podem ser desativadas, segundo sua política de privacidade | Não informado aqui; veja seu rótulo de privacidade | Nenhuma sobre o conteúdo do cofre; rótulo de privacidade “Dados não vinculados a você: Compras” |
+| Análises | Ativadas por padrão, podem ser desativadas, segundo sua política de privacidade | Não informado aqui; veja seu rótulo de privacidade | Nenhuma sobre o conteúdo do cofre; o rótulo de privacidade lista apenas o histórico de compras e um ID anônimo, não vinculados à sua identidade |
 | Versão grátis | Até 3 cofres, 100 fotos e 10 vídeos | Plano grátis com limites | 1 cofre, até 50 itens |
 | Planos pagos (USD) | $1.99/semana, $5.99/mês, $19.99/ano (teste de 7 dias), $39.99 vitalício, planos família | Assinatura premium | $1.99/semana, $19.99/ano (teste de 3 dias), $39.99 vitalício (veja [preços](id:pricing)) |
 | Plataformas | iPhone e iPad (iOS 17+) | iOS e Android | iPhone (iOS 17+) |
@@ -80,7 +80,7 @@ O Keepsafe usa um código no estilo PIN e, segundo sua página na loja, Face ID 
 
 <!-- TODO verify -->
 
-O Vaultaire e o Velcrypt usam um padrão desenhado pelos pontos de uma grade 5×5, e os dois deixam o Face ID de fora de propósito. O motivo é o mesmo: um rosto ou um dedo pode ser usado sem o seu consentimento, enquanto um padrão existe apenas na sua memória. Uma grade 5×5 também tem muito mais caminhos possíveis do que a grade 3×3 dos celulares Android. As vantagens e desvantagens estão explicadas em [padrão vs PIN vs Face ID](id:pattern-lock-vs-pin-vs-face-id).
+O Vaultaire e o Velcrypt usam um padrão desenhado pelos pontos de uma grade 5×5. O motivo é o mesmo: um rosto ou um dedo pode ser usado sem o seu consentimento, enquanto um padrão existe apenas na sua memória. O Vaultaire deixa o Face ID de fora; o Velcrypt o mantém desativado por padrão e deixa você ativá-lo em cofres específicos, enquanto o seu cofre mais privado pode ficar só com o padrão. Uma grade 5×5 também tem muito mais caminhos possíveis do que a grade 3×3 dos celulares Android. As vantagens e desvantagens estão explicadas em [padrão vs PIN vs Face ID](id:pattern-lock-vs-pin-vs-face-id).
 
 ## Disfarces e coação
 
@@ -122,7 +122,7 @@ Na loja dos EUA, o Vaultaire e o Velcrypt cobram $1.99 por semana, $19.99 por an
 ## Quando o Velcrypt pode ser melhor para você
 
 - **Você quer que seu cofre fique no celular.** Sem nuvem, sem sincronização e sem análises sobre o conteúdo do cofre; o único tráfego de rede é para compras no app.
-- **Você quer um app que quase não coleta dados.** O rótulo de privacidade do Velcrypt na App Store lista apenas “Dados não vinculados a você: Compras”.
+- **Você quer um app que quase não coleta dados.** O rótulo de privacidade do Velcrypt na App Store lista apenas o histórico de compras, não vinculado à sua identidade e não usado para rastreamento.
 - **Você quer uma exclusão por coação permanente.** Ninguém consegue restaurar os cofres apagados, nem você, a menos que tenha guardado um arquivo de backup.
 - **Você gosta do modelo de padrão do Vaultaire**, mas não da nuvem que vem com ele.
 

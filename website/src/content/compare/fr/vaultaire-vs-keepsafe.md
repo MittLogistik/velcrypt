@@ -7,7 +7,7 @@ navTitle: "Vaultaire vs Keepsafe"
 answer: "Vaultaire et Keepsafe masquent des photos sur iPhone, avec des approches différentes. Vaultaire, d’après son site, utilise un schéma 5×5, sans compte, plusieurs coffres cachés et une sauvegarde iCloud chiffrée. Keepsafe, d’après sa fiche, utilise un compte, un code PIN avec Face ID et un Private Cloud facultatif. Velcrypt est une troisième voie : à schéma comme Vaultaire, mais sans cloud ni compte."
 keyFacts:
   - "Vaultaire ne demande aucun compte ; Keepsafe utilise un compte lié à une adresse e-mail, d’après sa fiche."
-  - "Vaultaire se déverrouille avec un schéma sur une grille 5×5 et n’a volontairement pas Face ID ; Keepsafe utilise un code PIN et prend en charge Face ID."
+  - "Vaultaire se déverrouille avec un schéma sur une grille 5×5 et n’a volontairement pas Face ID ; Keepsafe utilise un code PIN et prend en charge Face ID ; dans Velcrypt, Face ID est facultatif, coffre par coffre."
   - "Les deux proposent un leurre ; l’offre Pro de Vaultaire ajoute un coffre de contrainte qui supprime l’accès aux autres coffres."
   - "Vaultaire inclut une sauvegarde iCloud chiffrée et une phrase de récupération ; Keepsafe propose un Private Cloud avec premium."
   - "Velcrypt reprend le modèle à schémas de Vaultaire, mais garde tout sur l’iPhone : ni cloud, ni analyse d’usage, ni compte."
@@ -24,7 +24,7 @@ faq:
   - q: "Vaultaire est-il meilleur que Keepsafe ?"
     a: "Tout dépend de ce qui compte pour vous. Vaultaire, d’après son site, ne demande aucun compte, se déverrouille avec un schéma, prend en charge plusieurs coffres cachés et inclut une sauvegarde iCloud chiffrée. Keepsafe utilise un compte, un code PIN avec Face ID facultatif et un cloud premium, et existe aussi sur Android. Aucun des deux n’est meilleur pour tout le monde."
   - q: "Vaultaire propose-t-il Face ID ?"
-    a: "Non. Le site de Vaultaire indique qu’il n’a volontairement ni Face ID, ni Touch ID, ni code PIN, car la biométrie peut être utilisée sans votre consentement. On le déverrouille en traçant un schéma. Velcrypt fait le même choix. Keepsafe prend en charge Face ID, d’après sa fiche."
+    a: "Le site de Vaultaire indique qu’il n’a volontairement ni Face ID, ni Touch ID, ni code PIN, car la biométrie peut être utilisée sans votre consentement. On le déverrouille en traçant un schéma. Velcrypt se déverrouille aussi avec un schéma, mais propose Face ID en option : il est désactivé par défaut et vous ne l’activez que pour les coffres de votre choix. Keepsafe prend en charge Face ID, d’après sa fiche."
   - q: "Quelle app propose un mode de contrainte ou de panique ?"
     a: "Vaultaire propose un coffre de contrainte avec son offre Pro : tracer ce schéma ouvre le leurre et supprime l’accès aux autres coffres de l’appareil. Velcrypt propose avec Premium un schéma de contrainte qui ouvre un coffre leurre et supprime définitivement les autres coffres. Keepsafe propose un faux code PIN, mais nous n’avons trouvé aucune description publique d’un effacement sous contrainte."
   - q: "Que se passe-t-il si j’oublie mon schéma ou mon code PIN ?"
@@ -49,7 +49,7 @@ Vaultaire et Keepsafe font partie des apps que l’on compare le plus quand on v
 |---|---|---|---|
 | Compte requis | Non | Oui, d’après sa fiche | Non |
 | Méthode de déverrouillage | Schéma sur une grille 5×5 | Code PIN ou code d’accès | Schéma sur une grille 5×5 |
-| Face ID / Touch ID | Non proposé, par choix | Pris en charge, d’après sa fiche | Non proposé, par choix |
+| Face ID / Touch ID | Non proposé, par choix | Pris en charge, d’après sa fiche | Facultatif par coffre, désactivé par défaut |
 | Coffres cachés ou leurres | Chaque schéma ouvre son propre coffre ; jusqu’à 3 coffres gratuits | Faux code PIN (leurre) en premium | Chaque schéma ouvre son propre coffre ; plus d’un coffre nécessite Premium |
 | Mode de contrainte | Coffre de contrainte avec Pro | Non indiqué publiquement | Schéma de contrainte avec Premium |
 | Détails du chiffrement publiés | Oui : AES-256-GCM, PBKDF2-HMAC-SHA512 | Pas détaillés publiquement | Oui : AES-256-GCM, PBKDF2-HMAC-SHA512 (voir [chiffrement](id:encryption)) |
@@ -57,7 +57,7 @@ Vaultaire et Keepsafe font partie des apps que l’on compare le plus quand on v
 | Synchronisation entre appareils | iPhone et iPad, avec Pro | Via le compte et le cloud | Non proposée |
 | Récupération en cas d’oubli | Phrase de récupération de 9 mots | Variable ; une récupération via le compte peut exister | Aucune |
 | Alertes d’intrusion | Non proposées | Proposées en premium | Non proposées |
-| Analyse d’usage | Activée par défaut, désactivable, d’après sa politique de confidentialité | Non indiqué ici ; voir son étiquette de confidentialité | Aucune sur le contenu des coffres ; étiquette de confidentialité « Données non associées à votre identité : Achats » <!-- TODO verify iOS label --> |
+| Analyse d’usage | Activée par défaut, désactivable, d’après sa politique de confidentialité | Non indiqué ici ; voir son étiquette de confidentialité | Aucune sur le contenu des coffres ; l’étiquette de confidentialité n’indique qu’un historique d’achats et un identifiant anonyme, non associés à votre identité |
 | Version gratuite | Jusqu’à 3 coffres, 100 photos et 10 vidéos | Offre gratuite limitée | 1 coffre, jusqu’à 50 éléments |
 | Offres payantes (USD) | $1.99/semaine, $5.99/mois, $19.99/an (essai de 7 jours), $39.99 à vie, offres familiales | Abonnement premium | $1.99/semaine, $19.99/an (essai de 3 jours), $39.99 à vie (voir [tarifs](id:pricing)) |
 | Plateformes | iPhone et iPad (iOS 17+) | iOS et Android | iPhone (iOS 17+) |
@@ -80,7 +80,7 @@ Keepsafe utilise un code de type PIN et, d’après sa fiche, Face ID ou Touch I
 
 <!-- TODO verify -->
 
-Vaultaire et Velcrypt utilisent tous deux un schéma tracé à travers les points d’une grille 5×5, et tous deux renoncent volontairement à Face ID. Le raisonnement est le même : un visage ou un doigt peut être utilisé sans votre consentement, alors qu’un schéma n’existe que dans votre mémoire. Une grille 5×5 offre aussi bien plus de tracés possibles que la grille 3×3 des téléphones Android. Les compromis sont expliqués dans [schéma, code PIN ou Face ID](id:pattern-lock-vs-pin-vs-face-id).
+Vaultaire et Velcrypt utilisent tous deux un schéma tracé à travers les points d’une grille 5×5. Le raisonnement est le même : un visage ou un doigt peut être utilisé sans votre consentement, alors qu’un schéma n’existe que dans votre mémoire. Vaultaire renonce à Face ID ; Velcrypt le laisse désactivé par défaut et vous permet de l’activer pour certains coffres, tandis que votre coffre le plus privé peut rester protégé par son seul schéma. Une grille 5×5 offre aussi bien plus de tracés possibles que la grille 3×3 des téléphones Android. Les compromis sont expliqués dans [schéma, code PIN ou Face ID](id:pattern-lock-vs-pin-vs-face-id).
 
 ## Leurres et contrainte
 
@@ -122,7 +122,7 @@ Vaultaire et Velcrypt coûtent tous deux $1.99 par semaine, $19.99 par an ou $39
 ## Quand Velcrypt peut mieux vous convenir
 
 - **Vous voulez que votre coffre reste sur le téléphone.** Ni cloud, ni synchronisation, ni analyse du contenu des coffres ; le seul trafic réseau concerne les achats intégrés.
-- **Vous voulez une app qui ne collecte presque aucune donnée.** L’étiquette de confidentialité de Velcrypt sur l’App Store n’indique que « Données non associées à votre identité : Achats » <!-- TODO verify iOS label -->.
+- **Vous voulez une app qui ne collecte presque aucune donnée.** L’étiquette de confidentialité de Velcrypt sur l’App Store n’indique qu’un historique d’achats, non associé à votre identité et non utilisé pour vous suivre.
 - **Vous voulez un effacement sous contrainte définitif.** Personne ne peut restaurer les coffres supprimés, pas même vous, sauf si vous avez conservé un fichier de sauvegarde.
 - **Vous aimez le modèle à schémas de Vaultaire**, mais pas le cloud qui va avec.
 

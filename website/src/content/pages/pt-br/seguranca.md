@@ -77,7 +77,7 @@ Além da criptografia do próprio Velcrypt, os arquivos do cofre são gravados c
 
 A maioria dos apps compara sua senha com algo armazenado — um hash, um verificador, uma “resposta correta” — e então diz *senha incorreta*. O Velcrypt, de propósito, não faz isso.
 
-Não existe lista de cofres nem valor armazenado que confirme se um padrão está “correto”. Quando você desenha um padrão, o Velcrypt deriva uma chave e tenta abrir o cofre que pertence a ela. Se nenhum cofre corresponder, o app simplesmente abre um cofre novo e vazio para aquele padrão. Para quem está com o celular na mão, um padrão nunca usado e um cofre real, porém vazio, parecem idênticos.
+Não existe lista de cofres (exceto a lista opcional do Face ID, que mostra só os cofres que você adicionou a ela) nem valor armazenado que confirme se um padrão está “correto”. Quando você desenha um padrão, o Velcrypt deriva uma chave e tenta abrir o cofre que pertence a ela. Se nenhum cofre corresponder, o app simplesmente abre um cofre novo e vazio para aquele padrão. Para quem está com o celular na mão, um padrão nunca usado e um cofre real, porém vazio, parecem idênticos.
 
 Isso dá a você **negação plausível**: a possibilidade de dizer, com credibilidade, que não há mais nada para ver, porque nada no app prova o contrário. Com o Premium, que libera mais de um cofre, você pode manter um cofre de fachada com fotos comuns e um cofre separado para o que é realmente privado. A página de [cofres ocultos](id:hidden-vaults) e nossos guias sobre [cofres de fachada](id:what-is-a-decoy-vault) e [negação plausível](id:plausible-deniability-explained) trazem mais detalhes.
 
@@ -87,7 +87,7 @@ Um efeito colateral prático: se você lembrar o padrão com um ponto errado, va
 
 O Velcrypt bloqueia automaticamente quando vai para segundo plano, depois de um intervalo que você pode configurar. Ao bloquear, as chaves do cofre são descartadas da memória e o padrão precisa ser desenhado de novo. O conteúdo do cofre também fica oculto no alternador de apps do iOS, então uma olhada nos apps recentes não mostra a miniatura de uma foto privada. Veja [bloqueio automático](id:auto-lock) para as configurações.
 
-Não há desbloqueio por Face ID ou Touch ID, por escolha de design. Um rosto ou um dedo pode ser usado sem o seu consentimento — enquanto você dorme ou sob pressão. Um padrão existe apenas na sua memória.
+O Face ID (ou Touch ID) é opcional e vem desativado. Um rosto ou um dedo pode ser usado sem o seu consentimento — enquanto você dorme ou sob pressão —, enquanto um padrão existe apenas na sua memória. Se você ativar o Face ID num cofre nos Ajustes, uma cópia da chave mestra desse cofre fica guardada no Keychain do iOS, só neste iPhone, protegida pelo Face ID sem alternativa pelo código do aparelho; cadastrar um novo rosto ou digital a invalida. Só os cofres em que você ativar aparecem na lista do Face ID, com um nome que você escolhe, e o padrão continua funcionando em todos os cofres. Deixe o seu cofre mais privado só com o padrão.
 
 ## Cofre offline, sem conta, sem backups automáticos
 

@@ -107,6 +107,6 @@ Privatsphäre an der Grenze ist ein berechtigtes Anliegen. Die meisten wollen ei
 
 ## Wo Velcrypt ins Spiel kommt
 
-Velcrypt ist ein sinnvoller Teil eines Reise-Setups für persönliche Inhalte, die du auf dem iPhone behalten willst. Tresore sind auf dem Gerät mit AES-256-GCM verschlüsselt, es gibt kein Konto und keine Cloud, und es gibt kein Face ID, mit dem sich ein Tresor ohne deine Mitwirkung öffnen ließe. Jedes Muster öffnet einen eigenen [versteckten Tresor](id:hidden-vaults), du kannst also einen benutzt wirkenden Köder für alltägliches Herumschnüffeln führen.
+Velcrypt ist ein sinnvoller Teil eines Reise-Setups für persönliche Inhalte, die du auf dem iPhone behalten willst. Tresore sind auf dem Gerät mit AES-256-GCM verschlüsselt, es gibt kein Konto und keine Cloud, und Face ID ist standardmäßig aus, sodass sich ein Tresor, für den du es nicht eingeschaltet hast, nicht öffnen lässt, indem man dir das Handy vors Gesicht hält. Jedes Muster öffnet einen eigenen [versteckten Tresor](id:hidden-vaults), du kannst also einen benutzt wirkenden Köder für alltägliches Herumschnüffeln führen.
 
 Nicht schützen kann die App dagegen, dass dir jemand beim Zeichnen des Musters zusieht, gegen Kopien in „Fotos“, iCloud oder Chats oder gegen rechtliche Pflichten im Einreiseland. Nutze sie zusammen mit der Checkliste oben, nicht statt ihrer.

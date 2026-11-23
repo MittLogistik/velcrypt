@@ -55,7 +55,7 @@ Con los años, esos mismos investigadores y profesionales también documentaron 
 Velcrypt adapta el principio a una bóveda de fotos y documentos en el iPhone. No hay volumen exterior e interior; en su lugar:
 
 - **Cada patrón es su propia bóveda.** Cada bóveda tiene su propia clave maestra aleatoria de 256 bits, que se desbloquea con una clave derivada de ese patrón.
-- **No hay lista de bóvedas.** La app no guarda nada que enumere cuántas bóvedas existen.
+- **No hay lista de bóvedas.** La app no guarda nada que enumere cuántas bóvedas existen. La única excepción es la lista opcional de Face ID, que solo muestra las bóvedas que tú mismo añadiste.
 - **Los patrones desconocidos abren una bóveda vacía.** Dibuja un patrón que Velcrypt nunca haya visto y llegarás a una bóveda nueva y vacía. No hay ningún mensaje de «patrón incorrecto».
 
 La consecuencia es que un patrón equivocado y una bóveda válida pero vacía se ven exactamente igual. Si abres una bóveda delante de alguien, nada en la interfaz muestra que existan otras. Eso convierte la [bóveda señuelo](id:what-is-a-decoy-vault) en una forma natural de uso y no en un modo especial. La página de la función de [bóvedas ocultas](id:hidden-vaults) muestra cómo funciona en la práctica.

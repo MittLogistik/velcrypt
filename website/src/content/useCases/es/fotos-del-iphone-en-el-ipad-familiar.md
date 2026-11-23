@@ -66,7 +66,7 @@ Fotos de iCloud está cifrado, pero por defecto Apple tiene las claves. Con la [
 
 Velcrypt sigue otro camino: guarda fotos, vídeos y documentos privados en una bóveda cifrada solo en tu iPhone. No hay [cuenta, ni nube, ni sincronización](id:offline-no-account), así que nada de lo que pongas en una bóveda puede aparecer en el iPad familiar, en el Mac ni en una Fototeca compartida.
 
-Importar copia la foto en la bóveda. Para quitarla de todos los dispositivos sincronizados, [borra el original](id:delete-original-photos-after-import) de Fotos y vacía el álbum Eliminado; con Fotos de iCloud activado, ese borrado también se sincroniza con tus otros dispositivos. La bóveda se abre con un patrón en una cuadrícula 5×5, no con el código del dispositivo ni con Face ID.
+Importar copia la foto en la bóveda. Para quitarla de todos los dispositivos sincronizados, [borra el original](id:delete-original-photos-after-import) de Fotos y vacía el álbum Eliminado; con Fotos de iCloud activado, ese borrado también se sincroniza con tus otros dispositivos. La bóveda se abre con un patrón en una cuadrícula 5×5, no con el código del dispositivo, y Face ID está desactivado salvo que lo actives.
 
 ## Límites, con honestidad
 

@@ -113,9 +113,9 @@ Even a well-built vault has limits, and an honest app will say so. It can’t st
 For transparency, here is how our own app measures up:
 
 - **Encryption:** AES-256-GCM via Apple CryptoKit. Keys come from your pattern via PBKDF2-HMAC-SHA512 with at least 600,000 iterations, each vault has its own random master key, and iOS Data Protection is applied on top. Details on our [security page](id:security) and [encryption feature page](id:encryption).
-- **Secret:** a pattern on a 5×5 grid, separate from your device passcode; no Face ID by design.
+- **Secret:** a pattern on a 5×5 grid, separate from your device passcode. Face ID is optional per vault and off by default.
 - **Account and cloud:** none. No sign-up, no cloud, no uploads ([offline, no account](id:offline-no-account)).
-- **Privacy label:** “Data Not Linked to You: Purchases”, because optional in-app purchases are handled through Apple’s App Store and RevenueCat. No tracking, no ads, and no vault content ever leaves the phone ([privacy policy](id:privacy)).
+- **Privacy label:** only purchase history and an anonymous ID, not linked to your identity and not used for tracking, because optional in-app purchases are handled through Apple’s App Store and RevenueCat. No tracking, no ads, and no vault content ever leaves the phone ([privacy policy](id:privacy)).
 - **Recovery:** no account recovery. Vault content is excluded from iCloud and computer backups, and a forgotten pattern can’t be recovered. To protect against a lost phone, you can create a free encrypted backup file in Settings → Backup and restore it on any iPhone with the backup password you chose.
 - **Originals:** importing copies an item; you remove the original yourself.
 

@@ -1,20 +1,20 @@
 ---
 pageId: about
 title: "About Velcrypt: Private by Design"
-description: "Why Velcrypt exists and the principles behind it: on-device encryption, no account, no biometrics by design, honest limits, no ads or data selling."
+description: "Why Velcrypt exists and the principles behind it: on-device encryption, no account, Face ID only by choice, honest limits, no ads or data selling."
 h1: "About Velcrypt"
 navTitle: "About"
 answer: "Velcrypt exists to give iPhone users a simple, honest place for private photos, videos and documents: encrypted on the device, opened only by a pattern you remember, with no account, no cloud and no ads."
 keyFacts:
   - "Built around on-device encryption with no account and no servers for your content."
-  - "No Face ID or Touch ID by design — a pattern lives only in your memory."
+  - "Face ID is optional and off by default — a pattern lives only in your memory."
   - "No ads and no selling of data."
   - "Honest about limits, including no recovery of forgotten patterns."
   - "Free encrypted backup for everyone; a duress pattern for situations of coercion, with Premium."
 primaryKeyword: "about velcrypt"
 keywords: ["velcrypt app", "who makes velcrypt", "velcrypt principles", "private photo vault iphone"]
 datePublished: 2026-10-21
-dateModified: 2026-10-22
+dateModified: 2026-11-23
 schemaType: AboutPage
 order: 4
 related: [security, features, offline-no-account, pricing, press]
@@ -47,9 +47,9 @@ Your vault content is encrypted and stored on your iPhone and nowhere else. Ther
 
 There is no sign-up, no email address and no password reset flow. An account would be one more thing that could be breached or used to link you to your data.
 
-### No biometrics, by design
+### Face ID only by choice
 
-Velcrypt deliberately doesn’t offer Face ID or Touch ID. Biometrics are convenient, but a face or a finger can be used without your consent. A pattern exists only in your memory. You can read the reasoning in [pattern lock vs PIN vs Face ID](id:pattern-lock-vs-pin-vs-face-id).
+Biometrics are convenient, but a face or a finger can be used without your consent. A pattern exists only in your memory. That is why Face ID is off by default: you can turn it on for the vaults you choose, and your most private vault can stay on its pattern alone. You can read the reasoning in [pattern lock vs PIN vs Face ID](id:pattern-lock-vs-pin-vs-face-id).
 
 ### Honest limits
 

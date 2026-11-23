@@ -15,7 +15,7 @@ keyFacts:
 primaryKeyword: "bóveda señuelo"
 keywords: ["qué es una bóveda señuelo", "contraseña señuelo bóveda de fotos", "app de bóveda falsa", "patrón señuelo", "segunda bóveda iphone"]
 datePublished: 2026-10-21
-dateModified: 2026-10-22
+dateModified: 2026-11-23
 summary: "Qué es una bóveda señuelo, cómo crear una que parezca usada con un segundo patrón de Velcrypt y qué límites debes conocer."
 category: security
 order: 41
@@ -60,7 +60,7 @@ Lo que hace funcionar un señuelo no es la tecnología, sino la historia. Un se�
 
 La mayoría de las apps tratan el señuelo como un ajuste especial: un PIN real y un PIN falso. Velcrypt sigue un enfoque más sencillo. Cada patrón es su propia bóveda:
 
-- No hay ninguna lista de bóvedas en ningún lugar de la app.
+- No hay ninguna lista de bóvedas en ningún lugar de la app, salvo la lista de Face ID, que solo muestra las bóvedas que tú mismo añadiste.
 - Un patrón que Velcrypt nunca ha visto abre una bóveda nueva y vacía.
 - No hay ningún mensaje de error de «patrón incorrecto», y nada demuestra que existan otras bóvedas.
 
@@ -98,4 +98,4 @@ Un señuelo abre otra bóveda y deja todo lo demás intacto. Un **patrón de coa
 
 ## Dónde encaja Velcrypt
 
-Velcrypt se diseñó para que los señuelos sean algo natural y no un añadido: cada patrón es su propia bóveda, no hay lista de bóvedas, un patrón desconocido no muestra ningún error y no hay Face ID que alguien pueda usar para saltarse la pregunta. Cada bóveda se cifra en tu iPhone con AES-256-GCM con su propia clave, así que el señuelo y la bóveda real están igual de protegidos; la única diferencia es lo que guardas en cada una. Lee más en el [resumen de seguridad](id:security).
+Velcrypt se diseñó para que los señuelos sean algo natural y no un añadido: cada patrón es su propia bóveda, no hay lista de bóvedas, un patrón desconocido no muestra ningún error y Face ID viene desactivado, así que nadie puede saltarse la pregunta acercando el teléfono a tu cara. Si activas Face ID en algunas bóvedas, deja tu bóveda real fuera de esa lista. Cada bóveda se cifra en tu iPhone con AES-256-GCM con su propia clave, así que el señuelo y la bóveda real están igual de protegidos; la única diferencia es lo que guardas en cada una. Lee más en el [resumen de seguridad](id:security).

@@ -14,7 +14,7 @@ keyFacts:
 primaryKeyword: "旅行 iPhone 私密照片 保护"
 keywords: ["旅行时 保护照片", "iPhone 在国外被偷 照片", "失窃设备保护 出行", "出国 借手机 隐私", "旅行 手机隐私 技巧"]
 datePublished: 2026-10-21
-dateModified: 2026-10-22
+dateModified: 2026-11-23
 summary: "手机丢失、借出 iPhone 和边境检查：如何带着私密照片和证件旅行，而不必为它们担心。"
 group: travel
 schemaType: Article
@@ -60,7 +60,7 @@ faq:
 
 ## Velcrypt 如何帮忙
 
-Velcrypt 把私密照片、视频和文档保存在只存储于你 iPhone 上的加密保险箱中。保险箱通过你在 5×5 网格上绘制的图案打开——而不是密码或面容 ID。即使小偷知道了你的密码，也无法单凭它打开你的保险箱。为什么用图案而不用生物识别，详见[图案锁、PIN 码与 Face ID 对比](id:pattern-lock-vs-pin-vs-face-id)。
+Velcrypt 把私密照片、视频和文档保存在只存储于你 iPhone 上的加密保险箱中。保险箱通过你在 5×5 网格上绘制的图案打开——而不是密码；除非你为该保险箱开启面容 ID，否则也不能用面容 ID 打开。即使小偷知道了你的密码，也无法单凭它打开你的保险箱。为什么用图案而不用生物识别，详见[图案锁、PIN 码与 Face ID 对比](id:pattern-lock-vs-pin-vs-face-id)。
 
 每个图案打开各自的保险箱，陌生图案会打开一个空保险箱而不报任何错误。这让你可以准备一个放着无害旅行照片的[诱饵保险箱](id:what-is-a-decoy-vault)，而把私密保险箱藏在另一个图案之后。App 进入后台时还会自动锁定，其内容在 App 切换器中也会被隐藏。
 

@@ -15,7 +15,7 @@ keyFacts:
 primaryKeyword: "decoy vault"
 keywords: ["what is a decoy vault", "decoy password photo vault", "fake vault app", "decoy pattern", "second vault iphone"]
 datePublished: 2026-10-21
-dateModified: 2026-10-22
+dateModified: 2026-11-23
 summary: "What a decoy vault is, how to build one that looks lived-in with a second Velcrypt pattern, and the limits you should know."
 category: security
 order: 41
@@ -60,7 +60,7 @@ What makes a decoy work is not the technology but the story. A decoy succeeds wh
 
 Most apps treat the decoy as a special setting: one real PIN, one fake PIN. Velcrypt takes a simpler approach. Every pattern is its own vault:
 
-- There is no list of vaults anywhere in the app.
+- There is no list of vaults anywhere in the app, apart from the Face ID list, which shows only vaults you added to it yourself.
 - A pattern Velcrypt has never seen opens a new, empty vault.
 - There is no “wrong pattern” error message, and nothing proves that other vaults exist.
 
@@ -98,4 +98,4 @@ A decoy opens a different vault and leaves everything else untouched. A **duress
 
 ## Where Velcrypt fits
 
-Velcrypt was designed so that decoys are natural, not bolted on: every pattern is its own vault, there is no vault list, an unknown pattern shows no error, and there is no Face ID that someone could use to skip the question entirely. Each vault is encrypted on your iPhone with AES-256-GCM under its own key, so the decoy and the real vault are equally protected; the only difference is what you put in them. Read more in the [security overview](id:security).
+Velcrypt was designed so that decoys are natural, not bolted on: every pattern is its own vault, there is no vault list, an unknown pattern shows no error, and Face ID is off by default, so nobody can skip the question by holding the phone up to your face. If you turn on Face ID for some vaults, keep your real vault off that list. Each vault is encrypted on your iPhone with AES-256-GCM under its own key, so the decoy and the real vault are equally protected; the only difference is what you put in them. Read more in the [security overview](id:security).

@@ -71,7 +71,7 @@ A quick disclosure: Velcrypt is our app. We’ve tried to describe it with the s
 | Separate secret from device passcode | No | Optional | Yes | Yes | Yes | Yes |
 | Account required | Apple Account for iCloud | Apple Account for iCloud | Yes (email) | Not required for basic use | Varies | No |
 | Cloud backup / sync | Via iCloud Photos | Via iCloud | Optional premium cloud | Varies | Varies | No sync; free encrypted backup file you store yourself |
-| Face ID / Touch ID | Yes | Yes | Yes | Yes | Varies | No, by design |
+| Face ID / Touch ID | Yes | Yes | Yes | Yes | Varies | Optional per vault, off by default |
 | Decoy feature | No | No | Fake PIN (premium) | Decoy password | Varies | Every pattern opens its own vault (extra vaults with Premium) |
 | Disguise as another app | No | No | No | No | Yes | Alternate app icons (Premium) |
 
@@ -120,7 +120,7 @@ Velcrypt is a native iPhone app that stores photos, videos and documents in encr
 Its limits are deliberate but real:
 
 - **Backup is manual.** Vault content is excluded from iCloud and computer backups. Velcrypt’s free encrypted backup creates a file you save yourself; without one, a lost phone means lost files. A forgotten pattern or backup password can’t be recovered by you or by us.
-- **No Face ID**, by design, so unlocking is slower than a glance.
+- **Face ID is off by default**, so unlocking a vault means drawing its pattern unless you turn Face ID on for that vault.
 - **No full disguise.** Premium offers alternate Home Screen icons, such as a calculator or timer, but the app doesn’t pretend to be a working calculator.
 - **No cloud sync, sharing links or iPad/Mac apps.**
 

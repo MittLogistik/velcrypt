@@ -8,7 +8,7 @@ answer: "Velcrypt keeps everything on your iPhone with no account and unlocks wi
 keyFacts:
   - "Velcrypt needs no account, email or sign-up; Keepsafe uses an account, according to its listing."
   - "Keepsafe offers an optional cloud backup; Velcrypt keeps vaults on your iPhone, with a manual encrypted backup file."
-  - "Velcrypt unlocks with a pattern on a 5×5 grid and deliberately has no Face ID or Touch ID."
+  - "Velcrypt unlocks with a pattern on a 5×5 grid; Face ID is optional per vault and off by default."
   - "In Velcrypt every pattern opens its own vault, and unknown patterns open an empty one."
   - "A forgotten Velcrypt pattern can’t be recovered; a lost phone can only be covered by your own backup file."
 primaryKeyword: "velcrypt vs keepsafe"
@@ -51,7 +51,7 @@ Neither approach is universally better. One trades convenience for minimal expos
 | Account required | No account, no email | Yes, according to its listing |
 | Cloud backup | No cloud; optional encrypted backup file you store yourself (free) | Optional “Private Cloud” with premium |
 | Unlock method | Pattern on a 5×5 grid | PIN or passcode |
-| Biometrics (Face ID / Touch ID) | Not offered, by design | Supported, according to its listing |
+| Biometrics (Face ID / Touch ID) | Optional per vault, off by default | Supported, according to its listing |
 | Decoy / multiple vaults | Every pattern is its own vault (a second vault needs Premium) | Fake/decoy PIN in premium |
 | Duress pattern | Yes, with Premium (opens a decoy, deletes the other vaults) | Not stated publicly |
 | Break-in alerts | Not offered | Offered in premium |
@@ -73,7 +73,7 @@ Keepsafe uses a PIN-style code and, according to its listing, can use Face ID or
 
 <!-- TODO verify -->
 
-Velcrypt uses a drawn pattern on a 5×5 grid: one continuous line through at least six dots with at least one change of direction. It intentionally skips Face ID and Touch ID, because a face or finger can be used without your consent, while a pattern exists only in your memory. The comparison in [pattern lock vs PIN vs Face ID](id:pattern-lock-vs-pin-vs-face-id) goes deeper on the trade-offs.
+Velcrypt uses a drawn pattern on a 5×5 grid: one continuous line through at least six dots with at least one change of direction. Face ID is off by default, because a face or finger can be used without your consent, while a pattern exists only in your memory. You can turn Face ID on for individual vaults in Settings; the pattern keeps working, and vaults without Face ID never appear in the Face ID list. The comparison in [pattern lock vs PIN vs Face ID](id:pattern-lock-vs-pin-vs-face-id) goes deeper on the trade-offs.
 
 ## Decoys and deniability
 
@@ -87,7 +87,7 @@ Velcrypt’s model is structural rather than an add-on. Every pattern is its own
 
 - **You want backup and sync.** If losing your phone must not mean losing your photos, an automatic account-based cloud backup is the simpler answer. Velcrypt only offers a manual encrypted backup file.
 - **You use Android too.** Keepsafe is available on more than one platform, according to its store listings; Velcrypt is iPhone-only.
-- **You prefer Face ID.** If biometric convenience matters more to you than the compelled-unlock concern, Velcrypt deliberately won’t offer it.
+- **You want Face ID for everything by default.** Velcrypt keeps Face ID off until you turn it on for a vault, and the pattern stays the main way in.
 - **You want break-in alerts.** Velcrypt does not take intruder photos.
 
 <!-- TODO verify -->

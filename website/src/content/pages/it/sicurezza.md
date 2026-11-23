@@ -76,7 +76,7 @@ Oltre alla cifratura di Velcrypt, i file delle casseforti vengono scritti con la
 
 La maggior parte delle app confronta la tua password con qualcosa di salvato (un hash, un verificatore, una “risposta corretta”) e poi ti dice *password errata*. Velcrypt volutamente non lo fa.
 
-Non c’è un elenco di casseforti né un valore salvato che confermi se una sequenza è “corretta”. Quando disegni una sequenza, Velcrypt deriva una chiave e prova ad aprire la cassaforte corrispondente. Se nessuna cassaforte corrisponde, l’app apre semplicemente una cassaforte nuova e vuota per quella sequenza. Per chi tiene in mano il telefono, una sequenza mai usata e una cassaforte reale ma vuota hanno lo stesso aspetto.
+Non c’è un elenco di casseforti (a parte l’elenco Face ID facoltativo, che mostra solo le casseforti che hai aggiunto tu) né un valore salvato che confermi se una sequenza è “corretta”. Quando disegni una sequenza, Velcrypt deriva una chiave e prova ad aprire la cassaforte corrispondente. Se nessuna cassaforte corrisponde, l’app apre semplicemente una cassaforte nuova e vuota per quella sequenza. Per chi tiene in mano il telefono, una sequenza mai usata e una cassaforte reale ma vuota hanno lo stesso aspetto.
 
 Questo ti dà la **negabilità plausibile**: la possibilità di affermare in modo credibile che non c’è altro da vedere, perché nulla nell’app dimostra il contrario. Puoi tenere una cassaforte esca con foto qualunque e una cassaforte separata per ciò che è davvero privato. La pagina sulle [casseforti nascoste](id:hidden-vaults) e le nostre guide sulle [casseforti esca](id:what-is-a-decoy-vault) e sulla [negabilità plausibile](id:plausible-deniability-explained) entrano nei dettagli.
 
@@ -86,7 +86,7 @@ Un effetto pratico: se ricordi male la sequenza anche di un solo punto, finirai 
 
 Velcrypt si blocca automaticamente quando passa in background, dopo un ritardo che puoi configurare. Quando si blocca, le chiavi della cassaforte vengono rimosse dalla memoria e la sequenza va disegnata di nuovo. I contenuti delle casseforti sono anche nascosti nel selettore app di iOS, così un’occhiata alle app recenti non mostra l’anteprima di una foto privata. Vedi [blocco automatico](id:auto-lock) per le impostazioni.
 
-Non c’è sblocco con Face ID o Touch ID, per scelta. Un volto o un dito possono essere usati senza il tuo consenso, mentre dormi o sotto pressione. Una sequenza esiste solo nella tua memoria.
+Face ID (o Touch ID) è facoltativo e disattivato per impostazione predefinita. Un volto o un dito possono essere usati senza il tuo consenso, mentre dormi o sotto pressione, mentre una sequenza esiste solo nella tua memoria. Se attivi Face ID per una cassaforte in Impostazioni, una copia della chiave master di quella cassaforte viene salvata nel Portachiavi iOS solo su questo iPhone, protetta da Face ID senza ripiego sul codice del dispositivo; registrare un nuovo volto o una nuova impronta la invalida. Solo le casseforti per cui lo attivi compaiono nell’elenco Face ID, con un nome che scegli tu, e la sequenza continua a funzionare per ogni cassaforte. Lascia la tua cassaforte più privata protetta solo dalla sequenza.
 
 ## Cassaforte offline, nessun account, backup solo se lo crei tu
 

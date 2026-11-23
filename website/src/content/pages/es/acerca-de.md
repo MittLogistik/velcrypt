@@ -1,13 +1,13 @@
 ---
 pageId: about
 title: "Acerca de Velcrypt: privada por diseño"
-description: "Por qué existe Velcrypt y sus principios: cifrado en el dispositivo, sin cuenta, sin biometría, límites honestos y sin anuncios ni venta de datos."
+description: "Por qué existe Velcrypt y sus principios: cifrado en el dispositivo, sin cuenta, Face ID opcional, límites honestos y sin anuncios ni venta de datos."
 h1: "Acerca de Velcrypt"
 navTitle: "Acerca de"
 answer: "Velcrypt existe para dar a quienes usan iPhone un lugar sencillo y honesto para sus fotos, vídeos y documentos privados: cifrados en el dispositivo, abiertos solo con un patrón que recuerdas, sin cuenta, sin nube y sin anuncios."
 keyFacts:
   - "Basada en el cifrado en el dispositivo, sin cuenta y sin servidores para tu contenido."
-  - "Sin Face ID ni Touch ID por diseño: un patrón solo existe en tu memoria."
+  - "Face ID es opcional y viene desactivado: un patrón solo existe en tu memoria."
   - "Sin anuncios y sin venta de datos."
   - "Honesta sobre sus límites, incluido que un patrón olvidado no se puede recuperar."
   - "Copia de seguridad cifrada gratuita para todos; patrón de coacción para situaciones de coacción, con Premium."
@@ -15,7 +15,7 @@ keyFacts:
 primaryKeyword: "acerca de velcrypt"
 keywords: ["app velcrypt", "quién desarrolla velcrypt", "principios de velcrypt", "bóveda de fotos privada iphone"]
 datePublished: 2026-10-21
-dateModified: 2026-10-22
+dateModified: 2026-11-23
 schemaType: AboutPage
 order: 4
 related: [security, features, offline-no-account, pricing, press]
@@ -48,9 +48,9 @@ El contenido de tus bóvedas se cifra y se guarda en tu iPhone y en ningún otro
 
 No hay registro, ni dirección de email, ni proceso para restablecer contraseñas. Una cuenta sería una cosa más que podría filtrarse o usarse para vincularte con tus datos.
 
-### Sin biometría, por diseño
+### Face ID solo si lo eliges
 
-Velcrypt no ofrece Face ID ni Touch ID a propósito. La biometría es cómoda, pero una cara o un dedo pueden usarse sin tu consentimiento. Un patrón solo existe en tu memoria. Puedes leer el razonamiento en [patrón frente a PIN frente a Face ID](id:pattern-lock-vs-pin-vs-face-id).
+La biometría es cómoda, pero una cara o un dedo pueden usarse sin tu consentimiento. Un patrón solo existe en tu memoria. Por eso Face ID viene desactivado: puedes activarlo en las bóvedas que elijas, y tu bóveda más privada puede quedarse solo con su patrón. Puedes leer el razonamiento en [patrón frente a PIN frente a Face ID](id:pattern-lock-vs-pin-vs-face-id).
 
 ### Límites honestos
 

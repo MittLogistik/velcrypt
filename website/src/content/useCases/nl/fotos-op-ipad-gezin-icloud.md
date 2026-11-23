@@ -64,7 +64,7 @@ iCloud-foto's zijn versleuteld, maar standaard heeft Apple de sleutels. Zet je [
 
 Velcrypt kiest een andere route: het bewaart privéfoto's, video's en documenten in een versleutelde kluis die alleen op je iPhone staat. Er is [geen account, geen cloud en geen synchronisatie](id:offline-no-account), dus niets wat je in een kluis zet, kan op de gezins-iPad, de Mac of in een gedeelde bibliotheek verschijnen.
 
-Importeren kopieert een foto naar de kluis. Om hem van elk gesynchroniseerd apparaat te halen, [verwijder je het origineel](id:delete-original-photos-after-import) uit Foto's en leeg je Recent verwijderd; met iCloud-foto's aan synchroniseert die verwijdering ook naar je andere apparaten. De kluis opent met een patroon op een 5×5-raster, niet met de toegangscode van het toestel of Face ID.
+Importeren kopieert een foto naar de kluis. Om hem van elk gesynchroniseerd apparaat te halen, [verwijder je het origineel](id:delete-original-photos-after-import) uit Foto's en leeg je Recent verwijderd; met iCloud-foto's aan synchroniseert die verwijdering ook naar je andere apparaten. De kluis opent met een patroon op een 5×5-raster, niet met de toegangscode van het toestel, en Face ID staat uit tenzij je het voor die kluis aanzet.
 
 ## Eerlijke beperkingen
 

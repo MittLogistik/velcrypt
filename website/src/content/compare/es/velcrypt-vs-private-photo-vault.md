@@ -9,7 +9,7 @@ keyFacts:
   - "Private Photo Vault es de Legendary Software y se bloquea con PIN o código, según su ficha."
   - "Velcrypt se desbloquea con un patrón en una cuadrícula de 5×5; cada patrón es una bóveda distinta."
   - "Velcrypt publica el diseño de su cifrado: AES-256-GCM con derivación de claves PBKDF2-HMAC-SHA512."
-  - "Velcrypt no hace fotos de intrusos ni usa Face ID, por diseño."
+  - "Velcrypt no hace fotos de intrusos, por diseño; Face ID es opcional en cada bóveda y viene desactivado."
   - "Velcrypt no tiene nube: solo una copia de seguridad cifrada manual protege ante un teléfono perdido; un patrón olvidado no se recupera."
 primaryKeyword: "velcrypt vs private photo vault"
 keywords: ["alternativa a private photo vault", "private photo vault comparativa", "private photo vault opiniones", "bóveda de fotos contraseña señuelo", "bóveda de fotos con patrón"]
@@ -28,7 +28,7 @@ faq:
   - q: "¿Qué app publica más información sobre su cifrado?"
     a: "Velcrypt documenta su diseño: AES-256-GCM, PBKDF2-HMAC-SHA512 con al menos 600.000 iteraciones, claves maestras por bóveda y claves por archivo. Para Private Photo Vault, consulta la documentación del propio desarrollador, ya que no pudimos confirmar un nivel de detalle equivalente."
   - q: "¿Puedo usar Face ID con Velcrypt?"
-    a: "No. Velcrypt evita a propósito Face ID y Touch ID porque la biometría puede usarse sin tu consentimiento. Desbloqueas dibujando un patrón que solo tú conoces."
+    a: "Sí, si lo activas. Face ID viene desactivado porque la biometría puede usarse sin tu consentimiento. Puedes activarlo en bóvedas concretas desde Ajustes; el patrón que dibujas sigue funcionando en todas las bóvedas."
 ---
 
 *Última revisión: octubre de 2026. Los productos cambian; consulta la ficha del App Store de cada app para ver la versión actual.*
@@ -51,7 +51,7 @@ Velcrypt es una bóveda en el dispositivo bloqueada con patrón. Un patrón es u
 | Requiere cuenta | No | No se indica públicamente |
 | Copia de seguridad en la nube | No; copia de seguridad cifrada manual y gratuita en un archivo que guardas tú | Depende; consulta la ficha actual |
 | Método de desbloqueo | Patrón en una cuadrícula de 5×5 | PIN / código |
-| Biometría (Face ID / Touch ID) | No disponible, por diseño | Depende |
+| Biometría (Face ID / Touch ID) | Opcional en cada bóveda, desactivado por defecto | Depende |
 | Señuelo / varias bóvedas | Cada patrón es su propia bóveda (con Premium) | Contraseña señuelo |
 | Patrón de coacción | Sí, con Premium (abre un señuelo y elimina las demás bóvedas) | No se indica públicamente |
 | Informes de intrusión | No disponibles | Disponibles, según su ficha |

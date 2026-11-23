@@ -9,7 +9,7 @@ keyFacts:
   - "Private Photo Vault wordt gemaakt door Legendary Software en gebruikt volgens de vermelding een pincode- of toegangscodeslot."
   - "Velcrypt ontgrendelt met een patroon op een raster van 5×5; elk patroon is een aparte kluis."
   - "Velcrypt publiceert zijn versleutelingsontwerp: AES-256-GCM met sleutelafleiding via PBKDF2-HMAC-SHA512."
-  - "Velcrypt maakt bewust geen inbraakfoto’s en heeft geen Face ID."
+  - "Velcrypt maakt bewust geen inbraakfoto’s; Face ID is optioneel per kluis en staat standaard uit."
   - "Velcrypt heeft een gratis versleuteld back-upbestand, maar een vergeten patroon is niet te herstellen."
 primaryKeyword: "velcrypt vs private photo vault"
 keywords: ["private photo vault alternatief", "private photo vault vergelijking", "private photo vault vs", "fotokluis lokwachtwoord", "fotokluis met patroon"]
@@ -28,7 +28,7 @@ faq:
   - q: "Welke app publiceert meer over zijn versleuteling?"
     a: "Velcrypt documenteert zijn ontwerp: AES-256-GCM, PBKDF2-HMAC-SHA512 met minstens 600.000 iteraties, een hoofdsleutel per kluis en een sleutel per bestand. Kijk voor Private Photo Vault in de eigen documentatie van de ontwikkelaar, want vergelijkbare details konden we niet bevestigen."
   - q: "Kan ik Face ID gebruiken met Velcrypt?"
-    a: "Nee. Velcrypt vermijdt Face ID en Touch ID bewust, omdat biometrie zonder je toestemming kan worden gebruikt. Je ontgrendelt door een patroon te tekenen dat alleen jij kent."
+    a: "Ja, als je het aanzet. Face ID staat standaard uit, omdat biometrie zonder je toestemming kan worden gebruikt. Je kunt het per kluis aanzetten in Instellingen; het patroon dat je tekent blijft voor elke kluis werken."
 ---
 
 *Laatst gecontroleerd: oktober 2026. Productdetails veranderen; bekijk de App Store-vermelding van elke app voor de actuele versie.*
@@ -51,7 +51,7 @@ Velcrypt is een kluis op het apparaat die je met een patroon vergrendelt. Een pa
 | Account nodig | Nee | Niet openbaar vermeld |
 | Cloudback-up | Geen automatische; gratis versleuteld back-upbestand dat je zelf bewaart | Verschilt; check de actuele vermelding |
 | Ontgrendelen | Patroon op een raster van 5×5 | Pincode / toegangscode |
-| Biometrie (Face ID / Touch ID) | Bewust niet aangeboden | Verschilt |
+| Biometrie (Face ID / Touch ID) | Optioneel per kluis, standaard uit | Verschilt |
 | Lokkluis / meerdere kluizen | Elk patroon is een eigen kluis (tweede kluis met Premium) | Lokwachtwoord |
 | Dwangpatroon | Ja, met Premium (opent een lokkluis, verwijdert de andere kluizen) | Niet openbaar vermeld |
 | Inbraakrapporten | Niet aangeboden | Aangeboden, volgens de vermelding |

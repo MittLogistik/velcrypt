@@ -15,7 +15,7 @@ keyFacts:
 primaryKeyword: "qué hacer si te obligan a desbloquear el móvil"
 keywords: ["me obligan a desbloquear el móvil", "mi pareja me obliga a desbloquear el móvil", "alguien me obliga a desbloquear mi iphone", "desbloqueo forzado del móvil", "robo del móvil desbloquear"]
 datePublished: 2026-10-22
-dateModified: 2026-10-22
+dateModified: 2026-11-23
 summary: "Pasos prácticos para cuando una pareja, un ladrón o un fisgón exige tu móvil desbloqueado, y cómo encajan una bóveda señuelo y un patrón de coacción."
 category: practical
 order: 35
@@ -76,7 +76,7 @@ La exposición más común no es un hackeo, sino alguien que va pasando fotos. M
 
 - **Usa un código del dispositivo robusto** de seis dígitos o más, y no lo compartas.
 - **Aprende a bloquear Face ID rápidamente.** En el iPhone 8 y posteriores, mantén pulsados el botón lateral y cualquiera de los botones de volumen hasta que aparezca la pantalla de apagado/Emergencia SOS, y toca Cancelar. Face ID y Touch ID quedan desactivados hasta que se introduzca el código. Según tus ajustes, pulsar el botón lateral varias veces seguidas puede llamar a emergencias, así que practica el gesto exacto antes.
-- **Velcrypt no tiene desbloqueo con Face ID por diseño**, así que nadie puede abrir una bóveda acercando el móvil a tu cara. Un patrón solo existe en tu memoria. [Patrón vs PIN vs Face ID](id:pattern-lock-vs-pin-vs-face-id) explica la contrapartida.
+- **En Velcrypt, Face ID viene desactivado**, así que nadie puede abrir una bóveda acercando el móvil a tu cara salvo que hayas activado Face ID en esa bóveda. Deja tu bóveda más privada solo con su patrón. Un patrón solo existe en tu memoria. [Patrón vs PIN vs Face ID](id:pattern-lock-vs-pin-vs-face-id) explica la contrapartida.
 
 ### Crea una bóveda señuelo
 

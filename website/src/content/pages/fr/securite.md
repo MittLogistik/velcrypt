@@ -76,7 +76,7 @@ En plus du chiffrement propre à Velcrypt, les fichiers des coffres sont écrits
 
 La plupart des apps comparent votre mot de passe à quelque chose de stocké — une empreinte, un vérificateur, une « bonne réponse » — puis affichent *mot de passe incorrect*. Velcrypt ne le fait volontairement pas.
 
-Il n’existe ni liste de coffres ni valeur stockée qui confirme qu’un motif est « correct ». Quand vous tracez un motif, Velcrypt dérive une clé et tente d’ouvrir le coffre correspondant. Si aucun coffre ne correspond, l’app ouvre simplement un nouveau coffre vide pour ce motif. Pour la personne qui tient le téléphone, un motif jamais utilisé et un vrai coffre vide se ressemblent parfaitement.
+Il n’existe ni liste de coffres (hormis la liste Face ID facultative, qui ne montre que les coffres que vous y avez ajoutés) ni valeur stockée qui confirme qu’un motif est « correct ». Quand vous tracez un motif, Velcrypt dérive une clé et tente d’ouvrir le coffre correspondant. Si aucun coffre ne correspond, l’app ouvre simplement un nouveau coffre vide pour ce motif. Pour la personne qui tient le téléphone, un motif jamais utilisé et un vrai coffre vide se ressemblent parfaitement.
 
 Cela vous offre un **déni plausible** : la possibilité d’affirmer de façon crédible qu’il n’y a rien d’autre à voir, puisque rien dans l’app ne prouve le contraire. Vous pouvez garder un coffre leurre avec des photos ordinaires et un coffre séparé pour ce qui est vraiment privé. La page sur les [coffres cachés](id:hidden-vaults) et nos guides sur le [coffre leurre](id:what-is-a-decoy-vault) et le [déni plausible](id:plausible-deniability-explained) entrent dans le détail.
 
@@ -86,7 +86,7 @@ Conséquence pratique : si vous vous trompez d’un seul point dans votre motif,
 
 Velcrypt se verrouille automatiquement lorsqu’il passe en arrière-plan, après un délai que vous pouvez régler. Au verrouillage, les clés du coffre sont effacées de la mémoire et il faut retracer le motif. Le contenu du coffre est aussi masqué dans le sélecteur d’apps d’iOS : un coup d’œil à vos apps récentes ne montre aucune miniature de photo privée. Voir [verrouillage automatique](id:auto-lock) pour les réglages.
 
-Il n’y a pas de déverrouillage par Face ID ou Touch ID, par choix. Un visage ou un doigt peut être utilisé sans votre consentement — pendant votre sommeil, ou sous la pression. Un motif n’existe que dans votre mémoire.
+Face ID (ou Touch ID) est facultatif et désactivé par défaut. Un visage ou un doigt peut être utilisé sans votre consentement — pendant votre sommeil, ou sous la pression — alors qu’un motif n’existe que dans votre mémoire. Si vous activez Face ID pour un coffre dans Réglages, une copie de la clé maîtresse de ce coffre est conservée dans le trousseau iOS de cet iPhone uniquement, protégée par Face ID sans repli sur le code de l’appareil ; enregistrer un nouveau visage ou une nouvelle empreinte l’invalide. Seuls les coffres pour lesquels vous l’activez apparaissent dans la liste Face ID, sous un nom que vous choisissez, et le motif continue de fonctionner pour chaque coffre. Gardez votre coffre le plus privé sur son seul motif.
 
 ## Coffre hors ligne, sans compte, sans sauvegarde automatique
 

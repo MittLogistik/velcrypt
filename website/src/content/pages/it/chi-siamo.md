@@ -1,20 +1,20 @@
 ---
 pageId: about
 title: "Chi siamo: Velcrypt, privacy by design"
-description: "Perché esiste Velcrypt e i principi che lo guidano: cifratura sul dispositivo, nessun account, niente biometria, limiti dichiarati, zero pubblicità."
+description: "Perché esiste Velcrypt e i principi che lo guidano: cifratura sul dispositivo, nessun account, Face ID solo per scelta, limiti dichiarati, zero pubblicità."
 h1: "Chi siamo"
 navTitle: "Chi siamo"
 answer: "Velcrypt nasce per offrire a chi usa iPhone un posto semplice e onesto per foto, video e documenti privati: cifrati sul dispositivo, aperti solo da una sequenza che ricordi tu, senza account, senza cloud e senza pubblicità."
 keyFacts:
   - "Basato sulla cifratura sul dispositivo, senza account e senza server per i tuoi contenuti."
-  - "Niente Face ID né Touch ID per scelta: una sequenza esiste solo nella tua memoria."
+  - "Face ID è facoltativo e disattivato per impostazione predefinita: una sequenza esiste solo nella tua memoria."
   - "Nessuna pubblicità e nessuna vendita di dati."
   - "Trasparente sui limiti, compreso il fatto che una sequenza dimenticata non si recupera."
   - "Backup cifrato gratuito per tutti; con il Premium, una sequenza di emergenza per le situazioni di costrizione."
 primaryKeyword: "velcrypt chi siamo"
 keywords: ["app velcrypt", "chi sviluppa velcrypt", "principi velcrypt", "cassaforte foto privata iphone"]
 datePublished: 2026-10-21
-dateModified: 2026-10-22
+dateModified: 2026-11-23
 schemaType: AboutPage
 order: 4
 related: [security, features, offline-no-account, pricing, press]
@@ -47,9 +47,9 @@ I contenuti delle tue casseforti vengono cifrati e salvati sul tuo iPhone e da n
 
 Niente registrazione, niente indirizzo email, niente procedura di reimpostazione della password. Un account sarebbe un’altra cosa che può essere violata o usata per collegarti ai tuoi dati.
 
-### Niente biometria, per scelta
+### Face ID solo per scelta
 
-Velcrypt non offre volutamente Face ID né Touch ID. La biometria è comoda, ma un volto o un dito possono essere usati senza il tuo consenso. Una sequenza esiste solo nella tua memoria. Trovi il ragionamento completo in [sequenza, PIN o Face ID](id:pattern-lock-vs-pin-vs-face-id).
+La biometria è comoda, ma un volto o un dito possono essere usati senza il tuo consenso. Una sequenza esiste solo nella tua memoria. Per questo Face ID è disattivato per impostazione predefinita: puoi attivarlo per le casseforti che scegli, e la tua cassaforte più privata può restare protetta solo dalla sequenza. Trovi il ragionamento completo in [sequenza, PIN o Face ID](id:pattern-lock-vs-pin-vs-face-id).
 
 ### Limiti dichiarati
 

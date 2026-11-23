@@ -7,14 +7,14 @@ navTitle: "Bóvedas ocultas"
 answer: "En Velcrypt cada patrón abre su propia bóveda cifrada. No hay una lista de bóvedas y un patrón que la app nunca ha visto simplemente abre una bóveda vacía, sin mensaje de error, así que nada en pantalla demuestra que existan otras bóvedas."
 keyFacts:
   - "Cada patrón es una bóveda propia con su propia clave de cifrado."
-  - "Velcrypt nunca muestra una lista de bóvedas."
+  - "Velcrypt nunca muestra una lista de bóvedas, salvo la lista de Face ID con las bóvedas que tú añadas."
   - "Un patrón desconocido abre una bóveda vacía, sin mensaje de error."
   - "Con Premium puedes tener una bóveda señuelo con contenido corriente."
   - "La versión gratuita tiene una bóveda; más bóvedas forman parte de Premium."
 primaryKeyword: "app bóveda oculta iphone"
 keywords: ["app de fotos con varias bóvedas", "bóveda señuelo iphone", "app bóveda secreta", "negación plausible bóveda de fotos", "segunda bóveda oculta"]
 datePublished: 2026-10-21
-dateModified: 2026-10-22
+dateModified: 2026-11-23
 summary: "Cada patrón es su propia bóveda. Sin lista de bóvedas, sin error ante patrones desconocidos y con espacio para una bóveda señuelo creíble."
 status: available
 schemaType: WebPage
@@ -26,7 +26,7 @@ faq:
   - q: "¿Qué pasa si dibujo un patrón incorrecto?"
     a: "Velcrypt abre una bóveda vacía para ese patrón en lugar de mostrar un error. Si añadieras archivos ahí, ese patrón se convertiría en una bóveda nueva. Si esperabas ver tus fotos y no aparece nada, probablemente dibujaste un patrón ligeramente distinto."
   - q: "¿Puede alguien saber que tengo más de una bóveda?"
-    a: "No a partir de la interfaz de la app. No hay lista, contador ni mensaje de error que revele otras bóvedas. Velcrypt no puede ocultar que la app está instalada ni impedir que alguien te vea dibujar un patrón."
+    a: "No a partir de la interfaz de la app. No hay lista, contador ni mensaje de error que revele otras bóvedas; solo las bóvedas que tú añadas a Face ID aparecen en la lista de Face ID. Velcrypt no puede ocultar que la app está instalada ni impedir que alguien te vea dibujar un patrón."
   - q: "¿Qué es una bóveda señuelo?"
     a: "Una bóveda señuelo es una bóveda con contenido corriente y creíble que puedes abrir si te presionan para enseñar lo que hay en la app. Tu bóveda real sigue detrás de otro patrón. Como necesitas una segunda bóveda, requiere Premium."
 howTo:
@@ -89,6 +89,7 @@ Las bóvedas ocultas dificultan demostrar que existe más contenido. No te vuelv
 
 - El icono de Velcrypt se ve en la pantalla de inicio. iOS 18 y posteriores permiten ocultar apps en una carpeta oculta protegida con Face ID, pero es una función de iOS, no de Velcrypt.
 - Quien te vea dibujar tu patrón real puede abrir la bóveda real.
+- Si activas Face ID en una bóveda, su nombre aparece en la lista de Face ID, y cualquiera que pueda usar tu cara puede abrirla. Deja fuera de esa lista las bóvedas que quieras mantener ocultas; Face ID viene desactivado.
 - Las copias de un archivo que sigan existiendo en otro lugar, como Fotos, el álbum Eliminado, iCloud o un chat, quedan fuera de la protección de la bóveda.
 - La negación plausible depende del contexto. Es una propiedad técnica de la app, no una garantía legal.
 

@@ -14,7 +14,7 @@ keyFacts:
 primaryKeyword: "app calculatrice secrète vs velcrypt"
 keywords: ["app calculatrice secrète", "calculatrice cacher photos", "fausse calculatrice coffre-fort iphone", "alternative app calculatrice coffre-fort", "calculatrice coffre-fort photo"]
 datePublished: 2026-10-21
-dateModified: 2026-10-22
+dateModified: 2026-11-23
 summary: "Camouflage contre chiffrement : les apps coffre-fort façon calculatrice comparées aux coffres cachés par motif de Velcrypt."
 competitor: "Apps coffre-fort calculatrice"
 lastChecked: "octobre 2026"
@@ -51,7 +51,7 @@ Les deux peuvent être utiles. Tout dépend de ce contre quoi vous vous protége
 | Compte requis | Non | Variable |
 | Sauvegarde cloud | Non ; sauvegarde chiffrée manuelle et gratuite (fichier protégé par mot de passe) | Variable ; certaines proposent des fonctions cloud |
 | Méthode de déverrouillage | Motif sur une grille 5×5 | Code numérique tapé comme un calcul |
-| Biométrie (Face ID / Touch ID) | Non proposée, par choix | Variable |
+| Biométrie (Face ID / Touch ID) | Facultative par coffre, désactivée par défaut | Variable |
 | Camouflage | Pas de fausse app ; icônes alternatives en Premium | Ressemble à une calculatrice fonctionnelle |
 | Leurre / plusieurs coffres | Chaque motif est son propre coffre | Variable ; certaines proposent un code leurre |
 | Schéma de contrainte | Oui, avec Premium (ouvre un leurre, supprime les autres coffres) | Variable |

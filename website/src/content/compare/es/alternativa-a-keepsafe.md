@@ -61,7 +61,7 @@ Una bóveda de fotos es una app que guarda las fotos y vídeos que eliges separa
 
 | Opción | Cuenta | Copia en la nube | Secreto independiente | Notas |
 |---|---|---|---|---|
-| Velcrypt | Ninguna | No; copia de seguridad cifrada manual | Sí, un patrón | Bóvedas ocultas, documentos, sin Face ID |
+| Velcrypt | Ninguna | No; copia de seguridad cifrada manual | Sí, un patrón | Bóvedas ocultas, documentos, Face ID opcional en cada bóveda |
 | Álbum Oculto del iPhone | Cuenta de Apple para iCloud | Con Fotos en iCloud | No, código del dispositivo | Gratis, integrado |
 | Notas bloqueadas de Notas | Cuenta de Apple para iCloud | Con Notas en iCloud | Contraseña de Notas opcional | Ideal para pocos elementos |
 | Otras apps de bóveda | Depende | Depende | Depende | Revisa cada ficha |

@@ -55,7 +55,7 @@ Under åren har samma forskare och praktiker även dokumenterat gränserna: oper
 Velcrypt anpassar principen till ett valv för bilder och dokument i iPhone. Det finns ingen yttre och inre volym; i stället gäller:
 
 - **Varje mönster är ett eget valv.** Varje valv har en egen slumpmässig 256-bitars huvudnyckel, som låses upp av en nyckel härledd från just det mönstret.
-- **Det finns ingen lista över valv.** Appen sparar ingenting som räknar upp hur många valv som finns.
+- **Det finns ingen lista över valv.** Appen sparar ingenting som räknar upp hur många valv som finns. Det enda undantaget är den valfria Face ID-listan, som bara visar valv du själv har lagt till.
 - **Okända mönster öppnar ett tomt valv.** Rita ett mönster Velcrypt aldrig har sett, så hamnar du i ett nytt, tomt valv. Det finns inget meddelande om ”fel mönster”.
 
 Följden är att ett felaktigt mönster och ett giltigt men tomt valv ser likadana ut. Om du öppnar ett valv för någon finns det ingenting i gränssnittet som visar att andra valv finns. Det gör ett [lockbetesvalv](id:what-is-a-decoy-vault) till ett naturligt sätt att använda appen snarare än ett specialläge. Funktionssidan om [dolda valv](id:hidden-vaults) visar hur det fungerar i praktiken.

@@ -15,7 +15,7 @@ keyFacts:
 primaryKeyword: "lokkluis"
 keywords: ["wat is een lokkluis", "nepkluis app", "lokwachtwoord fotokluis", "nep kluis app", "lokpatroon", "tweede kluis iphone"]
 datePublished: 2026-10-21
-dateModified: 2026-10-22
+dateModified: 2026-11-23
 summary: "Wat een lokkluis is, hoe je met een tweede Velcrypt-patroon een geleefde lokkluis bouwt en welke grenzen je moet kennen."
 category: security
 order: 41
@@ -60,7 +60,7 @@ Wat een lokkluis laat werken, is niet de techniek maar het verhaal. Een lokkluis
 
 De meeste apps behandelen de lokkluis als een speciale instelling: één echte pincode, één nep-pincode. Velcrypt kiest een eenvoudiger aanpak. Elk patroon is een eigen kluis (de gratis versie heeft één kluis; meer kluizen horen bij Premium):
 
-- Er is nergens in de app een lijst van kluizen.
+- Er is nergens in de app een lijst van kluizen, behalve de Face ID-lijst, die alleen kluizen toont die je er zelf aan hebt toegevoegd.
 - Een patroon dat Velcrypt nooit heeft gezien, opent een nieuwe, lege kluis.
 - Er is geen foutmelding voor een „verkeerd patroon”, en niets bewijst dat er andere kluizen bestaan.
 
@@ -98,4 +98,4 @@ Een lokkluis opent een andere kluis en laat al het andere ongemoeid. Een **dwang
 
 ## Waar Velcrypt past
 
-Velcrypt is zo ontworpen dat lokkluizen vanzelfsprekend zijn, niet achteraf aangeplakt: elk patroon is een eigen kluis, er is geen kluizenlijst, een onbekend patroon geeft geen foutmelding en er is geen Face ID waarmee iemand de vraag helemaal kan overslaan. Elke kluis wordt op je iPhone versleuteld met AES-256-GCM onder een eigen sleutel, dus de lokkluis en de echte kluis zijn even goed beschermd; het enige verschil is wat je erin stopt. Lees meer in het [beveiligingsoverzicht](id:security).
+Velcrypt is zo ontworpen dat lokkluizen vanzelfsprekend zijn, niet achteraf aangeplakt: elk patroon is een eigen kluis, er is geen kluizenlijst, een onbekend patroon geeft geen foutmelding en Face ID staat standaard uit, dus niemand kan de vraag overslaan door de telefoon voor je gezicht te houden. Zet je Face ID voor sommige kluizen aan, houd je echte kluis dan uit die lijst. Elke kluis wordt op je iPhone versleuteld met AES-256-GCM onder een eigen sleutel, dus de lokkluis en de echte kluis zijn even goed beschermd; het enige verschil is wat je erin stopt. Lees meer in het [beveiligingsoverzicht](id:security).

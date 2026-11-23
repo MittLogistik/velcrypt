@@ -8,7 +8,7 @@ answer: "O Velcrypt mantém tudo no seu iPhone, sem conta, e desbloqueia com um 
 keyFacts:
   - "O Velcrypt não exige conta, e-mail nem cadastro; o Keepsafe usa uma conta, segundo sua página na loja."
   - "O Keepsafe oferece backup opcional na nuvem; o Velcrypt guarda os cofres só no seu iPhone, com um backup criptografado manual em arquivo."
-  - "O Velcrypt desbloqueia com um padrão em uma grade 5×5 e, de propósito, não tem Face ID nem Touch ID."
+  - "O Velcrypt desbloqueia com um padrão em uma grade 5×5; o Face ID é opcional por cofre e vem desativado."
   - "No Velcrypt, cada padrão abre seu próprio cofre, e padrões desconhecidos abrem um cofre vazio."
   - "Um padrão esquecido do Velcrypt não pode ser recuperado; um celular perdido só pode, se você tiver criado um backup."
 primaryKeyword: "velcrypt vs keepsafe"
@@ -51,7 +51,7 @@ Nenhuma das abordagens é melhor para todo mundo. Uma troca conveniência por ex
 | Exige conta | Sem conta, sem e-mail | Sim, segundo sua página na loja |
 | Backup na nuvem | Não; backup criptografado manual em arquivo (grátis) | “Private Cloud” opcional com o premium |
 | Forma de desbloqueio | Padrão em uma grade 5×5 | PIN ou código |
-| Biometria (Face ID / Touch ID) | Não oferecida, por design | Compatível, segundo sua página na loja |
+| Biometria (Face ID / Touch ID) | Opcional por cofre, desativada por padrão | Compatível, segundo sua página na loja |
 | Fachada / vários cofres | Cada padrão é um cofre próprio (mais de um cofre exige o Premium) | PIN falso/de fachada no premium |
 | Padrão de coação | Sim, com o Premium (abre um cofre de fachada e apaga os outros cofres) | Não informado publicamente |
 | Alertas de invasão | Não oferecidos | Oferecidos no premium |
@@ -73,7 +73,7 @@ O Keepsafe usa um código no estilo PIN e, segundo sua página na loja, pode usa
 
 <!-- TODO verify -->
 
-O Velcrypt usa um padrão desenhado em uma grade 5×5: uma linha contínua por pelo menos seis pontos, com pelo menos uma mudança de direção. Ele deixa de fora o Face ID e o Touch ID de propósito, porque um rosto ou um dedo pode ser usado sem o seu consentimento, enquanto um padrão existe apenas na sua memória. A comparação [padrão vs PIN vs Face ID](id:pattern-lock-vs-pin-vs-face-id) aprofunda as vantagens e desvantagens.
+O Velcrypt usa um padrão desenhado em uma grade 5×5: uma linha contínua por pelo menos seis pontos, com pelo menos uma mudança de direção. O Face ID vem desativado, porque um rosto ou um dedo pode ser usado sem o seu consentimento, enquanto um padrão existe apenas na sua memória. Você pode ativar o Face ID em cofres específicos nos Ajustes; o padrão continua funcionando, e cofres sem Face ID nunca aparecem na lista do Face ID. A comparação [padrão vs PIN vs Face ID](id:pattern-lock-vs-pin-vs-face-id) aprofunda as vantagens e desvantagens.
 
 ## Fachadas e negação plausível
 
@@ -87,7 +87,7 @@ No Velcrypt, esse modelo é estrutural, não um complemento. Cada padrão é um 
 
 - **Você quer backup e sincronização.** Se perder o celular não pode significar perder as fotos, um backup na nuvem com conta é a resposta mais simples hoje. O Velcrypt só oferece um backup criptografado manual, que você precisa lembrar de refazer.
 - **Você também usa Android.** O Keepsafe está disponível em mais de uma plataforma, segundo suas páginas nas lojas; o Velcrypt é só para iPhone.
-- **Você prefere Face ID.** Se a praticidade da biometria importa mais para você do que o risco de desbloqueio forçado, o Velcrypt, de propósito, não vai oferecê-la.
+- **Você quer Face ID em tudo, por padrão.** O Velcrypt mantém o Face ID desativado até você ativá-lo num cofre, e o padrão continua sendo o principal jeito de entrar.
 - **Você quer alertas de invasão.** O Velcrypt não tira fotos de intrusos.
 
 <!-- TODO verify -->

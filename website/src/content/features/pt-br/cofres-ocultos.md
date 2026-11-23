@@ -7,14 +7,14 @@ navTitle: "Cofres ocultos"
 answer: "No Velcrypt, cada padrão abre o seu próprio cofre criptografado. Não existe lista de cofres, e um padrão que o app nunca viu simplesmente abre um cofre vazio, sem erro, então nada na tela prova que existem outros cofres."
 keyFacts:
   - "Cada padrão é um cofre próprio, com a sua própria chave de criptografia."
-  - "O Velcrypt nunca mostra uma lista de cofres."
+  - "O Velcrypt nunca mostra uma lista de cofres, exceto a lista do Face ID com os cofres que você mesmo adicionar."
   - "Um padrão desconhecido abre um cofre vazio, sem mensagem de erro."
   - "Você pode manter um cofre de fachada com conteúdo comum."
   - "A versão grátis tem 1 cofre; mais cofres fazem parte do Premium opcional."
 primaryKeyword: "app cofre oculto iphone"
 keywords: ["cofre secreto iphone", "app com vários cofres de fotos", "cofre falso iphone", "cofre de fachada", "negação plausível cofre de fotos", "segundo cofre oculto"]
 datePublished: 2026-10-21
-dateModified: 2026-10-22
+dateModified: 2026-11-23
 summary: "Cada padrão é um cofre próprio. Sem lista de cofres, sem erro para padrões desconhecidos e com espaço para um cofre de fachada convincente."
 status: available
 schemaType: WebPage
@@ -26,7 +26,7 @@ faq:
   - q: "O que acontece se eu desenhar o padrão errado?"
     a: "O Velcrypt abre um cofre vazio para aquele padrão em vez de mostrar um erro. Se você adicionasse arquivos ali, esse padrão viraria um novo cofre. Se esperava ver suas fotos e não aparece nada, provavelmente desenhou um padrão um pouco diferente."
   - q: "Alguém consegue saber que eu tenho mais de um cofre secreto?"
-    a: "Não pela interface do app. Não há lista, contador nem mensagem de erro que revele outros cofres. O Velcrypt não consegue esconder que o próprio app está instalado e não impede que alguém veja você desenhar um padrão."
+    a: "Não pela interface do app. Não há lista, contador nem mensagem de erro que revele outros cofres; só os cofres que você mesmo adicionar ao Face ID aparecem na lista do Face ID. O Velcrypt não consegue esconder que o próprio app está instalado e não impede que alguém veja você desenhar um padrão."
   - q: "O que é um cofre de fachada?"
     a: "Um cofre de fachada é um cofre com conteúdo comum e convincente, que você pode abrir se for pressionado a mostrar o que há dentro do app. O cofre verdadeiro fica atrás de outro padrão."
 howTo:
@@ -89,6 +89,7 @@ Cofres ocultos dificultam provar que existe mais conteúdo. Eles não deixam voc
 
 - O ícone do Velcrypt aparece na Tela de Início. O iOS 18 e posteriores permitem ocultar apps em uma pasta oculta protegida pelo Face ID, mas esse é um recurso do iOS, não do Velcrypt.
 - Quem vê você desenhar o padrão verdadeiro consegue abrir o cofre verdadeiro.
+- Se você ativar o Face ID num cofre, o nome dele aparece na lista do Face ID, e quem puder usar o seu rosto consegue abri-lo. Deixe fora dessa lista os cofres que devem continuar ocultos; o Face ID vem desativado.
 - Cópias de um arquivo que ainda existam em outros lugares, como no Fotos, em Apagados, no iCloud ou em uma conversa, ficam fora da proteção do cofre.
 - A negação depende do contexto. É uma propriedade técnica do app, não uma garantia legal.
 

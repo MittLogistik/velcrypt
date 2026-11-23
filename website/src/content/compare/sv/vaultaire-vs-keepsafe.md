@@ -7,7 +7,7 @@ navTitle: "Vaultaire vs Keepsafe"
 answer: "Vaultaire och Keepsafe döljer båda bilder på iPhone men på olika sätt. Vaultaire har enligt sin webbplats mönsterlås på 5×5-rutnät, inget konto, flera dolda valv och krypterad iCloud-backup. Keepsafe har enligt sin App Store-sida konto, PIN-kod med Face ID och valfritt Private Cloud. Velcrypt är ett tredje alternativ: mönsterbaserat som Vaultaire, men utan moln och konto, och valvinnehållet lämnar aldrig telefonen."
 keyFacts:
   - "Vaultaire kräver inget konto; Keepsafe använder ett konto kopplat till en e-postadress, enligt sin App Store-sida."
-  - "Vaultaire låses upp med ett mönster på ett 5×5-rutnät och saknar medvetet Face ID; Keepsafe använder PIN-kod och stöder Face ID."
+  - "Vaultaire låses upp med ett mönster på ett 5×5-rutnät och saknar medvetet Face ID; Keepsafe använder PIN-kod och stöder Face ID; i Velcrypt är Face ID valfritt per valv."
   - "Båda erbjuder ett lockvalv; Vaultaires Pro-plan lägger till ett nödvalv som tar bort åtkomsten till de andra valven."
   - "Vaultaire har krypterad iCloud-backup och en återställningsfras; Keepsafe erbjuder Private Cloud med premium."
   - "Velcrypt fungerar som Vaultaires mönstermodell men håller allt på iPhonen, utan moln, utan analys och utan konto."
@@ -24,7 +24,7 @@ faq:
   - q: "Är Vaultaire bättre än Keepsafe?"
     a: "Det beror på vad du värderar. Vaultaire kräver enligt sin webbplats inget konto, låses upp med ett mönster, stöder flera dolda valv och har krypterad iCloud-backup. Keepsafe använder ett konto, en PIN-kod med valfritt Face ID och ett premiummoln, och finns även för Android. Ingen av dem är bäst för alla."
   - q: "Har Vaultaire Face ID?"
-    a: "Nej. Enligt Vaultaires webbplats saknar appen medvetet Face ID, Touch ID och PIN-kod, eftersom biometri kan användas utan ditt samtycke. Du låser upp genom att rita ett mönster. Velcrypt gör samma val. Keepsafe stöder Face ID enligt sin App Store-sida."
+    a: "Enligt Vaultaires webbplats saknar appen medvetet Face ID, Touch ID och PIN-kod, eftersom biometri kan användas utan ditt samtycke. Du låser upp genom att rita ett mönster. Velcrypt låses också upp med ett mönster, men erbjuder Face ID som ett val: det är avstängt som standard och du slår på det bara för de valv du väljer. Keepsafe stöder Face ID enligt sin App Store-sida."
   - q: "Vilken app har ett nödläge?"
     a: "Vaultaire erbjuder ett nödvalv i Pro-planen: ritar du det mönstret öppnas lockvalvet och åtkomsten till de andra valven på enheten tas bort. Velcrypt har ett nödmönster med Premium som öppnar ett lockvalv och permanent raderar de andra valven. Keepsafe har en falsk PIN-kod, men vi har inte hittat någon offentlig beskrivning av en nödradering."
   - q: "Vad händer om jag glömmer mitt mönster eller min PIN-kod?"
@@ -49,7 +49,7 @@ Vaultaire och Keepsafe hör till de appar som oftast jämförs när man vill dö
 |---|---|---|---|
 | Kräver konto | Nej | Ja, enligt App Store-sidan | Nej |
 | Upplåsning | Mönster på ett 5×5-rutnät | PIN-kod eller lösenkod | Mönster på ett 5×5-rutnät |
-| Face ID / Touch ID | Erbjuds inte, med avsikt | Stöds, enligt App Store-sidan | Erbjuds inte, med avsikt |
+| Face ID / Touch ID | Erbjuds inte, med avsikt | Stöds, enligt App Store-sidan | Valfritt per valv, avstängt som standard |
 | Dolda valv eller lockvalv | Varje mönster öppnar ett eget valv; upp till 3 valv gratis | Falsk PIN-kod (lockvalv) i premium | Varje mönster öppnar ett eget valv; fler än ett valv kräver Premium |
 | Nödläge | Nödvalv med Pro | Inte offentligt angivet | Nödmönster med Premium |
 | Publicerade detaljer om kryptering | Ja: AES-256-GCM, PBKDF2-HMAC-SHA512 | Inte offentligt beskrivet i detalj | Ja: AES-256-GCM, PBKDF2-HMAC-SHA512 (se [kryptering](id:encryption)) |
@@ -57,7 +57,7 @@ Vaultaire och Keepsafe hör till de appar som oftast jämförs när man vill dö
 | Synk mellan enheter | iPhone och iPad, med Pro | Via konto och moln | Erbjuds inte |
 | Återställning om du glömmer | Återställningsfras på 9 ord | Varierar; kontobaserad återställning kan finnas | Ingen |
 | Intrångsvarningar | Erbjuds inte | Erbjuds i premium | Erbjuds inte |
-| Analys | På som standard, kan stängas av, enligt integritetspolicyn | Inte angivet här; se integritetsetiketten | Ingen av valvinnehållet; integritetsetikett ”Data som inte länkas till dig: Köp” <!-- TODO verify iOS label --> |
+| Analys | På som standard, kan stängas av, enligt integritetspolicyn | Inte angivet här; se integritetsetiketten | Ingen av valvinnehållet; integritetsetiketten anger bara köphistorik och ett anonymt ID, som inte kopplas till din identitet |
 | Gratisversion | Upp till 3 valv, 100 bilder och 10 videor | Gratisnivå med begränsningar | 1 valv, upp till 50 objekt |
 | Betalplaner (USD) | $1.99/vecka, $5.99/månad, $19.99/år (7 dagars provperiod), $39.99 livstid, familjeplaner | Premiumabonnemang | $1.99/vecka, $19.99/år (3 dagars provperiod), $39.99 livstid (se [priser](id:pricing)) |
 | Plattformar | iPhone och iPad (iOS 17+) | iOS och Android | iPhone (iOS 17+) |
@@ -80,7 +80,7 @@ Keepsafe använder en PIN-liknande kod och, enligt sin App Store-sida, Face ID e
 
 <!-- TODO verify -->
 
-Vaultaire och Velcrypt använder båda ett mönster som ritas genom punkter på ett 5×5-rutnät, och båda utelämnar Face ID med avsikt. Resonemanget är detsamma: ett ansikte eller ett finger kan användas utan ditt samtycke, medan ett mönster bara finns i ditt minne. Ett 5×5-rutnät har också betydligt fler möjliga vägar än 3×3-rutnätet på Android-telefoner. Avvägningarna förklaras i [mönsterlås, PIN-kod eller Face ID](id:pattern-lock-vs-pin-vs-face-id).
+Vaultaire och Velcrypt använder båda ett mönster som ritas genom punkter på ett 5×5-rutnät. Resonemanget är detsamma: ett ansikte eller ett finger kan användas utan ditt samtycke, medan ett mönster bara finns i ditt minne. Vaultaire utelämnar Face ID; i Velcrypt är Face ID avstängt som standard och kan slås på för enskilda valv, medan ditt mest privata valv kan fortsätta att öppnas enbart med sitt mönster. Ett 5×5-rutnät har också betydligt fler möjliga vägar än 3×3-rutnätet på Android-telefoner. Avvägningarna förklaras i [mönsterlås, PIN-kod eller Face ID](id:pattern-lock-vs-pin-vs-face-id).
 
 ## Lockvalv och nödläge
 
@@ -122,7 +122,7 @@ Både Vaultaire och Velcrypt kostar $1.99 i veckan, $19.99 om året eller $39.99
 ## När Velcrypt kan passa dig bättre
 
 - **Du vill att valvet stannar i telefonen.** Inget moln, ingen synk och ingen analys av valvinnehållet; den enda nätverkstrafiken gäller köp i appen.
-- **Du vill ha en app som samlar in nästan inga data.** Velcrypts integritetsetikett i App Store anger bara ”Data som inte länkas till dig: Köp”.
+- **Du vill ha en app som samlar in nästan inga data.** Velcrypts integritetsetikett i App Store anger bara köphistorik, som inte kopplas till din identitet och inte används för spårning.
 - **Du vill ha en permanent nödradering.** Ingen kan återställa de raderade valven, inte ens du, om du inte har sparat en säkerhetskopia.
 - **Du gillar Vaultaires mönstermodell** men inte molnet som följer med.
 

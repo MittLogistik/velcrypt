@@ -55,7 +55,7 @@ Ao longo dos anos, esses mesmos pesquisadores e profissionais também documentar
 O Velcrypt adapta o princípio a um cofre de fotos e documentos no iPhone. Não há volume externo e interno; em vez disso:
 
 - **Cada padrão é um cofre próprio.** Cada cofre tem a própria chave mestra aleatória de 256 bits, desbloqueada por uma chave derivada daquele padrão.
-- **Não existe lista de cofres.** O app não guarda nada que enumere quantos cofres existem.
+- **Não existe lista de cofres.** O app não guarda nada que enumere quantos cofres existem. A única exceção é a lista opcional do Face ID, que mostra só os cofres que você mesmo adicionou.
 - **Padrões desconhecidos abrem um cofre vazio.** Desenhe um padrão que o Velcrypt nunca viu e você cai num cofre novo e vazio. Não há mensagem de “padrão errado”.
 
 A consequência é que um padrão errado e um cofre válido, mas vazio, parecem idênticos. Se você abrir um cofre para alguém, nada na interface mostra que existem outros cofres. Isso faz de um [cofre falso](id:what-is-a-decoy-vault) uma forma natural de uso, e não um modo especial. A página do recurso de [cofres ocultos](id:hidden-vaults) mostra como isso funciona na prática.
