@@ -22,7 +22,7 @@ order: 6
 related: [terms, security, offline-no-account, support, about]
 faq:
   - q: "O Velcrypt coleta algum dado sobre mim?"
-    a: "Muito pouco, e nunca o conteúdo dos seus cofres. Não há conta. Para as compras no app, nossa provedora de compras RevenueCat recebe seu histórico de compras do Velcrypt na App Store, um ID de usuário anônimo do app e dados técnicos básicos, como a versão do app e do iOS; isso não é vinculado à sua identidade. Se você escolheu compartilhar análises com desenvolvedores nos Ajustes do iOS, a Apple também pode compartilhar conosco dados de falhas e diagnóstico."
+    a: "Muito pouco, e nunca o conteúdo dos seus cofres. Não há conta. Para as compras no app, nossa provedora de compras RevenueCat recebe seu histórico de compras do Velcrypt na App Store, um ID de usuário anônimo do app, dados técnicos básicos, como a versão do app e do iOS, e, se você chegou por um anúncio do Apple Ads, qual foi a campanha; isso não é vinculado à sua identidade. Se você escolheu compartilhar análises com desenvolvedores nos Ajustes do iOS, a Apple também pode compartilhar conosco dados de falhas e diagnóstico."
   - q: "O Velcrypt pode entregar minhas fotos a alguém?"
     a: "Não. O conteúdo dos seus cofres é criptografado no seu iPhone e nunca é enviado para nós nem para ninguém, então não temos nada a divulgar."
   - q: "Por que o app Velcrypt se conecta à internet?"
@@ -69,6 +69,7 @@ Para gerenciar as compras opcionais no app e mostrar a oferta Premium, o app usa
 
 - seu histórico de compras do Velcrypt na App Store (transações e recibos);
 - um ID de usuário do app aleatório e anônimo, gerado no seu iPhone; não o vinculamos ao seu nome, e-mail ou identidade;
+- um token de atribuição do framework AdServices da Apple. A RevenueCat o envia à Apple para saber se o Velcrypt foi instalado depois de um toque em um anúncio do Apple Ads na App Store e, nesse caso, de qual campanha, grupo de anúncios e palavra-chave. O token não contém o identificador de publicidade (IDFA) e não precisa de permissão de rastreamento;
 - dados técnicos básicos necessários para as requisições: versão do app, versão do iOS, modelo do aparelho, idioma e país da App Store (storefront), moeda e o endereço IP que toda requisição de rede carrega.
 
 A RevenueCat não recebe seu nome, endereço de e-mail, cartão de pagamento nem qualquer conteúdo dos cofres. O app não coleta o identificador de publicidade (IDFA), a coleta automática de identificadores do aparelho da RevenueCat está desativada, e não há anúncios nem rastreamento entre apps.
@@ -78,9 +79,10 @@ A RevenueCat não recebe seu nome, endereço de e-mail, cartão de pagamento nem
 - validar compras e liberar o Premium;
 - restaurar compras;
 - estatísticas de vendas e assinaturas;
+- medir quais das nossas campanhas do Apple Ads levam a instalações e compras;
 - testar diferentes designs e preços da oferta Premium (testes A/B). O design e os textos da tela da oferta podem ser baixados da RevenueCat.
 
-O rótulo de privacidade do Velcrypt na App Store reflete isso: o único dado listado é o histórico de compras, usado para a funcionalidade do app e para análises, não vinculado à sua identidade e não usado para rastreamento.
+O rótulo de privacidade do Velcrypt na App Store reflete isso: os dados listados são o histórico de compras, usado para a funcionalidade do app e para análises, e dados de publicidade (qual campanha do Apple Ads, se houver, levou à instalação), usados para análises. Nenhum deles é vinculado à sua identidade ou usado para rastreamento.
 
 **Transferência para os EUA.** <!-- TODO: legal review --> A RevenueCat tem sede nos Estados Unidos, então esses dados são processados lá. A transferência ocorre com base nas salvaguardas dos termos de processamento de dados da RevenueCat, como as Cláusulas Contratuais Padrão da UE.
 

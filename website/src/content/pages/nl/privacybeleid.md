@@ -22,7 +22,7 @@ order: 6
 related: [terms, security, offline-no-account, support, about]
 faq:
   - q: "Verzamelt Velcrypt gegevens over mij?"
-    a: "Heel weinig, en nooit je kluisinhoud. Er is geen account. Voor in-app-aankopen ontvangt onze aankoopprovider RevenueCat je App Store-aankoopgeschiedenis bij Velcrypt, een anonieme app-gebruikers-ID en technische basisgegevens zoals de app- en iOS-versie; dit is niet aan je identiteit gekoppeld. Als je in de iOS-instellingen hebt gekozen om analysegegevens met app-ontwikkelaars te delen, kan Apple ook crash- en diagnosegegevens met ons delen."
+    a: "Heel weinig, en nooit je kluisinhoud. Er is geen account. Voor in-app-aankopen ontvangt onze aankoopprovider RevenueCat je App Store-aankoopgeschiedenis bij Velcrypt, een anonieme app-gebruikers-ID, technische basisgegevens zoals de app- en iOS-versie en, als je via een Apple Ads-advertentie kwam, welke campagne dat was; dit is niet aan je identiteit gekoppeld. Als je in de iOS-instellingen hebt gekozen om analysegegevens met app-ontwikkelaars te delen, kan Apple ook crash- en diagnosegegevens met ons delen."
   - q: "Kan Velcrypt mijn foto’s aan iemand overdragen?"
     a: "Nee. Je kluisinhoud wordt op je iPhone versleuteld en nooit naar ons of naar iemand anders gestuurd, dus we hebben niets om te verstrekken."
   - q: "Waarom maakt de Velcrypt-app verbinding met internet?"
@@ -69,6 +69,7 @@ Om de optionele in-app-aankopen te beheren en het Premium-aanbod te tonen, gebru
 
 - je App Store-aankoopgeschiedenis voor aankopen bij Velcrypt (transacties en aankoopbewijzen);
 - een willekeurige, anonieme app-gebruikers-ID die op je iPhone wordt aangemaakt; wij koppelen die niet aan je naam, e-mail of identiteit;
+- een attributietoken uit Apples AdServices-framework. RevenueCat stuurt het naar Apple om te weten of Velcrypt is geïnstalleerd na een tik op een Apple Ads-advertentie in de App Store en, zo ja, via welke campagne, advertentiegroep en welk zoekwoord. Het token bevat geen advertentie-ID (IDFA) en vereist geen toestemming voor tracking;
 - technische basisgegevens die voor de verzoeken nodig zijn: app-versie, iOS-versie, apparaatmodel, taal en App Store-land (storefront), valuta, en het IP-adres dat elk netwerkverzoek meestuurt.
 
 RevenueCat ontvangt niet je naam, e-mailadres, betaalkaart of enige kluisinhoud. De app verzamelt de advertentie-ID (IDFA) niet, het automatisch verzamelen van apparaat-ID’s door RevenueCat staat uit, en er zijn geen advertenties en geen tracking via andere apps.
@@ -78,9 +79,10 @@ RevenueCat ontvangt niet je naam, e-mailadres, betaalkaart of enige kluisinhoud.
 - aankopen controleren en Premium ontgrendelen;
 - aankopen herstellen;
 - verkoop- en abonnementsstatistieken;
+- meten welke van onze Apple Ads-campagnes tot installaties en aankopen leiden;
 - verschillende ontwerpen en prijzen voor het Premium-aanbod testen (A/B-tests). Het ontwerp en de teksten van het aanbodscherm kunnen van RevenueCat worden gedownload.
 
-Het privacylabel van Velcrypt in de App Store weerspiegelt dit: de enige vermelde gegevens zijn aankoopgeschiedenis, gebruikt voor de werking van de app en voor analyses, niet aan je identiteit gekoppeld en niet gebruikt voor tracking.
+Het privacylabel van Velcrypt in de App Store weerspiegelt dit: de vermelde gegevens zijn aankoopgeschiedenis, gebruikt voor de werking van de app en voor analyses, en advertentiegegevens (welke Apple Ads-campagne eventueel tot de installatie heeft geleid), gebruikt voor analyses. Geen van beide is aan je identiteit gekoppeld of wordt gebruikt voor tracking.
 
 **Doorgifte naar de VS.** <!-- TODO: legal review --> RevenueCat is gevestigd in de Verenigde Staten, dus deze gegevens worden daar verwerkt. De doorgifte vindt plaats onder de waarborgen in de gegevensverwerkingsvoorwaarden van RevenueCat, zoals de standaardcontractbepalingen van de EU.
 

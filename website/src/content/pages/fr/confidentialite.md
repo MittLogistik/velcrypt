@@ -21,7 +21,7 @@ order: 6
 related: [terms, security, offline-no-account, support, about]
 faq:
   - q: "Velcrypt collecte-t-il des données me concernant ?"
-    a: "Très peu, et jamais le contenu de vos coffres. Il n’y a pas de compte. Pour les achats intégrés, notre prestataire d’achats RevenueCat reçoit votre historique d’achats Velcrypt sur l’App Store, un identifiant utilisateur anonyme et des données techniques de base comme la version de l’app et d’iOS ; ces données ne sont pas associées à votre identité. Si vous avez choisi de partager les analyses avec les développeurs dans les réglages d’iOS, Apple peut aussi nous transmettre des données de plantage et de diagnostic."
+    a: "Très peu, et jamais le contenu de vos coffres. Il n’y a pas de compte. Pour les achats intégrés, notre prestataire d’achats RevenueCat reçoit votre historique d’achats Velcrypt sur l’App Store, un identifiant utilisateur anonyme, des données techniques de base comme la version de l’app et d’iOS et, si vous êtes arrivé par une publicité Apple Ads, la campagne concernée ; ces données ne sont pas associées à votre identité. Si vous avez choisi de partager les analyses avec les développeurs dans les réglages d’iOS, Apple peut aussi nous transmettre des données de plantage et de diagnostic."
   - q: "Velcrypt peut-il transmettre mes photos à quelqu’un ?"
     a: "Non. Le contenu de vos coffres est chiffré sur votre iPhone et n’est jamais envoyé, ni à nous ni à personne : nous n’avons rien à communiquer."
   - q: "Pourquoi l’app Velcrypt se connecte-t-elle à Internet ?"
@@ -68,6 +68,7 @@ Pour gérer les achats intégrés facultatifs et afficher l’offre Premium, l�
 
 - votre historique d’achats Velcrypt sur l’App Store (transactions et reçus) ;
 - un identifiant utilisateur aléatoire et anonyme, généré sur votre iPhone ; nous ne l’associons ni à votre nom, ni à votre e-mail, ni à votre identité ;
+- un jeton d’attribution issu du framework AdServices d’Apple. RevenueCat l’envoie à Apple pour savoir si Velcrypt a été installé après avoir touché une publicité Apple Ads dans l’App Store et, le cas échéant, quels campagne, groupe d’annonces et mot-clé sont concernés. Le jeton ne contient pas l’identifiant publicitaire (IDFA) et ne nécessite aucune autorisation de suivi ;
 - les données techniques de base nécessaires aux requêtes : version de l’app, version d’iOS, modèle d’appareil, langue et pays de l’App Store (storefront), devise, ainsi que l’adresse IP que transporte toute requête réseau.
 
 RevenueCat ne reçoit ni votre nom, ni votre adresse e-mail, ni votre carte de paiement, ni aucun contenu de vos coffres. L’app ne collecte pas l’identifiant publicitaire (IDFA), la collecte automatique d’identifiants d’appareil de RevenueCat est désactivée, et il n’y a ni publicité ni suivi entre les apps.
@@ -77,9 +78,10 @@ RevenueCat ne reçoit ni votre nom, ni votre adresse e-mail, ni votre carte de p
 - valider les achats et débloquer Premium ;
 - restaurer les achats ;
 - établir des statistiques de ventes et d’abonnements ;
+- mesurer lesquelles de nos campagnes Apple Ads mènent à des installations et à des achats ;
 - tester différentes présentations et différents prix de l’offre Premium (tests A/B). La présentation et les textes de l’écran d’offre peuvent être téléchargés depuis RevenueCat.
 
-L’étiquette de confidentialité de Velcrypt sur l’App Store en tient compte : la seule donnée indiquée est un historique d’achats, utilisé pour les fonctionnalités de l’app et l’analyse, non associé à votre identité et non utilisé pour vous suivre.
+L’étiquette de confidentialité de Velcrypt sur l’App Store en tient compte : les données indiquées sont un historique d’achats, utilisé pour les fonctionnalités de l’app et l’analyse, et des données publicitaires (la campagne Apple Ads qui a éventuellement mené à l’installation), utilisées pour l’analyse. Aucune n’est associée à votre identité ni utilisée pour vous suivre.
 
 **Transfert vers les États-Unis.** <!-- TODO: legal review --> RevenueCat est établi aux États-Unis ; ces données y sont donc traitées. Le transfert s’effectue dans le cadre des garanties prévues par les conditions de traitement des données de RevenueCat, comme les clauses contractuelles types de l’UE.
 

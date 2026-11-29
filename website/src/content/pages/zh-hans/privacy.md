@@ -22,7 +22,7 @@ order: 6
 related: [terms, security, offline-no-account, support, about]
 faq:
   - q: "Velcrypt 会收集关于我的数据吗？"
-    a: "收集得很少，而且绝不包括你的保险箱内容。没有账户。为了处理 App 内购买，我们的购买服务商 RevenueCat 会收到你的 Velcrypt App Store 购买记录、一个匿名的 App 用户 ID，以及 App 和 iOS 版本等基本技术数据；这些数据不与你的身份关联。如果你在 iOS 设置中选择了与 App 开发者共享分析数据，Apple 还可能与我们共享崩溃和诊断数据。"
+    a: "收集得很少，而且绝不包括你的保险箱内容。没有账户。为了处理 App 内购买，我们的购买服务商 RevenueCat 会收到你的 Velcrypt App Store 购买记录、一个匿名的 App 用户 ID、App 和 iOS 版本等基本技术数据，以及（如果你是通过 Apple Ads 广告来的）对应的广告系列；这些数据不与你的身份关联。如果你在 iOS 设置中选择了与 App 开发者共享分析数据，Apple 还可能与我们共享崩溃和诊断数据。"
   - q: "Velcrypt 会把我的照片交给任何人吗？"
     a: "不会。你的保险箱内容在你的 iPhone 上加密，从不发送给我们或任何其他人，所以我们没有任何东西可以披露。"
   - q: "Velcrypt App 为什么要连接互联网？"
@@ -69,6 +69,7 @@ App 不包含广告，也不对你的保险箱内容收集分析数据。它不�
 
 - 你在 App Store 上购买 Velcrypt 的记录（交易和收据）；
 - 一个在你的 iPhone 上生成的随机匿名 App 用户 ID；我们不会把它与你的姓名、邮箱或身份关联；
+- 来自 Apple AdServices 框架的归因令牌。RevenueCat 会把它发送给 Apple，以了解 Velcrypt 是否是在你点按 App Store 中的 Apple Ads 广告后安装的，如果是，来自哪个广告系列、广告组和关键词。该令牌不包含广告标识符（IDFA），也不需要追踪权限；
 - 请求所需的基本技术数据：App 版本、iOS 版本、设备型号、语言和 App Store 国家或地区（店面）、货币，以及任何网络请求都会带有的 IP 地址。
 
 RevenueCat 不会收到你的姓名、邮箱地址、支付卡或任何保险箱内容。App 不收集广告标识符（IDFA），RevenueCat 的设备标识符自动收集功能已关闭，没有广告，也不进行跨 App 追踪。
@@ -78,9 +79,10 @@ RevenueCat 不会收到你的姓名、邮箱地址、支付卡或任何保险箱
 - 验证购买并解锁 Premium；
 - 恢复购买；
 - 销售和订阅统计；
+- 衡量我们的哪些 Apple Ads 广告系列带来了安装和购买；
 - 测试 Premium 方案的不同设计和价格（A/B 测试）。方案页面的设计和文字可能会从 RevenueCat 下载。
 
-Velcrypt 在 App Store 上的隐私标签也反映了这一点：其中列出的唯一数据是购买记录，用于 App 功能和分析，不与你的身份关联，也不用于追踪。
+Velcrypt 在 App Store 上的隐私标签也反映了这一点：其中列出的数据包括用于 App 功能和分析的购买记录，以及用于分析的广告数据（哪个 Apple Ads 广告系列带来了这次安装，如果有的话）。两者都不与你的身份关联，也不用于追踪。
 
 **向美国传输。** <!-- TODO: legal review --> RevenueCat 位于美国，因此这些数据会在美国处理。传输依据 RevenueCat 数据处理条款中的保障措施进行，例如欧盟标准合同条款。
 
