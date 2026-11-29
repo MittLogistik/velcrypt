@@ -8,7 +8,8 @@ This is the checklist and the copy-paste answers for App Store Connect. Metadata
 
 - [ ] RevenueCat is set up as described in `ios/docs/REVENUECAT.md`, and the real `appl_` key is in `project.yml`.
 - [ ] A sandbox purchase and Restore Purchases work in TestFlight, and the purchase shows up in RevenueCat → Customers.
-- [ ] **App Privacy** is changed to "Purchases → Purchase History" (see below). This is the one App Store Connect setting that changes.
+- [ ] **App Privacy** is changed to "Purchases → Purchase History" and "Usage Data → Advertising Data" (see below). This is the one App Store Connect setting that changes.
+- [ ] RevenueCat → the app → **Apple Ads** integration is set up, so the AdServices token the app sends is turned into campaign data.
 - [ ] Every published RevenueCat paywall shows prices, renewal terms, Restore Purchases, Terms and Privacy.
 - [ ] Before merging the website branch, change the privacy policy's effective date (now 23 November 2026) to the day 1.2 is released, in all 11 languages (`website/src/content/pages/*/` privacy page, plus `dateModified`).
 - [ ] On release day, merge the `website/revenuecat-privacy` branch to `main`, so the website's privacy policy matches the app.
@@ -50,11 +51,12 @@ From version 1.2, Velcrypt includes the RevenueCat SDK for purchases, paywalls a
 App Store Connect → App Privacy → Edit:
 
 1. **Do you or your third-party partners collect data from this app?** Choose **Yes, we collect data from this app**.
-2. Tick only **Purchases → Purchase History**. Leave everything else unticked: Velcrypt sets no custom user ID, turns off RevenueCat's automatic device identifier collection, and has no ads or attribution SDKs.
+2. Tick **Purchases → Purchase History** and **Usage Data → Advertising Data**. Leave everything else unticked: Velcrypt sets no custom user ID, turns off RevenueCat's automatic device identifier collection, never reads the IDFA and shows no ads.
 3. **Purchase History → how is it used?** Tick **Analytics** and **App Functionality**.
-4. **Is it linked to the user's identity?** Choose **No**. Velcrypt uses RevenueCat's anonymous app user IDs and has no account.
-5. **Is it used for tracking?** Choose **No**.
-6. Publish. The App Store then shows **Data Not Linked to You: Purchases**.
+4. **Advertising Data → how is it used?** Tick **Analytics** only. This is Apple Ads attribution: the app sends Apple's AdServices token to RevenueCat, which asks Apple which Apple Ads campaign (if any) led to the install. RevenueCat's docs don't say which label type this needs; declaring it is the cautious, truthful choice.
+5. **Is it linked to the user's identity?** Choose **No** for both. Velcrypt uses RevenueCat's anonymous app user IDs and has no account.
+6. **Is it used for tracking?** Choose **No** for both. The standard AdServices token needs no ATT permission and contains no IDFA.
+7. Publish. The App Store then shows **Data Not Linked to You: Purchases, Usage Data**.
 
 What stays true:
 - Velcrypt has no account, no server of its own, no analytics SDK and no ads SDK. Vault content never leaves the device, and the vault works fully offline.

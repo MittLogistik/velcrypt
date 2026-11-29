@@ -13,7 +13,7 @@ Velcrypt uses the RevenueCat SDK (`purchases-ios-spm`, pinned in `project.yml`) 
 - **Premium is on** when RevenueCat's `velcrypt_private_photo_vault_pro` entitlement is active **or** StoreKit has a verified entitlement for one of the three products. StoreKit works offline and covers purchases made in 1.0 and 1.1. On first launch of 1.2, those earlier purchases are sent to RevenueCat once (`syncPurchases`), without a sign-in prompt.
 - **Paywall:** the app always shows the paywall of the **current offering** (`Offerings.current`), never a hard-coded offering, so experiments decide which variant a user sees. If the current offering has no paywall, or RevenueCat doesn't answer within 4 seconds, the app shows its built-in paywall, which sells the same products through RevenueCat.
 - **Without a valid key** (`appl_REPLACE_ME`), the app runs on StoreKit alone, exactly like 1.1.
-- **Privacy:** the app uses anonymous app user IDs (it never calls `logIn`), turns off automatic device identifier collection and never sends vault data. See the App Privacy section in `app-store/SUBMISSION.md`.
+- **Privacy:** the app uses anonymous app user IDs (it never calls `logIn`), turns off automatic device identifier collection and never sends vault data. It sends Apple's AdServices attribution token (`enableAdServicesAttributionTokenCollection()`, no ATT needed) so purchases can be tied to Apple Ads campaigns. See the App Privacy section in `app-store/SUBMISSION.md`.
 
 ## One-time setup
 

@@ -38,8 +38,9 @@ enum RevenueCatSetup {
         key.hasPrefix("appl_") && key != "appl_REPLACE_ME"
     }
 
-    /// Configures the SDK once. RevenueCat gets an anonymous app user ID and the App Store purchase history,
-    /// nothing else: no account, no device identifiers and never anything from a vault.
+    /// Configures the SDK once. RevenueCat gets an anonymous app user ID, the App Store purchase history and
+    /// Apple's AdServices attribution token, nothing else: no account, no device identifiers and never
+    /// anything from a vault.
     static func configureIfNeeded(apiKey: String) {
         guard !Purchases.isConfigured else { return }
         Purchases.logLevel = .warn
@@ -49,6 +50,9 @@ enum RevenueCatSetup {
                 .with(automaticDeviceIdentifierCollectionEnabled: false)
                 .build()
         )
+        // Apple Ads attribution: sends Apple's AdServices token so RevenueCat can tell which Apple Ads
+        // campaign, if any, led to the install and later purchases. No IDFA and no ATT prompt.
+        Purchases.shared.attribution.enableAdServicesAttributionTokenCollection()
     }
 }
 
