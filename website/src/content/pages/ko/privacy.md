@@ -12,11 +12,11 @@ keyFacts:
   - "광고 식별자, 광고, 앱 간 추적이 없습니다."
   - "웹사이트는 쿠키, 분석, 추적 스크립트를 사용하지 않습니다."
   - "백업 파일은 사용자가 저장한 곳에만 있으며 저희에게 전송되지 않습니다."
-  - "시행일: 2026년 11월 23일(법률 검토 대기 중인 초안)."
+  - "시행일: 2026년 11월 29일(법률 검토 대기 중인 초안)."
 primaryKeyword: "velcrypt 개인정보 처리방침"
 keywords: ["velcrypt 개인정보", "velcrypt 데이터 수집", "velcrypt 데이터 수집 여부", "사진 금고 앱 개인정보 처리방침"]
 datePublished: 2026-10-21
-dateModified: 2026-11-23
+dateModified: 2026-11-29
 schemaType: WebPage
 order: 6
 related: [terms, security, offline-no-account, support, about]
@@ -35,7 +35,7 @@ faq:
 
 **초안 — 법률 검토 대기 중.** 이 방침은 현재의 운영 방식을 정확하게 설명하지만, 문구는 아직 변호사의 검토를 거치지 않았으며 출시 전에 변경될 수 있습니다.
 
-**시행일:** 2026년 11월 23일
+**시행일:** 2026년 11월 29일
 
 이 개인정보 처리방침은 Velcrypt iPhone 앱과 velcrypt.app 웹사이트를 이용할 때 Velcrypt를 제공하는 스웨덴의 Swedish Treats AB(“저희”)가 어떤 정보를 다루는지 설명합니다. 요약하면, 앱은 금고 콘텐츠가 iPhone을 절대 떠나지 않도록 설계되었으며, 그 밖의 모든 곳에서도 가능한 한 적게 수집합니다. 앱이 전송하는 데이터는 선택 사항인 인앱 구매에 필요한 것뿐입니다.
 

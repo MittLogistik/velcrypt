@@ -11,11 +11,11 @@ keyFacts:
   - "Les achats passent par Apple et RevenueCat ; ils voient l’historique d’achats et un identifiant anonyme, pas votre nom, votre e-mail ni vos coffres."
   - "Ni identifiant publicitaire, ni publicité, ni suivi entre les apps."
   - "Le site web n’utilise ni cookies, ni outils d’analyse, ni scripts de suivi."
-  - "Date d’entrée en vigueur : 23 novembre 2026 (projet en attente de relecture juridique)."
+  - "Date d’entrée en vigueur : 29 novembre 2026 (projet en attente de relecture juridique)."
 primaryKeyword: "politique de confidentialité velcrypt"
 keywords: ["confidentialité velcrypt", "collecte de données velcrypt", "velcrypt collecte-t-il des données", "politique de confidentialité coffre-fort photo"]
 datePublished: 2026-10-21
-dateModified: 2026-11-23
+dateModified: 2026-11-29
 schemaType: WebPage
 order: 6
 related: [terms, security, offline-no-account, support, about]
@@ -34,7 +34,7 @@ faq:
 
 **Projet — en attente de relecture juridique.** Cette politique décrit fidèlement nos pratiques actuelles, mais sa formulation n’a pas encore été relue par un juriste et pourra évoluer avant le lancement.
 
-**Date d’entrée en vigueur :** 23 novembre 2026
+**Date d’entrée en vigueur :** 29 novembre 2026
 
 La présente Politique de confidentialité explique quelles informations Swedish Treats AB, Suède, éditeur de Velcrypt (« nous »), traite lorsque vous utilisez l’app iPhone Velcrypt et le site web velcrypt.app. En bref : l’app est conçue pour que le contenu de vos coffres ne quitte jamais votre iPhone, et nous collectons le moins possible partout ailleurs. Les seules données que l’app envoie sont celles dont les achats intégrés facultatifs ont besoin.
 

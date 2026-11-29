@@ -12,11 +12,11 @@ keyFacts:
   - "No advertising identifier, no ads and no tracking across apps."
   - "The website uses no cookies and no analytics or tracking scripts."
   - "Backup files are stored only where you choose; we never receive them."
-  - "Effective date: 23 November 2026 (draft pending legal review)."
+  - "Effective date: 29 November 2026 (draft pending legal review)."
 primaryKeyword: "velcrypt privacy policy"
 keywords: ["velcrypt privacy", "velcrypt data collection", "does velcrypt collect data", "photo vault privacy policy"]
 datePublished: 2026-10-21
-dateModified: 2026-11-23
+dateModified: 2026-11-29
 schemaType: WebPage
 order: 6
 related: [terms, security, offline-no-account, support, about]
@@ -35,7 +35,7 @@ faq:
 
 **Draft — pending legal review.** This policy describes our current practices accurately, but its wording has not yet been reviewed by a lawyer and may change before launch.
 
-**Effective date:** 23 November 2026
+**Effective date:** 29 November 2026
 
 This Privacy Policy explains what information Velcrypt (“we”, “us”), operated by Swedish Treats AB, Sweden, handles when you use the Velcrypt iPhone app and the velcrypt.app website. The short version: the app is designed so that your vault content never leaves your iPhone, and we collect as little as possible everywhere else. The only data the app sends is what optional in-app purchases need.
 

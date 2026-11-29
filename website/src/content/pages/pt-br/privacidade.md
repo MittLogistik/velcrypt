@@ -12,11 +12,11 @@ keyFacts:
   - "Sem identificador de publicidade, sem anúncios e sem rastreamento entre apps."
   - "O site não usa cookies nem scripts de análise ou rastreamento."
   - "Os arquivos de backup ficam apenas onde você escolher; nunca os recebemos."
-  - "Data de vigência: 23 de novembro de 2026 (rascunho pendente de revisão jurídica)."
+  - "Data de vigência: 29 de novembro de 2026 (rascunho pendente de revisão jurídica)."
 primaryKeyword: "velcrypt política de privacidade"
 keywords: ["privacidade velcrypt", "coleta de dados velcrypt", "o velcrypt coleta dados", "política de privacidade cofre de fotos"]
 datePublished: 2026-10-21
-dateModified: 2026-11-23
+dateModified: 2026-11-29
 schemaType: WebPage
 order: 6
 related: [terms, security, offline-no-account, support, about]
@@ -35,7 +35,7 @@ faq:
 
 **Rascunho — pendente de revisão jurídica.** Esta política descreve com precisão nossas práticas atuais, mas o texto ainda não foi revisado por um advogado e pode mudar antes do lançamento.
 
-**Data de vigência:** 23 de novembro de 2026
+**Data de vigência:** 29 de novembro de 2026
 
 Esta Política de Privacidade explica quais informações a Swedish Treats AB, Suécia, editora do Velcrypt (“nós”), trata quando você usa o app Velcrypt para iPhone e o site velcrypt.app. Em resumo: o app foi projetado para que o conteúdo dos seus cofres nunca saia do seu iPhone, e coletamos o mínimo possível em todo o resto. Os únicos dados que o app envia são os necessários para as compras opcionais no app.
 

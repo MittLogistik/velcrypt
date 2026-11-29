@@ -12,11 +12,11 @@ keyFacts:
   - "Nessun identificatore pubblicitario, nessuna pubblicità e nessun tracciamento tra app."
   - "Il sito web non usa cookie né script di analisi o tracciamento."
   - "I backup cifrati restano dove li salvi tu; Velcrypt non li riceve mai."
-  - "Data di efficacia: 23 novembre 2026 (bozza in attesa di revisione legale)."
+  - "Data di efficacia: 29 novembre 2026 (bozza in attesa di revisione legale)."
 primaryKeyword: "velcrypt informativa privacy"
 keywords: ["velcrypt privacy", "velcrypt raccolta dati", "velcrypt raccoglie dati", "informativa privacy app cassaforte foto"]
 datePublished: 2026-10-21
-dateModified: 2026-11-23
+dateModified: 2026-11-29
 schemaType: WebPage
 order: 6
 related: [terms, security, offline-no-account, support, about]
@@ -35,7 +35,7 @@ faq:
 
 **Bozza, in attesa di revisione legale.** Questa informativa descrive con precisione le nostre pratiche attuali, ma il testo non è ancora stato esaminato da un avvocato e potrebbe cambiare prima del lancio.
 
-**Data di efficacia:** 23 novembre 2026
+**Data di efficacia:** 29 novembre 2026
 
 Questa Informativa sulla privacy spiega quali informazioni Swedish Treats AB, Svezia, editore di Velcrypt (“noi”), tratta quando usi l’app Velcrypt per iPhone e il sito velcrypt.app. In breve: l’app è progettata in modo che i contenuti delle tue casseforti non lascino mai il tuo iPhone, e altrove raccogliamo il meno possibile. Gli unici dati che l’app invia sono quelli necessari agli acquisti in-app facoltativi.
 

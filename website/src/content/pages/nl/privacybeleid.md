@@ -12,11 +12,11 @@ keyFacts:
   - "Geen advertentie-ID, geen advertenties en geen tracking via andere apps."
   - "De website gebruikt geen cookies en geen analyse- of trackingscripts."
   - "Back-upbestanden staan alleen waar jij ze bewaart; wij ontvangen ze nooit."
-  - "Ingangsdatum: 23 november 2026 (concept, juridische controle volgt nog)."
+  - "Ingangsdatum: 29 november 2026 (concept, juridische controle volgt nog)."
 primaryKeyword: "velcrypt privacybeleid"
 keywords: ["velcrypt privacy", "velcrypt gegevensverzameling", "verzamelt velcrypt gegevens", "privacybeleid fotokluis"]
 datePublished: 2026-10-21
-dateModified: 2026-11-23
+dateModified: 2026-11-29
 schemaType: WebPage
 order: 6
 related: [terms, security, offline-no-account, support, about]
@@ -35,7 +35,7 @@ faq:
 
 **Concept — juridische controle volgt nog.** Dit beleid beschrijft onze huidige werkwijze nauwkeurig, maar de formulering is nog niet door een jurist beoordeeld en kan vóór de lancering veranderen.
 
-**Ingangsdatum:** 23 november 2026
+**Ingangsdatum:** 29 november 2026
 
 Dit privacybeleid legt uit met welke informatie Velcrypt (“wij”, “ons”), geëxploiteerd door Swedish Treats AB in Zweden, omgaat wanneer je de Velcrypt-app voor iPhone en de website velcrypt.app gebruikt. De korte versie: de app is zo ontworpen dat je kluisinhoud je iPhone nooit verlaat, en overal elders verzamelen we zo weinig mogelijk. De enige gegevens die de app verstuurt, zijn die welke optionele in-app-aankopen nodig hebben.
 

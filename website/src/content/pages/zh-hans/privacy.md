@@ -12,11 +12,11 @@ keyFacts:
   - "不收集广告标识符，没有广告，也不进行跨 App 追踪。"
   - "网站不使用 Cookie，不使用分析或追踪脚本。"
   - "备份文件只存放在你选择的位置；我们永远不会收到它们。"
-  - "生效日期：2026 年 11 月 23 日（草稿，待法律审核）。"
+  - "生效日期：2026 年 11 月 29 日（草稿，待法律审核）。"
 primaryKeyword: "Velcrypt 隐私政策"
 keywords: ["Velcrypt 隐私", "Velcrypt 数据收集", "Velcrypt 会收集数据吗", "照片保险箱 隐私政策"]
 datePublished: 2026-10-21
-dateModified: 2026-11-23
+dateModified: 2026-11-29
 schemaType: WebPage
 order: 6
 related: [terms, security, offline-no-account, support, about]
@@ -35,7 +35,7 @@ faq:
 
 **草稿——待法律审核。** 本政策准确描述了我们目前的做法，但其措辞尚未经过律师审核，在正式发布前可能会有变化。
 
-**生效日期：** 2026 年 11 月 23 日
+**生效日期：** 2026 年 11 月 29 日
 
 本隐私政策说明你在使用 Velcrypt iPhone App 和 velcrypt.app 网站时，Velcrypt 的发行方、瑞典的 Swedish Treats AB（“我们”）会处理哪些信息。简而言之：App 的设计使你的保险箱内容永远不会离开你的 iPhone，在其他方面我们也尽可能少地收集信息。App 发送的唯一数据，是可选的 App 内购买所需要的数据。
 

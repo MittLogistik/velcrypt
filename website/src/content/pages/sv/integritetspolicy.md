@@ -12,11 +12,11 @@ keyFacts:
   - "Ingen reklamidentifierare, inga annonser och ingen spårning mellan appar."
   - "Webbplatsen använder inga cookies och inga analys- eller spårningsskript."
   - "Säkerhetskopior sparas bara där du väljer; vi får aldrig del av dem."
-  - "Gäller från: 23 november 2026 (utkast i väntan på juridisk granskning)."
+  - "Gäller från: 29 november 2026 (utkast i väntan på juridisk granskning)."
 primaryKeyword: "velcrypt integritetspolicy"
 keywords: ["velcrypt integritet", "velcrypt datainsamling", "samlar velcrypt in data", "fotovalv integritetspolicy"]
 datePublished: 2026-10-21
-dateModified: 2026-11-23
+dateModified: 2026-11-29
 schemaType: WebPage
 order: 6
 related: [terms, security, offline-no-account, support, about]
@@ -35,7 +35,7 @@ faq:
 
 **Utkast – i väntan på juridisk granskning.** Den här policyn beskriver vår nuvarande hantering korrekt, men formuleringarna har ännu inte granskats av en jurist och kan ändras före lanseringen.
 
-**Gäller från:** 23 november 2026
+**Gäller från:** 29 november 2026
 
 Den här integritetspolicyn förklarar vilken information Swedish Treats AB, Sverige, som ger ut Velcrypt (”vi”, ”oss”), hanterar när du använder Velcrypts iPhone-app och webbplatsen velcrypt.app. Kortfattat: appen är utformad så att ditt valvinnehåll aldrig lämnar din iPhone, och vi samlar in så lite som möjligt överallt annars. Det enda appen skickar är det som valfria köp i appen kräver.
 

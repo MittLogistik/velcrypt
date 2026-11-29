@@ -12,11 +12,11 @@ keyFacts:
   - "Sin identificador de publicidad, sin anuncios y sin rastreo entre apps."
   - "La web no usa cookies ni scripts de analítica o rastreo."
   - "Las copias de seguridad se quedan donde tú las guardes; Velcrypt nunca las recibe."
-  - "Fecha de entrada en vigor: 23 de noviembre de 2026 (borrador pendiente de revisión legal)."
+  - "Fecha de entrada en vigor: 29 de noviembre de 2026 (borrador pendiente de revisión legal)."
 primaryKeyword: "política de privacidad velcrypt"
 keywords: ["privacidad velcrypt", "datos que recopila velcrypt", "velcrypt recopila datos", "política de privacidad bóveda de fotos"]
 datePublished: 2026-10-21
-dateModified: 2026-11-23
+dateModified: 2026-11-29
 schemaType: WebPage
 order: 6
 related: [terms, security, offline-no-account, support, about]
@@ -35,7 +35,7 @@ faq:
 
 **Borrador pendiente de revisión legal.** Esta política describe con exactitud nuestras prácticas actuales, pero su redacción todavía no ha sido revisada por un abogado y puede cambiar antes del lanzamiento.
 
-**Fecha de entrada en vigor:** 23 de noviembre de 2026
+**Fecha de entrada en vigor:** 29 de noviembre de 2026
 
 Esta Política de privacidad explica qué información trata Swedish Treats AB, con sede en Suecia y editora de Velcrypt («nosotros»), cuando usas la app Velcrypt para iPhone y el sitio web velcrypt.app. En resumen: la app está diseñada para que el contenido de tus bóvedas nunca salga de tu iPhone, y en todo lo demás recopilamos lo mínimo posible. Los únicos datos que la app envía son los que necesitan las compras opcionales dentro de la app.
 

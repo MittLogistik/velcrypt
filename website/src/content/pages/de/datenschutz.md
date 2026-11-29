@@ -12,11 +12,11 @@ keyFacts:
   - "Keine Werbe-ID, keine Werbung und kein appübergreifendes Tracking."
   - "Die Website nutzt keine Cookies und keine Analyse- oder Tracking-Skripte."
   - "Backup-Dateien bleiben dort, wo du sie speicherst; wir erhalten sie nie."
-  - "Gültig ab: 23. November 2026 (Entwurf, rechtliche Prüfung ausstehend)."
+  - "Gültig ab: 29. November 2026 (Entwurf, rechtliche Prüfung ausstehend)."
 primaryKeyword: "velcrypt datenschutz"
 keywords: ["velcrypt datenschutzerklärung", "velcrypt datenerhebung", "sammelt velcrypt daten", "foto tresor app datenschutz"]
 datePublished: 2026-10-21
-dateModified: 2026-11-23
+dateModified: 2026-11-29
 schemaType: WebPage
 order: 6
 related: [terms, security, offline-no-account, support, about]
@@ -35,7 +35,7 @@ faq:
 
 **Entwurf – rechtliche Prüfung ausstehend.** Diese Erklärung beschreibt unsere aktuelle Praxis zutreffend, ihr Wortlaut wurde aber noch nicht anwaltlich geprüft und kann sich vor dem Start ändern.
 
-**Gültig ab:** 23. November 2026
+**Gültig ab:** 29. November 2026
 
 Diese Datenschutzerklärung erklärt, welche Informationen Swedish Treats AB, Schweden, Herausgeber von Velcrypt („wir“, „uns“), verarbeitet, wenn du die Velcrypt-App für das iPhone und die Website velcrypt.app nutzt. Kurz gesagt: Die App ist so gebaut, dass deine Tresorinhalte nie dein iPhone verlassen, und überall sonst erheben wir so wenig wie möglich. Die einzigen Daten, die die App sendet, sind die, die optionale In-App-Käufe brauchen.
 
