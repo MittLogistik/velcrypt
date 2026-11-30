@@ -4,7 +4,7 @@ title: "Politique de confidentialité de Velcrypt"
 description: "Politique de confidentialité de Velcrypt : vos coffres restent sur l’iPhone, aucun compte, achats via Apple et RevenueCat, aucun cookie sur le site."
 h1: "Politique de confidentialité"
 navTitle: "Politique de confidentialité"
-answer: "Le contenu des coffres ne quitte jamais votre iPhone, il n’y a pas de compte, ni publicité ni analyse de ce que vous stockez. L’app ne se connecte que pour les achats intégrés facultatifs : Apple et notre prestataire d’achats RevenueCat reçoivent votre historique d’achats Velcrypt et un identifiant anonyme, jamais votre nom, votre e-mail ni vos coffres. Le site ne dépose aucun cookie et n’utilise que des statistiques de visite anonymes, sans cookies."
+answer: "Le contenu des coffres ne quitte jamais votre iPhone, il n’y a pas de compte, ni publicité ni analyse de ce que vous stockez. L’app ne se connecte que pour les achats intégrés facultatifs : Apple et notre prestataire d’achats RevenueCat reçoivent votre historique d’achats Velcrypt et un identifiant anonyme, jamais votre nom, votre e-mail ni vos coffres. Le site, sans cookies, ne mesure que des visites anonymes."
 keyFacts:
   - "Le contenu des coffres est chiffré sur votre iPhone et n’est jamais envoyé, ni à nous ni à personne."
   - "Aucun compte n’est nécessaire, et le coffre fonctionne entièrement hors ligne."

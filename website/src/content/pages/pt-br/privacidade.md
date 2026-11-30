@@ -4,7 +4,7 @@ title: "Política de Privacidade do Velcrypt"
 description: "Política de privacidade do Velcrypt: os cofres nunca saem do seu iPhone, sem conta, compras pela Apple e pela RevenueCat, e o site não usa cookies."
 h1: "Política de Privacidade"
 navTitle: "Política de Privacidade"
-answer: "O conteúdo dos cofres nunca sai do seu iPhone, não há conta e não há anúncios nem análises sobre o que você guarda. O app só se conecta à internet para compras opcionais no app: a Apple e a RevenueCat, nossa provedora de compras, recebem seu histórico de compras do Velcrypt e um ID anônimo, nunca seu nome, e-mail ou o conteúdo dos cofres. O site não define cookies e usa apenas estatísticas de visitas anônimas e sem cookies."
+answer: "O conteúdo dos cofres nunca sai do seu iPhone, não há conta e não há anúncios nem análises sobre o que você guarda. O app só se conecta à internet para compras opcionais no app: a Apple e a RevenueCat, nossa provedora de compras, recebem seu histórico de compras do Velcrypt e um ID anônimo, nunca seu nome, e-mail ou o conteúdo dos cofres. O site não define cookies e usa só estatísticas anônimas de visitas."
 keyFacts:
   - "O conteúdo dos cofres é criptografado no seu iPhone e nunca é enviado para nós nem para ninguém."
   - "Não é preciso conta, e o cofre funciona totalmente offline."

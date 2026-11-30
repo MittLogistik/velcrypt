@@ -4,7 +4,7 @@ title: "Política de privacidad de Velcrypt"
 description: "Privacidad en Velcrypt: tus bóvedas no salen de tu iPhone, no hay cuenta, las compras pasan por Apple y RevenueCat y la web no usa cookies."
 h1: "Política de privacidad"
 navTitle: "Política de privacidad"
-answer: "El contenido de las bóvedas nunca sale de tu iPhone, no hay cuenta y no hay anuncios ni analítica sobre lo que guardas. La app solo se conecta a internet para las compras opcionales: Apple y nuestro proveedor de compras RevenueCat reciben tu historial de compras de Velcrypt y un identificador anónimo, nunca tu nombre, tu email ni el contenido de tus bóvedas. La web no instala cookies y solo usa estadísticas de visitas anónimas y sin cookies."
+answer: "El contenido de las bóvedas nunca sale de tu iPhone, no hay cuenta y no hay anuncios ni analítica sobre lo que guardas. La app solo se conecta a internet para las compras opcionales: Apple y nuestro proveedor de compras RevenueCat reciben tu historial de compras de Velcrypt y un identificador anónimo, nunca tu nombre, tu email ni el contenido de tus bóvedas. La web no usa cookies y sus estadísticas son anónimas."
 keyFacts:
   - "El contenido de las bóvedas se cifra en tu iPhone y nunca se nos envía, ni a nadie más."
   - "No hace falta cuenta, y la bóveda funciona por completo sin conexión."
