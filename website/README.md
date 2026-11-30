@@ -2,7 +2,7 @@
 
 Marketing website for **Velcrypt**, a private, encrypted photo, video and document vault for iPhone.
 
-The site is a static [Astro](https://astro.build) 7 build. It uses plain CSS, ships no client JavaScript except on the two tool pages, and builds the content model with i18n in mind.
+The site is a static [Astro](https://astro.build) 7 build. It uses plain CSS, ships no client JavaScript except cookieless PostHog analytics (EU cloud, `src/components/PostHog.astro`) and the two tool pages, and builds the content model with i18n in mind.
 
 ## Run and build
 

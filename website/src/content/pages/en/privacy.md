@@ -4,19 +4,19 @@ title: "Velcrypt Privacy Policy"
 description: "Velcrypt’s privacy policy: vault content never leaves your iPhone, no account, purchases go through Apple and RevenueCat, and the site sets no cookies."
 h1: "Privacy Policy"
 navTitle: "Privacy Policy"
-answer: "Vault content never leaves your iPhone, there is no account, and there are no ads or analytics on what you store. The app only goes online for optional in-app purchases: Apple and our purchase provider RevenueCat receive your Velcrypt purchase history and an anonymous ID, never your name, email or vault content. The website sets no cookies and runs no tracking."
+answer: "Vault content never leaves your iPhone, there is no account, and there are no ads or analytics on what you store. The app only goes online for optional in-app purchases: Apple and our purchase provider RevenueCat receive your Velcrypt purchase history and an anonymous ID, never your name, email or vault content. The website sets no cookies and uses only anonymous, cookieless visitor statistics."
 keyFacts:
   - "Vault content is encrypted on your iPhone and never sent to us or anyone else."
   - "No account is needed, and the vault works fully offline."
   - "Purchases go through Apple and RevenueCat; they see purchase history and an anonymous ID, not your name, email or vault."
   - "No advertising identifier, no ads and no tracking across apps."
-  - "The website uses no cookies and no analytics or tracking scripts."
+  - "The website sets no cookies; visitor statistics are anonymous and EU-hosted."
   - "Backup files are stored only where you choose; we never receive them."
-  - "Effective date: 29 November 2026 (draft pending legal review)."
+  - "Effective date: 30 November 2026 (draft pending legal review)."
 primaryKeyword: "velcrypt privacy policy"
 keywords: ["velcrypt privacy", "velcrypt data collection", "does velcrypt collect data", "photo vault privacy policy"]
 datePublished: 2026-10-21
-dateModified: 2026-11-29
+dateModified: 2026-11-30
 schemaType: WebPage
 order: 6
 related: [terms, security, offline-no-account, support, about]
@@ -28,14 +28,14 @@ faq:
   - q: "Why does the Velcrypt app connect to the internet?"
     a: "Only for optional in-app purchases. The app talks to Apple’s App Store and to RevenueCat to show the Premium offer, complete or restore a purchase and unlock Premium. The vault itself works fully offline, and vault content is never sent anywhere."
   - q: "Does the Velcrypt website use cookies?"
-    a: "No. The website sets no cookies and runs no analytics or tracking scripts. Our hosting provider processes standard request data, such as IP addresses, to deliver and secure the site."
+    a: "No. The website sets no cookies. We use PostHog, hosted in the EU, for anonymous, cookieless visitor statistics; IP addresses are not stored and sessions are not recorded. Our hosting provider processes standard request data, such as IP addresses, to deliver and secure the site."
 ---
 
 <!-- TODO: legal review -->
 
 **Draft — pending legal review.** This policy describes our current practices accurately, but its wording has not yet been reviewed by a lawyer and may change before launch.
 
-**Effective date:** 29 November 2026
+**Effective date:** 30 November 2026
 
 This Privacy Policy explains what information Velcrypt (“we”, “us”), operated by Swedish Treats AB, Sweden, handles when you use the Velcrypt iPhone app and the velcrypt.app website. The short version: the app is designed so that your vault content never leaves your iPhone, and we collect as little as possible everywhere else. The only data the app sends is what optional in-app purchases need.
 
@@ -94,9 +94,9 @@ Apple provides app developers with aggregated App Store statistics, such as down
 
 ## The Velcrypt website
 
-### No cookies or tracking
+### Visitor statistics
 
-The website does not set cookies and does not run analytics, advertising or tracking scripts at this time. If we ever decide to add any, we will update this policy before doing so.
+The website sets no cookies. To understand which pages are useful, we use PostHog, hosted in the EU (Frankfurt), for anonymous, cookieless visitor statistics: pages viewed, clicks on links and buttons, and aggregated click maps. We do not store IP addresses, we do not record sessions, and we never try to identify you or build a profile. Browsers that send “Do Not Track” are not counted. The in-browser tools are excluded from click tracking, so nothing you do in them is recorded. We run no advertising scripts.
 
 ### Hosting
 
@@ -126,7 +126,7 @@ We protect the limited information we hold with reasonable technical and organis
 
 ## Changes to this policy
 
-If our practices change, we will update this page and change the effective date at the top. Significant changes, such as adding analytics to the website or a new service provider to the app, will be made here before they take effect.
+If our practices change, we will update this page and change the effective date at the top. Significant changes, such as adding a new analytics provider to the website or a new service provider to the app, will be made here before they take effect.
 
 ## Contact
 

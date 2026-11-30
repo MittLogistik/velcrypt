@@ -5,7 +5,7 @@ interface Props { locale?: string }
 const { locale = 'en' } = Astro.props;
 const T = getCopy(locale).tools.exif;
 ---
-<section class="tool card" aria-labelledby="exif-h" id="exif-tool" data-i18n={JSON.stringify(T)}>
+<section class="tool card ph-no-capture" aria-labelledby="exif-h" id="exif-tool" data-i18n={JSON.stringify(T)}>
   <h2 id="exif-h">{T.title}</h2>
   <p class="muted">{T.intro}</p>
   <label class="drop" id="exif-drop">

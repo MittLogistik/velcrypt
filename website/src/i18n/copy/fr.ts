@@ -296,7 +296,7 @@ const copy: LocaleCopy = {
       facts: [
         'Les deux outils fonctionnent hors ligne une fois la page chargée.',
         'Aucun fichier, motif ou résultat ne quitte votre appareil.',
-        'Sans inscription, sans pistage, sans frais.',
+        'Sans inscription, rien n’est enregistré, sans frais.',
       ],
       faq: [],
     },

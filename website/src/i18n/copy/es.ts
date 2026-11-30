@@ -298,7 +298,7 @@ const copy: LocaleCopy = {
       facts: [
         'Ambas herramientas funcionan sin conexión una vez cargada la página.',
         'Ningún archivo, patrón ni resultado sale de tu dispositivo.',
-        'Sin registro, sin rastreo, sin coste.',
+        'Sin registro, no se guarda nada, sin coste.',
       ],
       faq: [],
     },

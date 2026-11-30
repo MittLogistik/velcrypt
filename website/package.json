@@ -20,6 +20,7 @@
   "dependencies": {
     "@astrojs/markdown-remark": "^7.3.4",
     "astro": "^7.4.2",
+    "posthog-js": "^1.456.0",
     "unist-util-visit": "^5.1.0"
   },
   "devDependencies": {

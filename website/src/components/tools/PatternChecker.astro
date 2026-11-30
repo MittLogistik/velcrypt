@@ -6,7 +6,7 @@ const { locale = 'en' } = Astro.props;
 const T = getCopy(locale).tools.pattern;
 const dots = Array.from({ length: 25 }, (_, i) => i);
 ---
-<section class="tool card" aria-labelledby="pc-h" id="pc-tool" data-i18n={JSON.stringify(T)}>
+<section class="tool card ph-no-capture" aria-labelledby="pc-h" id="pc-tool" data-i18n={JSON.stringify(T)}>
   <h2 id="pc-h">{T.title}</h2>
   <p class="muted">{T.intro}</p>
   <div class="pc">

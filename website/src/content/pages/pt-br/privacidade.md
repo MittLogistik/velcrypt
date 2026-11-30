@@ -4,19 +4,19 @@ title: "Política de Privacidade do Velcrypt"
 description: "Política de privacidade do Velcrypt: os cofres nunca saem do seu iPhone, sem conta, compras pela Apple e pela RevenueCat, e o site não usa cookies."
 h1: "Política de Privacidade"
 navTitle: "Política de Privacidade"
-answer: "O conteúdo dos cofres nunca sai do seu iPhone, não há conta e não há anúncios nem análises sobre o que você guarda. O app só se conecta à internet para compras opcionais no app: a Apple e a RevenueCat, nossa provedora de compras, recebem seu histórico de compras do Velcrypt e um ID anônimo, nunca seu nome, e-mail ou o conteúdo dos cofres. O site não define cookies e não faz rastreamento."
+answer: "O conteúdo dos cofres nunca sai do seu iPhone, não há conta e não há anúncios nem análises sobre o que você guarda. O app só se conecta à internet para compras opcionais no app: a Apple e a RevenueCat, nossa provedora de compras, recebem seu histórico de compras do Velcrypt e um ID anônimo, nunca seu nome, e-mail ou o conteúdo dos cofres. O site não define cookies e usa apenas estatísticas de visitas anônimas e sem cookies."
 keyFacts:
   - "O conteúdo dos cofres é criptografado no seu iPhone e nunca é enviado para nós nem para ninguém."
   - "Não é preciso conta, e o cofre funciona totalmente offline."
   - "As compras passam pela Apple e pela RevenueCat; elas veem o histórico de compras e um ID anônimo, não seu nome, e-mail ou cofre."
   - "Sem identificador de publicidade, sem anúncios e sem rastreamento entre apps."
-  - "O site não usa cookies nem scripts de análise ou rastreamento."
+  - "O site não define cookies; as estatísticas de visitas são anônimas e hospedadas na UE."
   - "Os arquivos de backup ficam apenas onde você escolher; nunca os recebemos."
-  - "Data de vigência: 29 de novembro de 2026 (rascunho pendente de revisão jurídica)."
+  - "Data de vigência: 30 de novembro de 2026 (rascunho pendente de revisão jurídica)."
 primaryKeyword: "velcrypt política de privacidade"
 keywords: ["privacidade velcrypt", "coleta de dados velcrypt", "o velcrypt coleta dados", "política de privacidade cofre de fotos"]
 datePublished: 2026-10-21
-dateModified: 2026-11-29
+dateModified: 2026-11-30
 schemaType: WebPage
 order: 6
 related: [terms, security, offline-no-account, support, about]
@@ -28,14 +28,14 @@ faq:
   - q: "Por que o app Velcrypt se conecta à internet?"
     a: "Apenas para compras opcionais no app. O app se comunica com a App Store da Apple e com a RevenueCat para mostrar a oferta Premium, concluir ou restaurar uma compra e liberar o Premium. O cofre em si funciona totalmente offline, e o conteúdo dos cofres nunca é enviado para lugar nenhum."
   - q: "O site do Velcrypt usa cookies?"
-    a: "Não. O site não define cookies e não executa scripts de análise ou rastreamento. Nosso provedor de hospedagem processa dados padrão das requisições, como endereços IP, para entregar e proteger o site."
+    a: "Não. O site não define cookies. Usamos o PostHog, hospedado na UE, para estatísticas de visitas anônimas e sem cookies; endereços IP não são armazenados e sessões não são gravadas. Nosso provedor de hospedagem processa dados padrão das requisições, como endereços IP, para entregar e proteger o site."
 ---
 
 <!-- TODO: legal review -->
 
 **Rascunho — pendente de revisão jurídica.** Esta política descreve com precisão nossas práticas atuais, mas o texto ainda não foi revisado por um advogado e pode mudar antes do lançamento.
 
-**Data de vigência:** 29 de novembro de 2026
+**Data de vigência:** 30 de novembro de 2026
 
 Esta Política de Privacidade explica quais informações a Swedish Treats AB, Suécia, editora do Velcrypt (“nós”), trata quando você usa o app Velcrypt para iPhone e o site velcrypt.app. Em resumo: o app foi projetado para que o conteúdo dos seus cofres nunca saia do seu iPhone, e coletamos o mínimo possível em todo o resto. Os únicos dados que o app envia são os necessários para as compras opcionais no app.
 
@@ -94,9 +94,9 @@ A Apple fornece aos desenvolvedores estatísticas agregadas da App Store, como n
 
 ## O site do Velcrypt
 
-### Sem cookies nem rastreamento
+### Estatísticas de visitas
 
-No momento, o site não define cookies e não executa scripts de análise, publicidade ou rastreamento. Se algum dia decidirmos adicionar algum, atualizaremos esta política antes de fazê-lo.
+O site não define cookies. Para entender quais páginas são úteis, usamos o PostHog, hospedado na UE (Frankfurt), para estatísticas de visitas anônimas e sem cookies: páginas visualizadas, cliques em links e botões e mapas de cliques agregados. Não armazenamos endereços IP, não gravamos sessões e nunca tentamos identificar você ou criar um perfil seu. Navegadores que enviam “Do Not Track” não são contabilizados. As ferramentas no navegador ficam fora do registro de cliques, então nada do que você faz nelas é registrado. Não executamos scripts de publicidade.
 
 ### Hospedagem
 
@@ -126,7 +126,7 @@ Protegemos as poucas informações que mantemos com medidas técnicas e organiza
 
 ## Alterações nesta política
 
-Se nossas práticas mudarem, atualizaremos esta página e a data de vigência no topo. Mudanças significativas, como adicionar análises ao site ou um novo prestador de serviço ao app, serão publicadas aqui antes de entrarem em vigor.
+Se nossas práticas mudarem, atualizaremos esta página e a data de vigência no topo. Mudanças significativas, como adicionar um novo provedor de análises ao site ou um novo prestador de serviço ao app, serão publicadas aqui antes de entrarem em vigor.
 
 ## Contato
 
