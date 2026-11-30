@@ -307,7 +307,7 @@ const en = {
       facts: [
         'Both tools work offline once the page has loaded.',
         'No files, patterns or results leave your device.',
-        'No sign-up, no tracking, no cost.',
+        'No sign-up, nothing recorded, no cost.',
       ],
       faq: [] as { q: string; a: string }[],
     },

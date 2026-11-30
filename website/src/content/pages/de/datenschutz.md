@@ -4,19 +4,19 @@ title: "Velcrypt Datenschutzerklärung"
 description: "Datenschutzerklärung von Velcrypt: Tresorinhalte verlassen nie dein iPhone, kein Konto, Käufe über Apple und RevenueCat, keine Cookies."
 h1: "Datenschutzerklärung"
 navTitle: "Datenschutz"
-answer: "Tresorinhalte verlassen nie dein iPhone, es gibt kein Konto und weder Werbung noch Analysen zu dem, was du speicherst. Online geht die App nur für optionale In-App-Käufe: Apple und unser Kaufdienstleister RevenueCat erhalten deinen Velcrypt-Kaufverlauf und eine anonyme ID, nie deinen Namen, deine E-Mail oder Tresorinhalte. Die Website setzt keine Cookies und kein Tracking ein."
+answer: "Tresorinhalte verlassen nie dein iPhone, es gibt kein Konto und weder Werbung noch Analysen zu dem, was du speicherst. Online geht die App nur für optionale In-App-Käufe: Apple und unser Kaufdienstleister RevenueCat erhalten deinen Velcrypt-Kaufverlauf und eine anonyme ID, nie deinen Namen, deine E-Mail oder Tresorinhalte. Die Website setzt keine Cookies und nutzt nur anonyme, cookielose Besucherstatistiken."
 keyFacts:
   - "Tresorinhalte werden auf deinem iPhone verschlüsselt und nie an uns oder an andere gesendet."
   - "Du brauchst kein Konto, und der Tresor funktioniert vollständig offline."
   - "Käufe laufen über Apple und RevenueCat; sie sehen Kaufverlauf und eine anonyme ID, nicht deinen Namen, deine E-Mail oder deinen Tresor."
   - "Keine Werbe-ID, keine Werbung und kein appübergreifendes Tracking."
-  - "Die Website nutzt keine Cookies und keine Analyse- oder Tracking-Skripte."
+  - "Die Website setzt keine Cookies; Besucherstatistiken sind anonym und in der EU gehostet."
   - "Backup-Dateien bleiben dort, wo du sie speicherst; wir erhalten sie nie."
-  - "Gültig ab: 29. November 2026 (Entwurf, rechtliche Prüfung ausstehend)."
+  - "Gültig ab: 30. November 2026 (Entwurf, rechtliche Prüfung ausstehend)."
 primaryKeyword: "velcrypt datenschutz"
 keywords: ["velcrypt datenschutzerklärung", "velcrypt datenerhebung", "sammelt velcrypt daten", "foto tresor app datenschutz"]
 datePublished: 2026-10-21
-dateModified: 2026-11-29
+dateModified: 2026-11-30
 schemaType: WebPage
 order: 6
 related: [terms, security, offline-no-account, support, about]
@@ -28,14 +28,14 @@ faq:
   - q: "Warum verbindet sich die Velcrypt-App mit dem Internet?"
     a: "Nur für optionale In-App-Käufe. Die App kommuniziert mit Apples App Store und mit RevenueCat, um das Premium-Angebot anzuzeigen, einen Kauf abzuschließen oder wiederherzustellen und Premium freizuschalten. Der Tresor selbst funktioniert vollständig offline, und Tresorinhalte werden nie irgendwohin gesendet."
   - q: "Verwendet die Velcrypt-Website Cookies?"
-    a: "Nein. Die Website setzt keine Cookies und verwendet keine Analyse- oder Tracking-Skripte. Unser Hosting-Anbieter verarbeitet übliche Anfragedaten wie IP-Adressen, um die Website auszuliefern und abzusichern."
+    a: "Nein. Die Website setzt keine Cookies. Für anonyme, cookielose Besucherstatistiken nutzen wir PostHog mit Hosting in der EU; IP-Adressen werden nicht gespeichert und Sitzungen nicht aufgezeichnet. Unser Hosting-Anbieter verarbeitet übliche Anfragedaten wie IP-Adressen, um die Website auszuliefern und abzusichern."
 ---
 
 <!-- TODO: legal review -->
 
 **Entwurf – rechtliche Prüfung ausstehend.** Diese Erklärung beschreibt unsere aktuelle Praxis zutreffend, ihr Wortlaut wurde aber noch nicht anwaltlich geprüft und kann sich vor dem Start ändern.
 
-**Gültig ab:** 29. November 2026
+**Gültig ab:** 30. November 2026
 
 Diese Datenschutzerklärung erklärt, welche Informationen Swedish Treats AB, Schweden, Herausgeber von Velcrypt („wir“, „uns“), verarbeitet, wenn du die Velcrypt-App für das iPhone und die Website velcrypt.app nutzt. Kurz gesagt: Die App ist so gebaut, dass deine Tresorinhalte nie dein iPhone verlassen, und überall sonst erheben wir so wenig wie möglich. Die einzigen Daten, die die App sendet, sind die, die optionale In-App-Käufe brauchen.
 
@@ -94,9 +94,9 @@ Apple stellt App-Entwicklern zusammengefasste App-Store-Statistiken bereit, etwa
 
 ## Die Velcrypt-Website
 
-### Keine Cookies, kein Tracking
+### Besucherstatistiken
 
-Die Website setzt derzeit keine Cookies und verwendet keine Analyse-, Werbe- oder Tracking-Skripte. Sollten wir uns jemals entscheiden, so etwas einzusetzen, aktualisieren wir diese Erklärung vorher.
+Die Website setzt keine Cookies. Um zu verstehen, welche Seiten hilfreich sind, nutzen wir PostHog mit Hosting in der EU (Frankfurt) für anonyme, cookielose Besucherstatistiken: aufgerufene Seiten, Klicks auf Links und Schaltflächen sowie zusammengefasste Klickkarten. Wir speichern keine IP-Adressen, zeichnen keine Sitzungen auf und versuchen nie, dich zu identifizieren oder ein Profil zu erstellen. Browser, die „Do Not Track“ senden, werden nicht gezählt. Die Tools im Browser sind von der Klickerfassung ausgenommen, sodass nichts, was du darin tust, aufgezeichnet wird. Wir verwenden keine Werbeskripte.
 
 ### Hosting
 
@@ -126,7 +126,7 @@ Die wenigen Informationen, die wir haben, schützen wir mit angemessenen technis
 
 ## Änderungen dieser Erklärung
 
-Ändert sich unsere Praxis, aktualisieren wir diese Seite und das Datum „Gültig ab“ oben. Wesentliche Änderungen, etwa der Einsatz von Analyse-Tools auf der Website oder ein neuer Dienstleister in der App, veröffentlichen wir hier, bevor sie wirksam werden.
+Ändert sich unsere Praxis, aktualisieren wir diese Seite und das Datum „Gültig ab“ oben. Wesentliche Änderungen, etwa der Einsatz eines neuen Analyseanbieters auf der Website oder ein neuer Dienstleister in der App, veröffentlichen wir hier, bevor sie wirksam werden.
 
 ## Kontakt
 

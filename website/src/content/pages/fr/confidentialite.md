@@ -4,18 +4,18 @@ title: "Politique de confidentialité de Velcrypt"
 description: "Politique de confidentialité de Velcrypt : vos coffres restent sur l’iPhone, aucun compte, achats via Apple et RevenueCat, aucun cookie sur le site."
 h1: "Politique de confidentialité"
 navTitle: "Politique de confidentialité"
-answer: "Le contenu des coffres ne quitte jamais votre iPhone, il n’y a pas de compte, ni publicité ni analyse de ce que vous stockez. L’app ne se connecte que pour les achats intégrés facultatifs : Apple et notre prestataire d’achats RevenueCat reçoivent votre historique d’achats Velcrypt et un identifiant anonyme, jamais votre nom, votre e-mail ni vos coffres. Le site ne dépose aucun cookie et n’exécute aucun suivi."
+answer: "Le contenu des coffres ne quitte jamais votre iPhone, il n’y a pas de compte, ni publicité ni analyse de ce que vous stockez. L’app ne se connecte que pour les achats intégrés facultatifs : Apple et notre prestataire d’achats RevenueCat reçoivent votre historique d’achats Velcrypt et un identifiant anonyme, jamais votre nom, votre e-mail ni vos coffres. Le site, sans cookies, ne mesure que des visites anonymes."
 keyFacts:
   - "Le contenu des coffres est chiffré sur votre iPhone et n’est jamais envoyé, ni à nous ni à personne."
   - "Aucun compte n’est nécessaire, et le coffre fonctionne entièrement hors ligne."
   - "Les achats passent par Apple et RevenueCat ; ils voient l’historique d’achats et un identifiant anonyme, pas votre nom, votre e-mail ni vos coffres."
   - "Ni identifiant publicitaire, ni publicité, ni suivi entre les apps."
-  - "Le site web n’utilise ni cookies, ni outils d’analyse, ni scripts de suivi."
-  - "Date d’entrée en vigueur : 29 novembre 2026 (projet en attente de relecture juridique)."
+  - "Le site web ne dépose aucun cookie ; les statistiques de visite sont anonymes et hébergées dans l’UE."
+  - "Date d’entrée en vigueur : 30 novembre 2026 (projet en attente de relecture juridique)."
 primaryKeyword: "politique de confidentialité velcrypt"
 keywords: ["confidentialité velcrypt", "collecte de données velcrypt", "velcrypt collecte-t-il des données", "politique de confidentialité coffre-fort photo"]
 datePublished: 2026-10-21
-dateModified: 2026-11-29
+dateModified: 2026-11-30
 schemaType: WebPage
 order: 6
 related: [terms, security, offline-no-account, support, about]
@@ -27,14 +27,14 @@ faq:
   - q: "Pourquoi l’app Velcrypt se connecte-t-elle à Internet ?"
     a: "Uniquement pour les achats intégrés facultatifs. L’app communique avec l’App Store d’Apple et avec RevenueCat pour afficher l’offre Premium, effectuer ou restaurer un achat et débloquer Premium. Le coffre lui-même fonctionne entièrement hors ligne, et son contenu n’est jamais envoyé nulle part."
   - q: "Le site web de Velcrypt utilise-t-il des cookies ?"
-    a: "Non. Le site ne dépose aucun cookie et n’exécute aucun outil d’analyse ni script de suivi. Notre hébergeur traite les données techniques habituelles des requêtes, comme les adresses IP, pour diffuser et sécuriser le site."
+    a: "Non. Le site ne dépose aucun cookie. Nous utilisons PostHog, hébergé dans l’UE, pour des statistiques de visite anonymes et sans cookies ; les adresses IP ne sont pas conservées et les sessions ne sont pas enregistrées. Notre hébergeur traite les données techniques habituelles des requêtes, comme les adresses IP, pour diffuser et sécuriser le site."
 ---
 
 <!-- TODO: legal review -->
 
 **Projet — en attente de relecture juridique.** Cette politique décrit fidèlement nos pratiques actuelles, mais sa formulation n’a pas encore été relue par un juriste et pourra évoluer avant le lancement.
 
-**Date d’entrée en vigueur :** 29 novembre 2026
+**Date d’entrée en vigueur :** 30 novembre 2026
 
 La présente Politique de confidentialité explique quelles informations Swedish Treats AB, Suède, éditeur de Velcrypt (« nous »), traite lorsque vous utilisez l’app iPhone Velcrypt et le site web velcrypt.app. En bref : l’app est conçue pour que le contenu de vos coffres ne quitte jamais votre iPhone, et nous collectons le moins possible partout ailleurs. Les seules données que l’app envoie sont celles dont les achats intégrés facultatifs ont besoin.
 
@@ -93,9 +93,9 @@ Apple fournit aux développeurs des statistiques agrégées de l’App Store, co
 
 ## Le site web Velcrypt
 
-### Ni cookies ni suivi
+### Statistiques de visite
 
-Le site web ne dépose pas de cookies et n’exécute, à ce jour, aucun script d’analyse, de publicité ou de suivi. Si nous décidions d’en ajouter, nous mettrions d’abord cette politique à jour.
+Le site web ne dépose aucun cookie. Pour comprendre quelles pages sont utiles, nous utilisons PostHog, hébergé dans l’UE (Frankfurt), pour des statistiques de visite anonymes et sans cookies : pages consultées, clics sur les liens et les boutons, et cartes de clics agrégées. Nous ne conservons pas les adresses IP, n’enregistrons pas les sessions et ne cherchons jamais à vous identifier ni à établir un profil. Les navigateurs qui envoient « Do Not Track » ne sont pas comptabilisés. Les outils du navigateur sont exclus du suivi des clics : rien de ce que vous y faites n’est enregistré. Nous n’utilisons aucun script publicitaire.
 
 ### Hébergement
 
@@ -125,7 +125,7 @@ Nous protégeons les rares informations que nous détenons par des mesures techn
 
 ## Modifications de cette politique
 
-Si nos pratiques changent, nous mettrons cette page à jour et modifierons la date d’entrée en vigueur indiquée en haut. Les changements importants, comme l’ajout d’outils d’analyse sur le site ou d’un nouveau prestataire dans l’app, seront publiés ici avant de prendre effet.
+Si nos pratiques changent, nous mettrons cette page à jour et modifierons la date d’entrée en vigueur indiquée en haut. Les changements importants, comme l’ajout d’un nouveau fournisseur d’analyse sur le site ou d’un nouveau prestataire dans l’app, seront publiés ici avant de prendre effet.
 
 ## Contact
 

@@ -298,7 +298,7 @@ const copy: LocaleCopy = {
       facts: [
         'Beide Tools funktionieren offline, sobald die Seite geladen ist.',
         'Keine Dateien, Muster oder Ergebnisse verlassen dein Gerät.',
-        'Keine Registrierung, kein Tracking, keine Kosten.',
+        'Keine Registrierung, nichts wird aufgezeichnet, keine Kosten.',
       ],
       faq: [],
     },

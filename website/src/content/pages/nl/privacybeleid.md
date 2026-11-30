@@ -4,19 +4,19 @@ title: "Privacybeleid van Velcrypt"
 description: "Privacybeleid van Velcrypt: kluisinhoud verlaat je iPhone nooit, geen account, aankopen via Apple en RevenueCat, en de website plaatst geen cookies."
 h1: "Privacybeleid"
 navTitle: "Privacybeleid"
-answer: "Kluisinhoud verlaat je iPhone nooit, er is geen account, en er zijn geen advertenties of analyses van wat je bewaart. De app gaat alleen online voor optionele in-app-aankopen: Apple en onze aankoopprovider RevenueCat ontvangen je aankoopgeschiedenis bij Velcrypt en een anonieme ID, nooit je naam, e-mail of kluisinhoud. De website plaatst geen cookies en draait geen tracking."
+answer: "Kluisinhoud verlaat je iPhone nooit, er is geen account, en er zijn geen advertenties of analyses van wat je bewaart. De app gaat alleen online voor optionele in-app-aankopen: Apple en onze aankoopprovider RevenueCat ontvangen je aankoopgeschiedenis bij Velcrypt en een anonieme ID, nooit je naam, e-mail of kluisinhoud. De website plaatst geen cookies en gebruikt alleen anonieme bezoekersstatistieken zonder cookies."
 keyFacts:
   - "Kluisinhoud wordt op je iPhone versleuteld en nooit naar ons of naar iemand anders gestuurd."
   - "Je hebt geen account nodig, en de kluis werkt volledig offline."
   - "Aankopen lopen via Apple en RevenueCat; zij zien je aankoopgeschiedenis en een anonieme ID, niet je naam, e-mail of kluis."
   - "Geen advertentie-ID, geen advertenties en geen tracking via andere apps."
-  - "De website gebruikt geen cookies en geen analyse- of trackingscripts."
+  - "De website plaatst geen cookies; bezoekersstatistieken zijn anoniem en worden in de EU gehost."
   - "Back-upbestanden staan alleen waar jij ze bewaart; wij ontvangen ze nooit."
-  - "Ingangsdatum: 29 november 2026 (concept, juridische controle volgt nog)."
+  - "Ingangsdatum: 30 november 2026 (concept, juridische controle volgt nog)."
 primaryKeyword: "velcrypt privacybeleid"
 keywords: ["velcrypt privacy", "velcrypt gegevensverzameling", "verzamelt velcrypt gegevens", "privacybeleid fotokluis"]
 datePublished: 2026-10-21
-dateModified: 2026-11-29
+dateModified: 2026-11-30
 schemaType: WebPage
 order: 6
 related: [terms, security, offline-no-account, support, about]
@@ -28,14 +28,14 @@ faq:
   - q: "Waarom maakt de Velcrypt-app verbinding met internet?"
     a: "Alleen voor optionele in-app-aankopen. De app communiceert met de App Store van Apple en met RevenueCat om het Premium-aanbod te tonen, een aankoop af te ronden of te herstellen en Premium te ontgrendelen. De kluis zelf werkt volledig offline, en kluisinhoud wordt nooit ergens naartoe gestuurd."
   - q: "Gebruikt de website van Velcrypt cookies?"
-    a: "Nee. De website plaatst geen cookies en draait geen analyse- of trackingscripts. Onze hostingprovider verwerkt standaard verzoekgegevens, zoals IP-adressen, om de site te leveren en te beveiligen."
+    a: "Nee. De website plaatst geen cookies. We gebruiken PostHog, gehost in de EU, voor anonieme bezoekersstatistieken zonder cookies; IP-adressen worden niet opgeslagen en sessies worden niet opgenomen. Onze hostingprovider verwerkt standaard verzoekgegevens, zoals IP-adressen, om de site te leveren en te beveiligen."
 ---
 
 <!-- TODO: legal review -->
 
 **Concept — juridische controle volgt nog.** Dit beleid beschrijft onze huidige werkwijze nauwkeurig, maar de formulering is nog niet door een jurist beoordeeld en kan vóór de lancering veranderen.
 
-**Ingangsdatum:** 29 november 2026
+**Ingangsdatum:** 30 november 2026
 
 Dit privacybeleid legt uit met welke informatie Velcrypt (“wij”, “ons”), geëxploiteerd door Swedish Treats AB in Zweden, omgaat wanneer je de Velcrypt-app voor iPhone en de website velcrypt.app gebruikt. De korte versie: de app is zo ontworpen dat je kluisinhoud je iPhone nooit verlaat, en overal elders verzamelen we zo weinig mogelijk. De enige gegevens die de app verstuurt, zijn die welke optionele in-app-aankopen nodig hebben.
 
@@ -94,9 +94,9 @@ Apple geeft app-ontwikkelaars geaggregeerde App Store-statistieken, zoals aantal
 
 ## De website van Velcrypt
 
-### Geen cookies of tracking
+### Bezoekersstatistieken
 
-De website plaatst geen cookies en draait op dit moment geen analyse-, advertentie- of trackingscripts. Als we ooit besluiten iets daarvan toe te voegen, passen we dit beleid eerst aan.
+De website plaatst geen cookies. Om te begrijpen welke pagina’s nuttig zijn, gebruiken we PostHog, gehost in de EU (Frankfurt), voor anonieme bezoekersstatistieken zonder cookies: bekeken pagina’s, klikken op links en knoppen en samengevoegde klikkaarten. We slaan geen IP-adressen op, nemen geen sessies op en proberen je nooit te identificeren of een profiel van je te maken. Browsers die “Do Not Track” sturen, worden niet meegeteld. De tools in de browser zijn uitgesloten van klikmetingen, dus niets wat je daarin doet wordt vastgelegd. We draaien geen advertentiescripts.
 
 ### Hosting
 
@@ -126,7 +126,7 @@ We beschermen de beperkte informatie die we hebben met redelijke technische en o
 
 ## Wijzigingen in dit beleid
 
-Als onze werkwijze verandert, passen we deze pagina aan en wijzigen we de ingangsdatum bovenaan. Belangrijke wijzigingen, zoals het toevoegen van analyses aan de website of van een nieuwe dienstverlener aan de app, worden hier vermeld voordat ze ingaan.
+Als onze werkwijze verandert, passen we deze pagina aan en wijzigen we de ingangsdatum bovenaan. Belangrijke wijzigingen, zoals het toevoegen van een nieuwe analyseprovider aan de website of van een nieuwe dienstverlener aan de app, worden hier vermeld voordat ze ingaan.
 
 ## Contact
 

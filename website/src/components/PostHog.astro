@@ -1,0 +1,50 @@
+---
+/**
+ * PostHog web analytics (EU cloud), cookieless: no cookies and no
+ * localStorage identifiers. Bundled from npm (the no-external build) instead
+ * of PostHog's inline snippet, so it loads from our own origin and the CSP can
+ * keep script-src 'self'. Only connect-src allows eu.i.posthog.com.
+ *
+ * Privacy rules: never call identify()/alias(), never send personal data.
+ * Browsers with Do Not Track or Global Privacy Control never load analytics.
+ * Elements with class "ph-no-capture" are never captured. On the in-browser
+ * tool pages autocapture and heatmaps are off entirely, so clicks on the
+ * pattern grid (which would reveal a pattern) are never recorded.
+ */
+---
+<script>
+  import posthog from 'posthog-js/dist/module.no-external';
+
+  // posthog-js ignores respect_dnt in cookieless 'always' mode (DNT only turns
+  // persistence off, which is already off). The privacy policy says Do Not
+  // Track browsers are not counted, so check DNT and GPC ourselves.
+  const nav = navigator as Navigator & { globalPrivacyControl?: boolean; msDoNotTrack?: string };
+  const optedOut =
+    [nav.doNotTrack, nav.msDoNotTrack, (window as { doNotTrack?: string }).doNotTrack].some((v) => v === '1' || v === 'yes') ||
+    nav.globalPrivacyControl === true;
+
+  if (!optedOut) {
+    const onToolPage = document.querySelector('#pc-tool, #exif-tool') !== null;
+
+    posthog.init('phc_oCBXEmnde6856Hy6CR6atDd45A3JznKQ5VfWWGmKiuFG', {
+      api_host: 'https://eu.i.posthog.com',
+      defaults: '2025-05-24',
+      cookieless_mode: 'always',
+      person_profiles: 'identified_only',
+      autocapture: !onToolPage,
+      enable_heatmaps: !onToolPage,
+      capture_pageview: true, // static site, no client-side routing
+      capture_pageleave: true,
+      disable_session_recording: true,
+      disable_surveys: true,
+      advanced_disable_flags: true,
+      respect_dnt: true,
+    });
+
+    // App Store CTA clicks. data-ct is the button's placement (home_hero, footer, …).
+    document.addEventListener('click', (e) => {
+      const a = (e.target as Element | null)?.closest?.('a.asb');
+      if (a instanceof HTMLElement) posthog.capture('app_store_click', { location: a.dataset.ct ?? 'unknown' });
+    });
+  }
+</script>

@@ -294,7 +294,7 @@ const copy: LocaleCopy = {
       facts: [
         'Båda verktygen fungerar offline när sidan har laddats.',
         'Inga filer, mönster eller resultat lämnar din enhet.',
-        'Ingen registrering, ingen spårning, ingen kostnad.',
+        'Ingen registrering, inget sparas, ingen kostnad.',
       ],
       faq: [],
     },

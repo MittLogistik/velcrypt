@@ -4,19 +4,19 @@ title: "Política de privacidad de Velcrypt"
 description: "Privacidad en Velcrypt: tus bóvedas no salen de tu iPhone, no hay cuenta, las compras pasan por Apple y RevenueCat y la web no usa cookies."
 h1: "Política de privacidad"
 navTitle: "Política de privacidad"
-answer: "El contenido de las bóvedas nunca sale de tu iPhone, no hay cuenta y no hay anuncios ni analítica sobre lo que guardas. La app solo se conecta a internet para las compras opcionales: Apple y nuestro proveedor de compras RevenueCat reciben tu historial de compras de Velcrypt y un identificador anónimo, nunca tu nombre, tu email ni el contenido de tus bóvedas. La web no instala cookies ni rastrea."
+answer: "El contenido de las bóvedas nunca sale de tu iPhone, no hay cuenta y no hay anuncios ni analítica sobre lo que guardas. La app solo se conecta a internet para las compras opcionales: Apple y nuestro proveedor de compras RevenueCat reciben tu historial de compras de Velcrypt y un identificador anónimo, nunca tu nombre, tu email ni el contenido de tus bóvedas. La web no usa cookies y sus estadísticas son anónimas."
 keyFacts:
   - "El contenido de las bóvedas se cifra en tu iPhone y nunca se nos envía, ni a nadie más."
   - "No hace falta cuenta, y la bóveda funciona por completo sin conexión."
   - "Las compras pasan por Apple y RevenueCat; ven el historial de compras y un identificador anónimo, no tu nombre, tu email ni tu bóveda."
   - "Sin identificador de publicidad, sin anuncios y sin rastreo entre apps."
-  - "La web no usa cookies ni scripts de analítica o rastreo."
+  - "La web no instala cookies; las estadísticas de visitas son anónimas y se alojan en la UE."
   - "Las copias de seguridad se quedan donde tú las guardes; Velcrypt nunca las recibe."
-  - "Fecha de entrada en vigor: 29 de noviembre de 2026 (borrador pendiente de revisión legal)."
+  - "Fecha de entrada en vigor: 30 de noviembre de 2026 (borrador pendiente de revisión legal)."
 primaryKeyword: "política de privacidad velcrypt"
 keywords: ["privacidad velcrypt", "datos que recopila velcrypt", "velcrypt recopila datos", "política de privacidad bóveda de fotos"]
 datePublished: 2026-10-21
-dateModified: 2026-11-29
+dateModified: 2026-11-30
 schemaType: WebPage
 order: 6
 related: [terms, security, offline-no-account, support, about]
@@ -28,14 +28,14 @@ faq:
   - q: "¿Por qué la app Velcrypt se conecta a internet?"
     a: "Solo para las compras opcionales dentro de la app. La app se comunica con el App Store de Apple y con RevenueCat para mostrar la oferta Premium, completar o restaurar una compra y desbloquear Premium. La bóveda funciona por completo sin conexión, y el contenido de las bóvedas nunca se envía a ningún sitio."
   - q: "¿La web de Velcrypt usa cookies?"
-    a: "No. La web no instala cookies ni ejecuta scripts de analítica o rastreo. Nuestro proveedor de alojamiento trata datos estándar de las solicitudes, como las direcciones IP, para servir y proteger el sitio."
+    a: "No. La web no instala cookies. Usamos PostHog, alojado en la UE, para obtener estadísticas de visitas anónimas y sin cookies; no se guardan direcciones IP ni se graban sesiones. Nuestro proveedor de alojamiento trata datos estándar de las solicitudes, como las direcciones IP, para servir y proteger el sitio."
 ---
 
 <!-- TODO: legal review -->
 
 **Borrador pendiente de revisión legal.** Esta política describe con exactitud nuestras prácticas actuales, pero su redacción todavía no ha sido revisada por un abogado y puede cambiar antes del lanzamiento.
 
-**Fecha de entrada en vigor:** 29 de noviembre de 2026
+**Fecha de entrada en vigor:** 30 de noviembre de 2026
 
 Esta Política de privacidad explica qué información trata Swedish Treats AB, con sede en Suecia y editora de Velcrypt («nosotros»), cuando usas la app Velcrypt para iPhone y el sitio web velcrypt.app. En resumen: la app está diseñada para que el contenido de tus bóvedas nunca salga de tu iPhone, y en todo lo demás recopilamos lo mínimo posible. Los únicos datos que la app envía son los que necesitan las compras opcionales dentro de la app.
 
@@ -94,9 +94,9 @@ Apple proporciona a los desarrolladores de apps estadísticas agregadas del App 
 
 ## El sitio web de Velcrypt
 
-### Sin cookies ni rastreo
+### Estadísticas de visitas
 
-Actualmente, el sitio web no instala cookies ni ejecuta scripts de analítica, publicidad o rastreo. Si algún día decidimos añadir alguno, actualizaremos esta política antes de hacerlo.
+El sitio web no instala cookies. Para saber qué páginas resultan útiles, usamos PostHog, alojado en la UE (Frankfurt), para obtener estadísticas de visitas anónimas y sin cookies: páginas vistas, clics en enlaces y botones, y mapas de clics agregados. No guardamos direcciones IP, no grabamos sesiones y nunca intentamos identificarte ni crear un perfil tuyo. Los navegadores que envían «Do Not Track» no se cuentan. Las herramientas del navegador quedan excluidas del registro de clics, así que nada de lo que hagas en ellas queda registrado. No ejecutamos scripts de publicidad.
 
 ### Alojamiento
 
@@ -126,7 +126,7 @@ Protegemos la escasa información que tenemos con medidas técnicas y organizati
 
 ## Cambios en esta política
 
-Si nuestras prácticas cambian, actualizaremos esta página y la fecha de entrada en vigor que figura arriba. Los cambios importantes, como añadir analítica al sitio web o un nuevo proveedor de servicios a la app, se publicarán aquí antes de que entren en vigor.
+Si nuestras prácticas cambian, actualizaremos esta página y la fecha de entrada en vigor que figura arriba. Los cambios importantes, como añadir un nuevo proveedor de analítica al sitio web o un nuevo proveedor de servicios a la app, se publicarán aquí antes de que entren en vigor.
 
 ## Contacto
 

@@ -4,19 +4,19 @@ title: "Velcrypts integritetspolicy"
 description: "Velcrypts integritetspolicy: valvinnehållet lämnar aldrig din iPhone, inget konto, köp går via Apple och RevenueCat och webbplatsen har inga cookies."
 h1: "Integritetspolicy"
 navTitle: "Integritetspolicy"
-answer: "Valvinnehållet lämnar aldrig din iPhone, det finns inget konto och inga annonser eller analyser av det du sparar. Appen går bara ut på nätet för valfria köp i appen: Apple och vår köpleverantör RevenueCat får din köphistorik för Velcrypt och ett anonymt ID, aldrig ditt namn, din e-post eller ditt valvinnehåll. Webbplatsen sätter inga cookies och kör ingen spårning."
+answer: "Valvinnehållet lämnar aldrig din iPhone, det finns inget konto och inga annonser eller analyser av det du sparar. Appen går bara ut på nätet för valfria köp i appen: Apple och vår köpleverantör RevenueCat får din köphistorik för Velcrypt och ett anonymt ID, aldrig ditt namn, din e-post eller ditt valvinnehåll. Webbplatsen sätter inga cookies och använder bara anonym, cookiefri besöksstatistik."
 keyFacts:
   - "Valvinnehållet krypteras på din iPhone och skickas aldrig till oss eller någon annan."
   - "Inget konto behövs, och valvet fungerar helt offline."
   - "Köp går via Apple och RevenueCat; de ser köphistorik och ett anonymt ID, inte ditt namn, din e-post eller ditt valv."
   - "Ingen reklamidentifierare, inga annonser och ingen spårning mellan appar."
-  - "Webbplatsen använder inga cookies och inga analys- eller spårningsskript."
+  - "Webbplatsen sätter inga cookies; besöksstatistiken är anonym och lagras inom EU."
   - "Säkerhetskopior sparas bara där du väljer; vi får aldrig del av dem."
-  - "Gäller från: 29 november 2026 (utkast i väntan på juridisk granskning)."
+  - "Gäller från: 30 november 2026 (utkast i väntan på juridisk granskning)."
 primaryKeyword: "velcrypt integritetspolicy"
 keywords: ["velcrypt integritet", "velcrypt datainsamling", "samlar velcrypt in data", "fotovalv integritetspolicy"]
 datePublished: 2026-10-21
-dateModified: 2026-11-29
+dateModified: 2026-11-30
 schemaType: WebPage
 order: 6
 related: [terms, security, offline-no-account, support, about]
@@ -28,14 +28,14 @@ faq:
   - q: "Varför ansluter Velcrypt-appen till internet?"
     a: "Bara för valfria köp i appen. Appen kommunicerar med Apples App Store och med RevenueCat för att visa Premium-erbjudandet, genomföra eller återställa ett köp och låsa upp Premium. Själva valvet fungerar helt offline, och valvinnehåll skickas aldrig någonstans."
   - q: "Använder Velcrypts webbplats cookies?"
-    a: "Nej. Webbplatsen sätter inga cookies och kör inga analys- eller spårningsskript. Vår webbhotellsleverantör behandlar vanliga anropsdata, som IP-adresser, för att leverera och skydda webbplatsen."
+    a: "Nej. Webbplatsen sätter inga cookies. Vi använder PostHog, med drift inom EU, för anonym, cookiefri besöksstatistik; IP-adresser sparas inte och sessioner spelas inte in. Vår webbhotellsleverantör behandlar vanliga anropsdata, som IP-adresser, för att leverera och skydda webbplatsen."
 ---
 
 <!-- TODO: legal review -->
 
 **Utkast – i väntan på juridisk granskning.** Den här policyn beskriver vår nuvarande hantering korrekt, men formuleringarna har ännu inte granskats av en jurist och kan ändras före lanseringen.
 
-**Gäller från:** 29 november 2026
+**Gäller från:** 30 november 2026
 
 Den här integritetspolicyn förklarar vilken information Swedish Treats AB, Sverige, som ger ut Velcrypt (”vi”, ”oss”), hanterar när du använder Velcrypts iPhone-app och webbplatsen velcrypt.app. Kortfattat: appen är utformad så att ditt valvinnehåll aldrig lämnar din iPhone, och vi samlar in så lite som möjligt överallt annars. Det enda appen skickar är det som valfria köp i appen kräver.
 
@@ -94,9 +94,9 @@ Apple ger apputvecklare sammanställd statistik från App Store, till exempel an
 
 ## Velcrypts webbplats
 
-### Inga cookies eller spårning
+### Besöksstatistik
 
-Webbplatsen sätter inga cookies och kör för närvarande inga analys-, reklam- eller spårningsskript. Om vi någon gång bestämmer oss för att lägga till sådana uppdaterar vi den här policyn innan vi gör det.
+Webbplatsen sätter inga cookies. För att förstå vilka sidor som är användbara använder vi PostHog, med drift inom EU (Frankfurt), för anonym, cookiefri besöksstatistik: visade sidor, klick på länkar och knappar samt sammanställda klickkartor. Vi sparar inte IP-adresser, spelar inte in sessioner och försöker aldrig identifiera dig eller bygga en profil. Webbläsare som skickar ”Do Not Track” räknas inte. Verktygen i webbläsaren är undantagna från klickmätningen, så inget du gör i dem registreras. Vi kör inga reklamskript.
 
 ### Webbhotell
 
@@ -126,7 +126,7 @@ Vi skyddar den begränsade information vi har med rimliga tekniska och organisat
 
 ## Ändringar av den här policyn
 
-Om vår hantering ändras uppdaterar vi den här sidan och ändrar datumet högst upp. Betydande ändringar, som att lägga till analys på webbplatsen eller en ny tjänsteleverantör i appen, publiceras här innan de träder i kraft.
+Om vår hantering ändras uppdaterar vi den här sidan och ändrar datumet högst upp. Betydande ändringar, som att lägga till en ny analysleverantör på webbplatsen eller en ny tjänsteleverantör i appen, publiceras här innan de träder i kraft.
 
 ## Kontakt
 
